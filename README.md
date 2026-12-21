@@ -9,7 +9,7 @@
 | 1 | [极器 Geekit VIP](https://vip.geekit.top/) | [模型广场](https://vip.geekit.top/pricing/models) | [文档](https://vip.geekit.top/docs) |
 | 2 | [OpenRouter](https://openrouter.ai/) | [模型目录](https://openrouter.ai/models) | [文档](https://openrouter.ai/docs/quickstart) |
 
-Geekit 由一人一器运营，固定展示在首位。模型费用按每百万输入和输出 token 分列展示。选择「只看多个中转站均有报价的模型」可按相同模型 ID 对照服务商。无公开可核验价格的渠道保留目录入口，费用留空。订阅保留当地币种、扣款周期、销售渠道、核验日期和来源。
+Geekit 由一人一器运营。模型费用按每百万输入和输出 token 分列展示。选择「只看多个中转站均有报价的模型」可按相同模型 ID 对照服务商。无公开可核验价格的渠道保留目录入口，费用留空。订阅保留当地币种、扣款周期、销售渠道、核验日期和来源。
 
 ## 本地运行
 
