@@ -1,0 +1,24 @@
+name: 提交渠道或价格更正
+description: 附上可以公开核验的服务商或销售渠道资料。
+title: "[目录] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 服务商或产品名称
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方价格或模型目录 URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: record
+    attributes:
+      label: 收录内容或更正项
+      description: 订阅请写明地区、币种和扣款周期。模型请写明输入和输出的计价单位、适用分组和核验日期。
+    validations:
+      required: true

@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; color: var(--yryq-color-ink); background: var(--yryq-color-canvas); font: 16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+.wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+header { background: var(--yryq-color-surface); border-bottom: 1px solid var(--yryq-color-line); }
+.mast { min-height: 64px; display: flex; justify-content: space-between; align-items: center; }
+a { color: var(--yryq-color-primary); text-underline-offset: 4px; }
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible { outline: 3px solid var(--yryq-color-primary); outline-offset: 3px; }
+.brand { font-weight: 750; font-size: 22px; letter-spacing: -.045em; color: var(--yryq-color-navy); text-decoration: none; }
+.repo { color: var(--yryq-color-muted); text-decoration: none; font-size: 14px; }
+main { padding-top: clamp(36px,6vw,72px); }
+h1 { margin: 0; font-size: clamp(32px,4vw,52px); letter-spacing: -.055em; line-height: 1.16; }
+.intro,.note,.result,footer { color: var(--yryq-color-muted); }
+.intro { margin: 14px 0 32px; }
+nav { display: flex; border-bottom: 1px solid var(--yryq-color-line); gap: 20px; }
+nav a { display: inline-block; padding: 12px 3px; color: var(--yryq-color-muted); font-weight: 600; text-decoration: none; border-bottom: 3px solid transparent; }
+nav a[aria-current] { color: var(--yryq-color-primary); border-color: currentColor; }
+section { padding-top: 32px; }
+h2 { margin: 0; font-size: 26px; letter-spacing: -.03em; }
+.note { margin: 8px 0 24px; max-width: 76ch; }
+.providers { padding: 0; margin: 0; display: grid; gap: 16px; list-style: none; }
+.providers li { background: var(--yryq-color-surface); border: 1px solid var(--yryq-color-line); border-radius: var(--yryq-radius-card); padding: 24px; }
+.providers li:first-child { border-top: 3px solid var(--yryq-color-primary); }
+.provider-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+h3 { font-size: 22px; margin: 0; }
+.provider-links,.filters { display: flex; align-items: center; gap: 12px 24px; flex-wrap: wrap; }
+.provider-links { font-size: 15px; }
+.endpoint { overflow-wrap: anywhere; margin: 14px 0 8px; }
+.endpoint code { color: var(--yryq-color-navy); background: var(--yryq-color-primary-soft); border-radius: 4px; padding: 3px 6px; }
+.source-note,.result { font-size: 14px; color: var(--yryq-color-muted); }
+.filters { align-items: end; gap: 12px; }
+.filters label { display: grid; gap: 4px; font-size: 14px; font-weight: 600; }
+input,select,button { font: inherit; color: inherit; border: 1px solid var(--yryq-color-line); border-radius: var(--yryq-radius-control); padding: 9px 12px; min-height: 44px; background: white; }
+.table-wrap { overflow: auto; border: 1px solid var(--yryq-color-line); border-radius: var(--yryq-radius-card); background: white; }
+table { width: 100%; text-align: left; border-collapse: collapse; font-size: 14px; }
+td,th { padding: 12px 16px; border-bottom: 1px solid var(--yryq-color-line); }
+td { font-variant-numeric: tabular-nums; }
+thead { background: var(--yryq-color-primary-soft); color: var(--yryq-color-navy); }
+td small { display: block; color: var(--yryq-color-muted); overflow-wrap: anywhere; }
+td a { white-space: nowrap; }
+button { cursor: pointer; margin-top: 16px; color: var(--yryq-color-primary); }
+footer { padding: 40px 0 24px; font-size: 14px; }
+@media(max-width:600px) {
+  .wrap { width: calc(100% - 40px); }
+  .providers li { padding: 16px; }
+  .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px,1fr)); }
+  .filters label,input,select { width: 100%; min-width: 0; }
+  table { min-width: 560px; }
+}
+
+.comparable { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; min-height: 44px; font-size: 14px; cursor: pointer; }
+.comparable input { margin: 0; padding: 0; width: 18px; height: 18px; min-height: 0; accent-color: var(--yryq-color-primary); }

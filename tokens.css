@@ -1,0 +1,38 @@
+/* [Lynqee] Generated from YRYQ product-ui.tokens.json v1.0.1. Do not edit. */
+:root {
+    --yryq-color-canvas: #f7f9fc;
+    --yryq-color-surface: #ffffff;
+    --yryq-color-ink: #182338;
+    --yryq-color-muted: #667085;
+    --yryq-color-subtle: #8590a2;
+    --yryq-color-line: #e5eaf1;
+    --yryq-color-primary: #2463eb;
+    --yryq-color-primary-pressed: #1c4fc2;
+    --yryq-color-primary-soft: #eaf1ff;
+    --yryq-color-navy: #172b55;
+    --yryq-color-disabled: #edf0f5;
+    --yryq-color-success: #18794e;
+    --yryq-color-warning: #996319;
+    --yryq-color-danger: #c9363e;
+    --yryq-radius-control: 12px;
+    --yryq-radius-card: 16px;
+    --yryq-radius-hero: 24px;
+    --yryq-radius-pill: 999px;
+    --yryq-space-1: 4px;
+    --yryq-space-2: 8px;
+    --yryq-space-3: 12px;
+    --yryq-space-4: 16px;
+    --yryq-space-5: 24px;
+    --yryq-space-6: 32px;
+    --yryq-space-7: 48px;
+    --yryq-space-8: 64px;
+    --yryq-motion-press: 150ms;
+    --yryq-motion-state: 220ms;
+    --yryq-motion-enter: 360ms;
+    --yryq-motion-cover: 520ms;
+    --yryq-easing-standard: cubic-bezier(0.22, 0.61, 0.36, 1);
+    --yryq-shadow-float: 0 8px 28px rgba(23, 43, 85, 0.08);
+    --yryq-gradient-ambient: radial-gradient(ellipse at 85% 0%, #e2edff 0%, rgba(234, 241, 255, 0) 62%);
+    --yryq-gradient-cover: linear-gradient(180deg, #263f6d 0%, #3577d9 22%, #c4dcff 44%, #f7f9fc 65%, #ffffff 100%);
+    --yryq-gradient-signature: linear-gradient(110deg, #172b55 0%, #204a95 72%, #2463eb 100%);
+}

@@ -1,0 +1,312 @@
+{
+  "subscriptions": [
+    {
+      "product": "ChatGPT",
+      "plan": "Plus",
+      "market": "US",
+      "channel": "官网",
+      "price": 20,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Pro",
+      "market": "US",
+      "channel": "官网",
+      "price": 20,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://claude.com/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Pro",
+      "market": "US",
+      "channel": "官网",
+      "price": 200,
+      "currency": "USD",
+      "period": "year",
+      "sourceUrl": "https://claude.com/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Max",
+      "market": "US",
+      "channel": "官网",
+      "price": 100,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://claude.com/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Ultra",
+      "market": "US",
+      "channel": "官网",
+      "price": 200,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://claude.com/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Pro",
+      "market": "US",
+      "channel": "App Store",
+      "price": 20,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Pro",
+      "market": "US",
+      "channel": "App Store",
+      "price": 214.99,
+      "currency": "USD",
+      "period": "year",
+      "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Max",
+      "market": "US",
+      "channel": "App Store",
+      "price": 124.99,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Ultra",
+      "market": "US",
+      "channel": "App Store",
+      "price": 249.99,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Pro",
+      "market": "GB",
+      "channel": "App Store",
+      "price": 20,
+      "currency": "GBP",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Pro",
+      "market": "GB",
+      "channel": "App Store",
+      "price": 199.99,
+      "currency": "GBP",
+      "period": "year",
+      "sourceUrl": "https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Max",
+      "market": "GB",
+      "channel": "App Store",
+      "price": 119.99,
+      "currency": "GBP",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Ultra",
+      "market": "GB",
+      "channel": "App Store",
+      "price": 249.99,
+      "currency": "GBP",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Pro",
+      "market": "JP",
+      "channel": "App Store",
+      "price": 3000,
+      "currency": "JPY",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Pro",
+      "market": "JP",
+      "channel": "App Store",
+      "price": 35000,
+      "currency": "JPY",
+      "period": "year",
+      "sourceUrl": "https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Max",
+      "market": "JP",
+      "channel": "App Store",
+      "price": 20000,
+      "currency": "JPY",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Claude",
+      "plan": "Ultra",
+      "market": "JP",
+      "channel": "App Store",
+      "price": 40000,
+      "currency": "JPY",
+      "period": "month",
+      "sourceUrl": "https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Google AI",
+      "plan": "Pro",
+      "market": "US",
+      "channel": "官网",
+      "price": 19.99,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/?gl=US",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Google AI",
+      "plan": "Pro",
+      "market": "US",
+      "channel": "官网",
+      "price": 199.99,
+      "currency": "USD",
+      "period": "year",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/?gl=US",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "Google AI",
+      "plan": "Ultra 5x",
+      "market": "US",
+      "channel": "官网",
+      "price": 99.99,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/?gl=US",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "The X Subscription · Grok",
+      "plan": "Plus",
+      "market": "US",
+      "channel": "官网",
+      "price": 8,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "The X Subscription · Grok",
+      "plan": "Plus",
+      "market": "US",
+      "channel": "官网",
+      "price": 80,
+      "currency": "USD",
+      "period": "year",
+      "sourceUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "The X Subscription · Grok",
+      "plan": "Premium",
+      "market": "US",
+      "channel": "官网",
+      "price": 30,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "The X Subscription · Grok",
+      "plan": "Premium",
+      "market": "US",
+      "channel": "官网",
+      "price": 300,
+      "currency": "USD",
+      "period": "year",
+      "sourceUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "The X Subscription · Grok",
+      "plan": "Super",
+      "market": "US",
+      "channel": "官网",
+      "price": 100,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "The X Subscription · Grok",
+      "plan": "Super",
+      "market": "US",
+      "channel": "官网",
+      "price": 1000,
+      "currency": "USD",
+      "period": "year",
+      "sourceUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "The X Subscription · Grok",
+      "plan": "Ultra",
+      "market": "US",
+      "channel": "官网",
+      "price": 200,
+      "currency": "USD",
+      "period": "month",
+      "sourceUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "observedAt": "2026-12-21"
+    },
+    {
+      "product": "The X Subscription · Grok",
+      "plan": "Ultra",
+      "market": "US",
+      "channel": "官网",
+      "price": 2000,
+      "currency": "USD",
+      "period": "year",
+      "sourceUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "observedAt": "2026-12-21"
+    }
+  ]
+}
