@@ -30,16 +30,6 @@ OPENROUTER = {
     "sourceUrl": "https://openrouter.ai/api/v1/models",
 }
 
-VERCEL = {
-    "id": "vercel",
-    "name": "Vercel AI Gateway",
-    "website": "https://vercel.com/ai-gateway",
-    "pricingUrl": "https://vercel.com/ai-gateway/models",
-    "docsUrl": "https://vercel.com/docs/ai-gateway",
-    "baseUrl": "https://ai-gateway.vercel.sh/v1",
-    "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
-}
-
 
 def fetch_json(url):
     request = Request(url, headers={"Accept": "application/json", "User-Agent": "OpenProvider/1"})
@@ -125,28 +115,6 @@ def openrouter_prices():
     return list(rows.values())
 
 
-def vercel_prices():
-    rows = {}
-    for entry in fetch_json(VERCEL["sourceUrl"])["data"]:
-        modalities = entry.get("modalities") or {}
-        if (entry.get("type") != "language" or "text" not in (modalities.get("input") or [])
-                or modalities.get("output") != ["text"]):
-            continue
-        # The REST catalog publishes base input and output rates in USD/token.
-        pricing = entry.get("pricing") or {}
-        input_rate = nonnegative(pricing.get("input"))
-        output_rate = nonnegative(pricing.get("output"))
-        if input_rate is None or output_rate is None:
-            continue
-        model_id = entry["id"]
-        rows[model_id] = {"id": model_id, "name": entry["name"],
-                          "input": float(input_rate * 1_000_000),
-                          "output": float(output_rate * 1_000_000), "currency": "USD"}
-    if not rows:
-        raise ValueError("Vercel returned no comparable text-token prices")
-    return list(rows.values())
-
-
 def snapshot(provider, rows):
     return dict(provider, observedAt=datetime.now(timezone.utc).isoformat(timespec="seconds"),
                 models=sorted(rows, key=lambda row: row["id"].casefold()))
@@ -154,8 +122,8 @@ def snapshot(provider, rows):
 
 def main():
     document = {"unit": "per_million_tokens", "providers": [
-        snapshot(GEEKIT, geekit_prices()), snapshot(OPENROUTER, openrouter_prices()),
-        snapshot(VERCEL, vercel_prices())
+        snapshot(GEEKIT, geekit_prices()),
+        snapshot(OPENROUTER, openrouter_prices()),
     ]}
     DESTINATION.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=DESTINATION.parent,
