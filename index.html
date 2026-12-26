@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="查看 AI API 中转站、模型价格和官方订阅，按服务商、地区和计费周期比较公开报价。">
   <title>OpenProvider · AI 服务价格目录</title>
+  <link rel="canonical" href="https://yryq.top/open-provider/">
+  <meta property="og:url" content="https://yryq.top/open-provider/">
+  <meta property="og:image" content="https://yryq.top/yryq-avatar-square-circle-safe-dark-1080.png">
   <meta property="og:title" content="OpenProvider · AI 服务价格目录">
   <meta property="og:type" content="website">
   <meta property="og:description" content="查阅公开的 AI 模型调用与订阅价格，按服务商、地区、币种和扣款周期核对来源。">
@@ -12,14 +15,16 @@
   {
     "@context": "https://schema.org",
     "@type": "DataCatalog",
+    "@id": "https://yryq.top/open-provider/#catalog",
+    "url": "https://yryq.top/open-provider/",
     "name": "OpenProvider · AI 服务价格目录",
     "description": "一人一器维护的 AI 模型调用与订阅价格目录。报价来自服务商公开接口和官方销售渠道。",
     "inLanguage": "zh-CN",
     "sameAs": "https://github.com/yirenyiqi/open-provider",
-    "publisher": {"@type": "Organization", "name": "一人一器", "url": "https://github.com/yirenyiqi"},
+    "publisher": {"@type": "Organization", "@id": "https://yryq.top/#organization", "name": "一人一器（苏州）软件开发有限公司", "url": "https://yryq.top/"},
     "dataset": [
-      {"@type":"Dataset","name":"模型调用价格","description":"每百万输入和输出 token 的公开报价，按服务商标明核验时间。","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"./data/models.json"}},
-      {"@type":"Dataset","name":"官方订阅价格","description":"按产品、地区、渠道和扣款周期列示当地币种、核验日期和官方来源。","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"./data/subscriptions.json"}}
+      {"@type":"Dataset","name":"模型调用价格","url":"https://yryq.top/open-provider/prices.html#models","description":"每百万输入和输出 token 的公开报价，按服务商标明核验时间。","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://yryq.top/open-provider/data/models.json"}},
+      {"@type":"Dataset","name":"官方订阅价格","url":"https://yryq.top/open-provider/prices.html#subscriptions","description":"按产品、地区、渠道和扣款周期列示当地币种、核验日期和官方来源。","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://yryq.top/open-provider/data/subscriptions.json"}}
     ]
   }
   </script>
@@ -67,10 +72,10 @@
     <p id="status" role="status" hidden>正在读取本地价格快照…</p>
     <section aria-labelledby="sources">
       <h2 id="sources">如何核对报价？</h2>
-      <p class="note">模型输入、输出分别按每百万 token 计价。订阅保留原币和实际扣款周期。缺少公开报价表示尚无法核验，不代表免费。最终费用以服务商账单为准。</p>
+      <p class="note">比较模型报价时，先核对模型 ID、档位和币种，再分别比较每百万输入和输出 token 的价格。比较订阅时，核对套餐、地区、渠道、币种和扣款周期。缺价表示暂时无法核验。点击官方来源查看最新报价，实际费用以账单为准。</p>
       <div class="provider-links"><a href="./prices.html">完整报价与核验日期</a><a href="./data/models.json">模型数据</a><a href="./data/subscriptions.json">订阅数据</a></div>
     </section>
   </main>
-  <footer class="wrap">一人一器 · OpenProvider</footer>
+  <footer class="wrap"><a href="https://yryq.top/">一人一器</a> · OpenProvider</footer>
 </body>
 </html>

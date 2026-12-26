@@ -48,11 +48,25 @@ def render(check=False):
                     plan["currency"], plan["price"], period[plan["period"]], plan["observedAt"])
         rows.append(cells.replace("</tr>", f'<td>{source(plan["sourceUrl"])}</td></tr>'))
     subs = table("官方订阅", ["产品", "套餐", "地区", "渠道", "货币", "金额", "周期", "核验日期", "来源"], rows)
+    url = "https://yryq.top/open-provider/prices.html"
+    title = "模型与订阅完整报价 · OpenProvider"
+    description = "按服务商和模型 ID 查看每百万 token 价格，按地区和扣款周期核对官方订阅报价、核验日期与公开来源。"
+    schema = {"@context": "https://schema.org", "@type": "CollectionPage", "url": url,
+              "name": title, "description": description, "inLanguage": "zh-CN",
+              "publisher": {"@type": "Organization", "@id": "https://yryq.top/#organization",
+                            "name": "一人一器（苏州）软件开发有限公司", "url": "https://yryq.top/"},
+              "mainEntity": {"@type": "DataCatalog", "@id": "https://yryq.top/open-provider/#catalog",
+                             "name": "OpenProvider · AI 服务价格目录", "url": "https://yryq.top/open-provider/"}}
     html = f"""<!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>模型与订阅完整报价 · OpenProvider</title>
-<meta name="description" content="按服务商和模型 ID 查看每百万 token 价格，按地区和扣款周期核对官方订阅报价、核验日期与公开来源。">
+<title>{title}</title>
+<meta name="description" content="{description}">
+<link rel="canonical" href="{url}">
+<meta property="og:url" content="{url}"><meta property="og:type" content="website">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{description}">
+<meta property="og:image" content="https://yryq.top/yryq-avatar-square-circle-safe-dark-1080.png">
+<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
 <link rel="stylesheet" href="./tokens.css"><link rel="stylesheet" href="./style.css"></head>
 <body><header><div class="wrap mast"><a class="brand" href="./">OpenProvider</a><a href="./#models">筛选报价</a></div></header>
 <main class="wrap"><h1>模型与订阅完整报价</h1>

@@ -2,7 +2,7 @@
 
 一人一器维护的 AI 服务价格目录。打开首页可查看 API 中转站、模型输入与输出价格，以及不同地区和渠道的 AI 订阅报价。
 
-[完整报价与核验来源](prices.html) · [模型价格快照](data/models.json) · [订阅报价快照](data/subscriptions.json)
+[在线价格目录](https://yryq.top/open-provider/) · [完整报价与核验来源](https://yryq.top/open-provider/prices.html) · [模型价格快照](data/models.json) · [订阅报价快照](data/subscriptions.json)
 
 核对单条报价时，注明服务商、模型 ID 或套餐、适用地区、币种、单位和数据中的核验时间，并链接该条记录的官方来源。Geekit 固定列在首位，显示顺序不代表价格排名。缺价表示未取得可核验报价。
 
@@ -29,7 +29,7 @@ python3 serve.py
 
 ## 维护数据
 
-模型刷新成功后会重建静态表。编辑订阅后运行 `python3 scripts/render_prices.py`，使用 `python3 scripts/render_prices.py --check` 核对表格与两份快照。公开仓库的入口为 [GitHub](https://github.com/yirenyiqi/open-provider)，自托管时由站点维护自己的规范网址和站点地图。
+模型刷新成功后会重建静态表。编辑订阅后运行 `python3 scripts/render_prices.py`，使用 `python3 scripts/render_prices.py --check` 核对表格与两份快照。公司官网构建时只复制公开网页、样式、前端脚本、目录说明和两份数据快照。两个页面均登记在[公司站点地图](https://yryq.top/sitemap.xml)。发布时同步更新官网静态文件。
 
 - [中转站与模型](data/models.json)记录公开价格接口、核验时间和按百万 token 换算的输入、输出价格。运行 `python3 scripts/refresh_models.py` 重新获取官方数据。
 - [订阅报价](data/subscriptions.json)按产品、套餐、地区、渠道和周期维护。更新前打开该条的 `sourceUrl`，核对价格与周期，再填写 `observedAt`。
