@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 PUBLIC = {"/", "/index.html", "/app.js", "/style.css", "/tokens.css",
-          "/data/models.json", "/data/subscriptions.json"}
+          "/data/models.json", "/data/subscriptions.json", "/prices.html", "/llms.txt"}
 
 
 class CatalogueHandler(SimpleHTTPRequestHandler):

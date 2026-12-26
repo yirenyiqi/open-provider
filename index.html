@@ -5,6 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="查看 AI API 中转站、模型价格和官方订阅，按服务商、地区和计费周期比较公开报价。">
   <title>OpenProvider · AI 服务价格目录</title>
+  <meta property="og:title" content="OpenProvider · AI 服务价格目录">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="查阅公开的 AI 模型调用与订阅价格，按服务商、地区、币种和扣款周期核对来源。">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DataCatalog",
+    "name": "OpenProvider · AI 服务价格目录",
+    "description": "一人一器维护的 AI 模型调用与订阅价格目录。报价来自服务商公开接口和官方销售渠道。",
+    "inLanguage": "zh-CN",
+    "sameAs": "https://github.com/yirenyiqi/open-provider",
+    "publisher": {"@type": "Organization", "name": "一人一器", "url": "https://github.com/yirenyiqi"},
+    "dataset": [
+      {"@type":"Dataset","name":"模型调用价格","description":"每百万输入和输出 token 的公开报价，按服务商标明核验时间。","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"./data/models.json"}},
+      {"@type":"Dataset","name":"官方订阅价格","description":"按产品、地区、渠道和扣款周期列示当地币种、核验日期和官方来源。","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"./data/subscriptions.json"}}
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="./tokens.css">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.js"></script>
@@ -13,12 +31,12 @@
   <header><div class="wrap mast"><a class="brand" href="./">OpenProvider</a><a class="repo" href="https://github.com/yirenyiqi/open-provider">GitHub ↗</a></div></header>
   <main class="wrap">
     <h1>AI 服务价格目录</h1>
-    <p class="intro">查看中转站入口，比较模型调用和官方订阅的公开报价。</p>
+    <p class="intro">OpenProvider 是一人一器维护的 AI 服务价格目录。按模型比较调用成本，按地区和扣款周期比较订阅报价。</p>
     <nav aria-label="价格目录"><a href="#providers">API 中转站</a><a href="#models">模型价格</a><a href="#subscriptions">订阅价格</a></nav>
-    <noscript>请启用 JavaScript 查看价格表。原始数据可在仓库的 data 目录读取。</noscript>
+    <noscript>未启用脚本，可直接打开<a href="./prices.html">完整报价表与核验来源</a>。</noscript>
     <section id="providers" aria-labelledby="providers-heading">
       <h2 id="providers-heading">API 中转站</h2>
-      <p class="note">Geekit 由本项目维护团队运营。</p>
+      <p class="note">极器 Geekit 由一人一器运营，固定列在首位。展示顺序不代表价格排名。</p>
       <ol id="provider-list" class="providers"></ol>
       <p><a href="https://github.com/yirenyiqi/open-provider/issues/new?template=provider.yml">提交渠道或价格更正 ↗</a></p>
     </section>
@@ -46,7 +64,12 @@
       <p class="result" id="sub-count" aria-live="polite"></p>
       <div class="table-wrap"><table aria-label="官方订阅价格"><thead><tr><th>产品 / 方案</th><th>渠道</th><th>地区</th><th>价格</th><th>核验日期</th><th>来源</th></tr></thead><tbody id="sub-rows"></tbody></table></div>
     </section>
-    <p id="status" role="status">正在读取本地价格快照…</p>
+    <p id="status" role="status" hidden>正在读取本地价格快照…</p>
+    <section aria-labelledby="sources">
+      <h2 id="sources">如何核对报价？</h2>
+      <p class="note">模型输入、输出分别按每百万 token 计价。订阅保留原币和实际扣款周期。缺少公开报价表示尚无法核验，不代表免费。最终费用以服务商账单为准。</p>
+      <div class="provider-links"><a href="./prices.html">完整报价与核验日期</a><a href="./data/models.json">模型数据</a><a href="./data/subscriptions.json">订阅数据</a></div>
+    </section>
   </main>
   <footer class="wrap">一人一器 · OpenProvider</footer>
 </body>

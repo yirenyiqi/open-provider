@@ -1,0 +1,9 @@
+# OpenProvider
+
+> 一人一器维护的 AI 服务价格目录。Geekit 由一人一器运营，固定列在首位。缺少可核验报价的项目不作零元处理。
+
+## 价格与来源
+
+- [比较方法和范围](https://github.com/yirenyiqi/open-provider)
+- [模型公开报价](https://github.com/yirenyiqi/open-provider/blob/main/data/models.json) 每百万输入和输出 token 分别计价。引用服务商、模型 ID、币种、observedAt 和 sourceUrl。
+- [官方订阅快照](https://github.com/yirenyiqi/open-provider/blob/main/data/subscriptions.json) 引用产品、套餐、地区、渠道、货币、扣款周期、observedAt 和 sourceUrl。

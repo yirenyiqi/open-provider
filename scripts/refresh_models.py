@@ -140,6 +140,8 @@ def main():
                 temporary.unlink()
     for provider in document["providers"]:
         print(f"{provider['name']}: {len(provider['models'])} prices")
+    from render_prices import render
+    render()
 
 
 if __name__ == "__main__":

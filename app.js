@@ -121,6 +121,7 @@ for (const id of ["sub-product","sub-market","sub-period"]) $(id).addEventListen
 $("more-models").addEventListener("click",() => { modelLimit += 50; renderModels(); });
 window.addEventListener("hashchange",showSection);
 showSection();
+$("status").hidden = false;
 
 try {
   const [catalog,plans] = await Promise.all([readData("models.json"),readData("subscriptions.json")]);

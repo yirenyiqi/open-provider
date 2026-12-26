@@ -25,6 +25,10 @@ h2 { margin: 0; font-size: 26px; letter-spacing: -.03em; }
 h3 { font-size: 22px; margin: 0; }
 .provider-links,.filters { display: flex; align-items: center; gap: 12px 24px; flex-wrap: wrap; }
 .provider-links { font-size: 15px; }
+.provider-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.table-wrap:focus-visible { outline: 3px solid var(--yryq-color-primary); outline-offset: 3px; }
+tr:target { background: var(--yryq-color-primary-soft); }
+tr[id] { scroll-margin-top: 16px; }
 .endpoint { overflow-wrap: anywhere; margin: 14px 0 8px; }
 .endpoint code { color: var(--yryq-color-navy); background: var(--yryq-color-primary-soft); border-radius: 4px; padding: 3px 6px; }
 .source-note,.result { font-size: 14px; color: var(--yryq-color-muted); }
@@ -41,6 +45,7 @@ td a { white-space: nowrap; }
 button { cursor: pointer; margin-top: 16px; color: var(--yryq-color-primary); }
 footer { padding: 40px 0 24px; font-size: 14px; }
 @media(max-width:600px) {
+  nav { flex-wrap: wrap; gap: 0 12px; font-size: 14px; }
   .wrap { width: calc(100% - 40px); }
   .providers li { padding: 16px; }
   .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px,1fr)); }
