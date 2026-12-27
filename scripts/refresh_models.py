@@ -59,7 +59,8 @@ def geekit_prices():
             if not channel.get("enabled"):
                 continue
             for entry in channel["models"]:
-                if (not entry.get("pricing_configured") or entry.get("model_type") != "text"
+                if (not entry.get("pricing_configured") or entry.get("trial_only")
+                        or entry.get("model_type") != "text"
                         or entry.get("quota_type") != 0 or entry.get("billing_expr")
                         or entry.get("billing_mode") == "tiered_expr" or entry.get("media_pricing")):
                     continue

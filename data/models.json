@@ -9,8 +9,297 @@
       "docsUrl": "https://vip.geekit.top/docs",
       "baseUrl": "https://api.vip.geekit.top/v1",
       "sourceUrl": "https://api.vip.geekit.top/api/model-marketplace",
-      "observedAt": "2026-12-21T09:49:06+00:00",
-      "models": []
+      "observedAt": "2026-12-27T04:36:21+00:00",
+      "models": [
+        {
+          "id": "chatgpt-4o-latest",
+          "name": "chatgpt-4o-latest",
+          "tier": "Vectrust",
+          "input": 5.0,
+          "output": 15.0,
+          "currency": "USD"
+        },
+        {
+          "id": "claude-haiku-4-5-20251001",
+          "name": "claude-haiku-4-5-20251001",
+          "tier": "Vectrust",
+          "input": 1.0,
+          "output": 5.0,
+          "currency": "USD"
+        },
+        {
+          "id": "claude-opus-4-5-20251101",
+          "name": "claude-opus-4-5-20251101",
+          "tier": "Vectrust",
+          "input": 5.0,
+          "output": 25.0,
+          "currency": "USD"
+        },
+        {
+          "id": "claude-opus-4-6",
+          "name": "claude-opus-4-6",
+          "tier": "Vectrust",
+          "input": 5.0,
+          "output": 25.0,
+          "currency": "USD"
+        },
+        {
+          "id": "claude-opus-4-6",
+          "name": "claude-opus-4-6",
+          "tier": "Meta",
+          "input": 5.0,
+          "output": 25.0,
+          "currency": "USD"
+        },
+        {
+          "id": "claude-opus-4-7",
+          "name": "claude-opus-4-7",
+          "tier": "Vectrust",
+          "input": 5.0,
+          "output": 25.0,
+          "currency": "USD"
+        },
+        {
+          "id": "claude-opus-4-7",
+          "name": "claude-opus-4-7",
+          "tier": "Meta",
+          "input": 5.0,
+          "output": 25.0,
+          "currency": "USD"
+        },
+        {
+          "id": "claude-opus-4-8",
+          "name": "claude-opus-4-8",
+          "tier": "Vectrust",
+          "input": 5.0,
+          "output": 25.0,
+          "currency": "USD"
+        },
+        {
+          "id": "claude-opus-4-8",
+          "name": "claude-opus-4-8",
+          "tier": "Meta",
+          "input": 5.0,
+          "output": 25.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-3.5-turbo",
+          "name": "gpt-3.5-turbo",
+          "tier": "Vectrust",
+          "input": 0.5,
+          "output": 1.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-3.5-turbo-0125",
+          "name": "gpt-3.5-turbo-0125",
+          "tier": "Vectrust",
+          "input": 0.5,
+          "output": 1.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-3.5-turbo-1106",
+          "name": "gpt-3.5-turbo-1106",
+          "tier": "Vectrust",
+          "input": 1.0,
+          "output": 2.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-3.5-turbo-16k",
+          "name": "gpt-3.5-turbo-16k",
+          "tier": "Vectrust",
+          "input": 3.0,
+          "output": 6.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4-vision-preview",
+          "name": "gpt-4-vision-preview",
+          "tier": "Vectrust",
+          "input": 10.0,
+          "output": 20.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4.1",
+          "name": "gpt-4.1",
+          "tier": "Vectrust",
+          "input": 2.0,
+          "output": 4.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4.1-2025-04-14",
+          "name": "gpt-4.1-2025-04-14",
+          "tier": "Vectrust",
+          "input": 2.0,
+          "output": 4.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4.1-mini",
+          "name": "gpt-4.1-mini",
+          "tier": "Vectrust",
+          "input": 0.4,
+          "output": 0.8,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4.1-mini-2025-04-14",
+          "name": "gpt-4.1-mini-2025-04-14",
+          "tier": "Vectrust",
+          "input": 0.4,
+          "output": 0.8,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4.1-nano",
+          "name": "gpt-4.1-nano",
+          "tier": "Vectrust",
+          "input": 0.1,
+          "output": 0.2,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4.1-nano-2025-04-14",
+          "name": "gpt-4.1-nano-2025-04-14",
+          "tier": "Vectrust",
+          "input": 0.1,
+          "output": 0.2,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4o",
+          "name": "gpt-4o",
+          "tier": "Vectrust",
+          "input": 2.5,
+          "output": 10.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4o-2024-05-13",
+          "name": "gpt-4o-2024-05-13",
+          "tier": "Vectrust",
+          "input": 5.0,
+          "output": 15.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4o-2024-08-06",
+          "name": "gpt-4o-2024-08-06",
+          "tier": "Vectrust",
+          "input": 2.5,
+          "output": 10.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4o-2024-11-20",
+          "name": "gpt-4o-2024-11-20",
+          "tier": "Vectrust",
+          "input": 2.5,
+          "output": 10.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4o-mini",
+          "name": "gpt-4o-mini",
+          "tier": "Vectrust",
+          "input": 0.15,
+          "output": 0.6,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-4o-mini-2024-07-18",
+          "name": "gpt-4o-mini-2024-07-18",
+          "tier": "Vectrust",
+          "input": 0.15,
+          "output": 0.6,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-5",
+          "name": "gpt-5",
+          "tier": "Vectrust",
+          "input": 1.25,
+          "output": 10.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-5-mini",
+          "name": "gpt-5-mini",
+          "tier": "Vectrust",
+          "input": 0.25,
+          "output": 2.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-5-nano",
+          "name": "gpt-5-nano",
+          "tier": "Vectrust",
+          "input": 0.05,
+          "output": 0.4,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-5.5",
+          "name": "gpt-5.5",
+          "tier": "PCP",
+          "input": 5.0,
+          "output": 30.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-5.5",
+          "name": "gpt-5.5",
+          "tier": "Vectrust",
+          "input": 5.0,
+          "output": 30.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-5.6-sol",
+          "name": "gpt-5.6-sol",
+          "tier": "Vectrust",
+          "input": 5.0,
+          "output": 30.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-5.6-sol",
+          "name": "gpt-5.6-sol",
+          "tier": "Meta",
+          "input": 5.0,
+          "output": 30.0,
+          "currency": "USD"
+        },
+        {
+          "id": "gpt-5.6-terra",
+          "name": "gpt-5.6-terra",
+          "tier": "Vectrust",
+          "input": 2.5,
+          "output": 15.0,
+          "currency": "USD"
+        },
+        {
+          "id": "o3-mini",
+          "name": "o3-mini",
+          "tier": "Vectrust",
+          "input": 1.1,
+          "output": 4.4,
+          "currency": "USD"
+        },
+        {
+          "id": "o3-mini-2025-01-31",
+          "name": "o3-mini-2025-01-31",
+          "tier": "Vectrust",
+          "input": 1.1,
+          "output": 4.4,
+          "currency": "USD"
+        }
+      ]
     },
     {
       "id": "openrouter",
@@ -20,7 +309,7 @@
       "docsUrl": "https://openrouter.ai/docs/quickstart",
       "baseUrl": "https://openrouter.ai/api/v1",
       "sourceUrl": "https://openrouter.ai/api/v1/models",
-      "observedAt": "2026-12-21T09:49:08+00:00",
+      "observedAt": "2026-12-27T04:36:22+00:00",
       "models": [
         {
           "id": "aion-labs/aion-2.0",
@@ -74,8 +363,8 @@
         {
           "id": "amazon/ergo-1.0:batch",
           "name": "Amazon Ergo (batch)",
-          "input": 0.5,
-          "output": 1.5,
+          "input": 0.485,
+          "output": 1.466,
           "currency": "USD"
         },
         {
@@ -296,6 +585,20 @@
           "currency": "USD"
         },
         {
+          "id": "anthropic/claude-opus-5.6",
+          "name": "Anthropic: Claude Opus 5.6",
+          "input": 4.0,
+          "output": 20.0,
+          "currency": "USD"
+        },
+        {
+          "id": "anthropic/claude-opus-5.6:batch",
+          "name": "Anthropic: Claude Opus 5.6 (batch)",
+          "input": 2.0,
+          "output": 10.0,
+          "currency": "USD"
+        },
+        {
           "id": "anthropic/claude-opus-5:batch",
           "name": "Anthropic: Claude Opus 5 (batch)",
           "input": 2.5,
@@ -340,6 +643,20 @@
         {
           "id": "anthropic/claude-sonnet-5.5:batch",
           "name": "Anthropic: Claude Sonnet 5.5 (batch)",
+          "input": 1.0,
+          "output": 5.0,
+          "currency": "USD"
+        },
+        {
+          "id": "anthropic/claude-sonnet-5.6",
+          "name": "Anthropic: Claude Sonnet 5.6",
+          "input": 2.0,
+          "output": 10.0,
+          "currency": "USD"
+        },
+        {
+          "id": "anthropic/claude-sonnet-5.6:batch",
+          "name": "Anthropic: Claude Sonnet 5.6 (batch)",
           "input": 1.0,
           "output": 5.0,
           "currency": "USD"
@@ -396,8 +713,8 @@
         {
           "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
           "name": "Venice: Uncensored",
-          "input": 0.2,
-          "output": 0.9,
+          "input": 0.1,
+          "output": 0.45,
           "currency": "USD"
         },
         {
@@ -485,6 +802,13 @@
           "currency": "USD"
         },
         {
+          "id": "deepseek/deepseek-v3.2:tee",
+          "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+          "input": 0.26,
+          "output": 0.42,
+          "currency": "USD"
+        },
+        {
           "id": "deepseek/deepseek-v4-flash",
           "name": "DeepSeek: DeepSeek V4 Flash 0423",
           "input": 0.09,
@@ -515,8 +839,8 @@
         {
           "id": "deepseek/deepseek-v4-pro",
           "name": "DeepSeek: DeepSeek V4 Pro 0423",
-          "input": 0.888188,
-          "output": 1.5082,
+          "input": 0.89,
+          "output": 1.5069,
           "currency": "USD"
         },
         {
@@ -529,15 +853,15 @@
         {
           "id": "deepseek/deepseek-v4.1-flash",
           "name": "DeepSeek: DeepSeek V4.1 Flash",
-          "input": 0.13,
-          "output": 0.59,
+          "input": 0.05,
+          "output": 0.24,
           "currency": "USD"
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-1017",
           "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-          "input": 0.098,
-          "output": 0.294,
+          "input": 0.04,
+          "output": 0.3,
           "currency": "USD"
         },
         {
@@ -557,22 +881,22 @@
         {
           "id": "deepseek/deepseek-v4.1-flash-1214",
           "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-          "input": 0.034,
-          "output": 0.6,
+          "input": 0.02,
+          "output": 0.1,
           "currency": "USD"
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-1214:batch",
           "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-          "input": 0.045,
-          "output": 0.191,
+          "input": 0.026,
+          "output": 0.151,
           "currency": "USD"
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-1214:tee",
           "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-          "input": 0.55,
-          "output": 1.4,
+          "input": 0.2,
+          "output": 1.05,
           "currency": "USD"
         },
         {
@@ -824,7 +1148,7 @@
           "id": "google/gemma-3-27b-it",
           "name": "Google: Gemma 3 27B",
           "input": 0.08,
-          "output": 0.16,
+          "output": 0.45,
           "currency": "USD"
         },
         {
@@ -837,8 +1161,8 @@
         {
           "id": "google/gemma-4-26b-a4b-it",
           "name": "Google: Gemma 4 26B A4B ",
-          "input": 0.075,
-          "output": 0.225,
+          "input": 0.05625,
+          "output": 0.16875,
           "currency": "USD"
         },
         {
@@ -891,13 +1215,6 @@
           "currency": "USD"
         },
         {
-          "id": "inclusionai/ling-3.0-flash",
-          "name": "inclusionAI: Ling 3.0 Flash",
-          "input": 0.021,
-          "output": 0.063,
-          "currency": "USD"
-        },
-        {
           "id": "inclusionai/ling-3.1-flash",
           "name": "inclusionAI: Ling 3.1 Flash",
           "input": 0.075,
@@ -942,8 +1259,8 @@
         {
           "id": "juice/juice-1",
           "name": "MagicPath: Juice 1",
-          "input": 3.2,
-          "output": 17.6,
+          "input": 4.0,
+          "output": 22.0,
           "currency": "USD"
         },
         {
@@ -984,8 +1301,8 @@
         {
           "id": "meta-llama/llama-3.1-8b-instruct",
           "name": "Meta: Llama 3.1 8B Instruct",
-          "input": 0.05,
-          "output": 0.08,
+          "input": 0.02,
+          "output": 0.04,
           "currency": "USD"
         },
         {
@@ -1241,6 +1558,13 @@
           "currency": "USD"
         },
         {
+          "id": "mistralai/mistral-nemo:tee",
+          "name": "Mistral: Mistral Nemo (TEE)",
+          "input": 0.03,
+          "output": 0.03,
+          "currency": "USD"
+        },
+        {
           "id": "mistralai/mistral-small-24b-instruct-2501",
           "name": "Mistral: Mistral Small 3",
           "input": 0.05,
@@ -1320,8 +1644,8 @@
         {
           "id": "moonshotai/kimi-k3.1-pro",
           "name": "MoonshotAI: Kimi K3.1 Pro",
-          "input": 0.2298,
-          "output": 8.991,
+          "input": 0.3,
+          "output": 8.0,
           "currency": "USD"
         },
         {
@@ -1332,17 +1656,24 @@
           "currency": "USD"
         },
         {
+          "id": "moonshotai/kimi-k3.1-pro:tee",
+          "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+          "input": 2.0,
+          "output": 10.0,
+          "currency": "USD"
+        },
+        {
+          "id": "moonshotai/kimi-k3.2-flash",
+          "name": "MoonshotAI: Kimi K3.2 Flash",
+          "input": 0.3,
+          "output": 1.2,
+          "currency": "USD"
+        },
+        {
           "id": "moonshotai/kimi-k3:batch",
           "name": "MoonshotAI: Kimi K3 (batch)",
           "input": 2.28,
           "output": 11.4,
-          "currency": "USD"
-        },
-        {
-          "id": "moonshotai/kimi-k3:tee",
-          "name": "MoonshotAI: Kimi K3 (TEE)",
-          "input": 1.85,
-          "output": 9.5,
           "currency": "USD"
         },
         {
@@ -1378,20 +1709,6 @@
           "name": "Nex AGI: Nex-IC",
           "input": 0.6,
           "output": 2.4,
-          "currency": "USD"
-        },
-        {
-          "id": "nousresearch/hermes-4-405b",
-          "name": "Nous: Hermes 4 405B",
-          "input": 1.0,
-          "output": 3.0,
-          "currency": "USD"
-        },
-        {
-          "id": "nvidia/nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-          "input": 0.06,
-          "output": 0.24,
           "currency": "USD"
         },
         {
@@ -1768,8 +2085,8 @@
         {
           "id": "openai/gpt-5.6-sol",
           "name": "OpenAI: GPT-5.6 Sol",
-          "input": 5.0,
-          "output": 30.0,
+          "input": 5.5,
+          "output": 33.0,
           "currency": "USD"
         },
         {
@@ -1990,6 +2307,13 @@
           "currency": "USD"
         },
         {
+          "id": "openai/gpt-6.2-cyber",
+          "name": "OpenAI: GPT-6.2 Cyber",
+          "input": 40.0,
+          "output": 200.0,
+          "currency": "USD"
+        },
+        {
           "id": "openai/gpt-6.2-sol",
           "name": "OpenAI: GPT-6.2 Sol",
           "input": 2.0,
@@ -2041,8 +2365,8 @@
         {
           "id": "openai/gpt-oss-120b",
           "name": "OpenAI: gpt-oss-120b",
-          "input": 0.037,
-          "output": 0.17,
+          "input": 0.09,
+          "output": 0.36,
           "currency": "USD"
         },
         {
@@ -2050,6 +2374,13 @@
           "name": "OpenAI: gpt-oss-120b (batch)",
           "input": 0.0296,
           "output": 0.136,
+          "currency": "USD"
+        },
+        {
+          "id": "openai/gpt-oss-120b:tee",
+          "name": "OpenAI: gpt-oss-120b (TEE)",
+          "input": 0.09,
+          "output": 0.36,
           "currency": "USD"
         },
         {
@@ -2085,6 +2416,13 @@
           "name": "Particle AI: Particle-1",
           "input": 0.07,
           "output": 0.5,
+          "currency": "USD"
+        },
+        {
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle AI: Particle-1 (free)",
+          "input": 0.0,
+          "output": 0.0,
           "currency": "USD"
         },
         {
@@ -2216,8 +2554,15 @@
         {
           "id": "qwen/qwen3-30b-a3b-instruct-2507",
           "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-          "input": 0.1,
+          "input": 0.09,
           "output": 0.3,
+          "currency": "USD"
+        },
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+          "input": 0.1,
+          "output": 0.32,
           "currency": "USD"
         },
         {
@@ -2256,9 +2601,16 @@
           "currency": "USD"
         },
         {
+          "id": "qwen/qwen3-coder-next:tee",
+          "name": "Qwen: Qwen3 Coder Next (TEE)",
+          "input": 0.11,
+          "output": 0.8,
+          "currency": "USD"
+        },
+        {
           "id": "qwen/qwen3-next-80b-a3b-instruct",
           "name": "Qwen: Qwen3 Next 80B A3B Instruct",
-          "input": 0.1,
+          "input": 0.09,
           "output": 1.1,
           "currency": "USD"
         },
@@ -2274,6 +2626,13 @@
           "name": "Qwen: Qwen3 VL 30B A3B Instruct",
           "input": 0.15,
           "output": 0.6,
+          "currency": "USD"
+        },
+        {
+          "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+          "input": 0.17,
+          "output": 0.65,
           "currency": "USD"
         },
         {
@@ -2307,15 +2666,15 @@
         {
           "id": "qwen/qwen3.5-35b-a3b",
           "name": "Qwen: Qwen3.5-35B-A3B",
-          "input": 0.065,
-          "output": 0.75,
+          "input": 0.14,
+          "output": 1.0,
           "currency": "USD"
         },
         {
           "id": "qwen/qwen3.5-397b-a17b",
           "name": "Qwen: Qwen3.5 397B A17B",
-          "input": 0.45,
-          "output": 3.0,
+          "input": 0.5,
+          "output": 3.6,
           "currency": "USD"
         },
         {
@@ -2419,8 +2778,8 @@
         {
           "id": "qwen/qwen3.8-27b",
           "name": "Qwen: Qwen3.8 27B",
-          "input": 0.06,
-          "output": 1.96,
+          "input": 0.04,
+          "output": 2.3,
           "currency": "USD"
         },
         {
@@ -2606,9 +2965,9 @@
           "currency": "USD"
         },
         {
-          "id": "scaledown/toolcall-fast:free",
-          "name": "ScaleDown: Toolcall Fast (free)",
-          "input": 0.0,
+          "id": "scaledown/toolcall-fast",
+          "name": "ScaleDown: Toolcall Fast",
+          "input": 0.04,
           "output": 0.0,
           "currency": "USD"
         },
@@ -2631,6 +2990,13 @@
           "name": "StepFun: Step 5",
           "input": 1.0,
           "output": 2.7,
+          "currency": "USD"
+        },
+        {
+          "id": "subquadratic/subq-savant-1.5",
+          "name": "Subquadratic: SubQ Savant 1.5",
+          "input": 0.05,
+          "output": 0.25,
           "currency": "USD"
         },
         {
@@ -2664,8 +3030,22 @@
         {
           "id": "tencent/hy4-flash",
           "name": "Tencent: Hy4 flash",
-          "input": 0.07,
-          "output": 0.281,
+          "input": 0.035,
+          "output": 0.1405,
+          "currency": "USD"
+        },
+        {
+          "id": "tencent/hy4.1-flash",
+          "name": "Tencent: Hy4.1 flash",
+          "input": 0.035,
+          "output": 0.1405,
+          "currency": "USD"
+        },
+        {
+          "id": "tencent/hy4.1-flash:tee",
+          "name": "Tencent: Hy4.1 flash (TEE)",
+          "input": 0.15,
+          "output": 0.6,
           "currency": "USD"
         },
         {
@@ -2722,13 +3102,6 @@
           "name": "Thinking Machines: Inkling 2 Small (TEE)",
           "input": 0.3,
           "output": 1.0,
-          "currency": "USD"
-        },
-        {
-          "id": "thinkingmachines/inkling-small",
-          "name": "Thinking Machines: Inkling Small",
-          "input": 0.45,
-          "output": 1.2,
           "currency": "USD"
         },
         {
@@ -2930,15 +3303,15 @@
         {
           "id": "z-ai/glm-5.3",
           "name": "Z.ai: GLM 5.3",
-          "input": 0.0774,
-          "output": 1.554,
+          "input": 0.45,
+          "output": 2.0,
           "currency": "USD"
         },
         {
           "id": "z-ai/glm-5.3-flash",
           "name": "Z.ai: GLM 5.3 Flash",
-          "input": 0.042,
-          "output": 0.184,
+          "input": 0.075,
+          "output": 0.25,
           "currency": "USD"
         },
         {
@@ -2991,6 +3364,13 @@
           "currency": "USD"
         },
         {
+          "id": "z-ai/glm-5.3:tee",
+          "name": "Z.ai: GLM 5.3 (TEE)",
+          "input": 1.8,
+          "output": 5.75,
+          "currency": "USD"
+        },
+        {
           "id": "z-ai/glm-5.4",
           "name": "Z.ai: GLM 5.4",
           "input": 1.4,
@@ -3035,15 +3415,15 @@
         {
           "id": "~deepseek/deepseek-flash-latest",
           "name": "DeepSeek: DeepSeek Flash Latest",
-          "input": 0.034,
-          "output": 0.6,
+          "input": 0.02,
+          "output": 0.1,
           "currency": "USD"
         },
         {
           "id": "~deepseek/deepseek-flash-latest:tee",
           "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
-          "input": 0.55,
-          "output": 1.4,
+          "input": 0.2,
+          "output": 1.05,
           "currency": "USD"
         },
         {
@@ -3103,17 +3483,17 @@
           "currency": "USD"
         },
         {
-          "id": "~moonshotai/kimi-latest:tee",
-          "name": "MoonshotAI: Kimi Latest (TEE)",
-          "input": 1.85,
-          "output": 9.5,
+          "id": "~moonshotai/kimi-pro-latest",
+          "name": "MoonshotAI: Kimi Pro Latest",
+          "input": 0.3,
+          "output": 8.0,
           "currency": "USD"
         },
         {
-          "id": "~moonshotai/kimi-pro-latest",
-          "name": "MoonshotAI: Kimi Pro Latest",
-          "input": 0.2298,
-          "output": 8.991,
+          "id": "~moonshotai/kimi-pro-latest:tee",
+          "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+          "input": 2.0,
+          "output": 10.0,
           "currency": "USD"
         },
         {
@@ -3168,8 +3548,8 @@
         {
           "id": "~z-ai/glm-flash-latest",
           "name": "Z.ai: GLM Flash Latest",
-          "input": 0.042,
-          "output": 0.184,
+          "input": 0.075,
+          "output": 0.25,
           "currency": "USD"
         },
         {
@@ -3191,6 +3571,13 @@
           "name": "Z.ai: GLM Latest (free)",
           "input": 0.0,
           "output": 0.0,
+          "currency": "USD"
+        },
+        {
+          "id": "~z-ai/glm-latest:tee",
+          "name": "Z.ai: GLM Latest (TEE)",
+          "input": 1.8,
+          "output": 5.75,
           "currency": "USD"
         }
       ]

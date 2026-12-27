@@ -11,494 +11,546 @@
 <link rel="stylesheet" href="./tokens.css"><link rel="stylesheet" href="./style.css"></head>
 <body><header><div class="wrap mast"><a class="brand" href="./">OpenProvider</a><a href="./#models">筛选报价</a></div></header>
 <main class="wrap"><h1>模型与订阅完整报价</h1>
-<p class="intro">模型输入、输出分别按每百万 token 计费。订阅以当地币种和实际扣款周期列示。报价以所示核验时间为准，请在购买前查看官方来源。</p>
-<nav><a href="#models">模型调用</a><a href="#subscriptions">官方订阅</a></nav>
-<p id="models">Geekit 由一人一器运营，固定列在首位。缺价表示尚无法核验。</p>
-<section><h2>Geekit</h2><p class="note">核验时间 <time datetime="2026-12-21T09:49:06+00:00">2026-12-21T09:49:06+00:00</time> · <a href="https://api.vip.geekit.top/api/model-marketplace">官方来源</a></p><p>本次未取得可核验的公开 token 报价。</p></section><section><h2>OpenRouter</h2><p class="note">核验时间 <time datetime="2026-12-21T09:49:08+00:00">2026-12-21T09:49:08+00:00</time> · <a href="https://openrouter.ai/api/v1/models">官方来源</a></p><div class="table-wrap" tabindex="0" role="region" aria-label="OpenRouter 模型报价"><table aria-label="OpenRouter 模型报价"><thead><tr><th scope="col">模型 ID</th><th scope="col">档位</th><th scope="col">货币</th><th scope="col">输入 / 1M</th><th scope="col">输出 / 1M</th></tr></thead>
+<p class="intro">点击模型 ID 或产品名可定位并分享这条报价。链接指向最新快照，引用时请注明核验时间。购买前请核对官方来源。</p>
+<nav aria-label="报价分区"><a href="#models">模型调用</a><a href="#provider-geekit">Geekit</a><a href="#provider-openrouter">OpenRouter</a><a href="#subscriptions">官方订阅</a></nav>
+<p id="models">比较调用价格时，请核对模型 ID、档位和币种。输入与输出按每百万 token 分别计算，其他费用以账单为准。缺价表示尚无法核验，不能按免费计算。Geekit 由一人一器运营，固定列在首位。</p>
+<section id="provider-geekit"><h2>Geekit</h2><p class="note">31 个模型 ID，共 36 条报价。每百万 token 分列输入和输出价格。核验时间 <time datetime="2026-12-27T04:36:21+00:00">2026-12-27T04:36:21+00:00</time> · <a href="https://api.vip.geekit.top/api/model-marketplace">官方来源</a></p><div class="table-wrap" tabindex="0" role="region" aria-label="Geekit 模型报价"><table aria-label="Geekit 模型报价"><thead><tr><th scope="col">模型 ID</th><th scope="col">档位</th><th scope="col">货币</th><th scope="col">输入 / 1M</th><th scope="col">输出 / 1M</th></tr></thead>
 <tbody>
-<tr><td>aion-labs/aion-2.0</td><td>—</td><td>USD</td><td>0.8</td><td>1.6</td></tr>
-<tr><td>aion-labs/aion-3.0</td><td>—</td><td>USD</td><td>3.0</td><td>6.0</td></tr>
-<tr><td>aion-labs/aion-3.0-mini</td><td>—</td><td>USD</td><td>0.7</td><td>1.4</td></tr>
-<tr><td>aion-labs/aion-3.5</td><td>—</td><td>USD</td><td>3.0</td><td>6.0</td></tr>
-<tr><td>aion-labs/aion-3.5-mini</td><td>—</td><td>USD</td><td>0.7</td><td>1.4</td></tr>
-<tr><td>aion-labs/aion-rp-llama-3.1-8b</td><td>—</td><td>USD</td><td>0.8</td><td>1.6</td></tr>
-<tr><td>amazon/ergo-1.0</td><td>—</td><td>USD</td><td>1.0</td><td>3.0</td></tr>
-<tr><td>amazon/ergo-1.0:batch</td><td>—</td><td>USD</td><td>0.5</td><td>1.5</td></tr>
-<tr><td>amazon/ergo-1.0:tee</td><td>—</td><td>USD</td><td>0.85</td><td>2.65</td></tr>
-<tr><td>amazon/nova-2-lite-v1</td><td>—</td><td>USD</td><td>0.33</td><td>2.75</td></tr>
-<tr><td>amazon/nova-lite-v1</td><td>—</td><td>USD</td><td>0.06</td><td>0.24</td></tr>
-<tr><td>amazon/nova-micro-v1</td><td>—</td><td>USD</td><td>0.035</td><td>0.14</td></tr>
-<tr><td>amazon/nova-pro-v1</td><td>—</td><td>USD</td><td>0.8</td><td>3.2</td></tr>
-<tr><td>anthropic/claude-fable-5</td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
-<tr><td>anthropic/claude-fable-5.1</td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
-<tr><td>anthropic/claude-fable-5.1:batch</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>anthropic/claude-fable-5.2</td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
-<tr><td>anthropic/claude-fable-5.2:batch</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>anthropic/claude-fable-5:batch</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>anthropic/claude-haiku-4.5</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>anthropic/claude-haiku-4.5:batch</td><td>—</td><td>USD</td><td>0.5</td><td>2.5</td></tr>
-<tr><td>anthropic/claude-haiku-5.5</td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
-<tr><td>anthropic/claude-haiku-5.5:batch</td><td>—</td><td>USD</td><td>0.05</td><td>0.25</td></tr>
-<tr><td>anthropic/claude-mythos-5</td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
-<tr><td>anthropic/claude-mythos-5.1</td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
-<tr><td>anthropic/claude-mythos-5.2</td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
-<tr><td>anthropic/claude-opus-4.1</td><td>—</td><td>USD</td><td>15.0</td><td>75.0</td></tr>
-<tr><td>anthropic/claude-opus-4.1:batch</td><td>—</td><td>USD</td><td>7.5</td><td>37.5</td></tr>
-<tr><td>anthropic/claude-opus-4.5</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>anthropic/claude-opus-4.5:batch</td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
-<tr><td>anthropic/claude-opus-4.6</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>anthropic/claude-opus-4.6:batch</td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
-<tr><td>anthropic/claude-opus-4.7</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>anthropic/claude-opus-4.7:batch</td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
-<tr><td>anthropic/claude-opus-4.8</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>anthropic/claude-opus-4.8:batch</td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
-<tr><td>anthropic/claude-opus-5</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>anthropic/claude-opus-5.5</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>anthropic/claude-opus-5.5:batch</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>anthropic/claude-opus-5:batch</td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
-<tr><td>anthropic/claude-sonnet-4.5</td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
-<tr><td>anthropic/claude-sonnet-4.6</td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
-<tr><td>anthropic/claude-sonnet-4.6:batch</td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
-<tr><td>anthropic/claude-sonnet-5</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>anthropic/claude-sonnet-5.5</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>anthropic/claude-sonnet-5.5:batch</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>anthropic/claude-sonnet-5:batch</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>baidu/ernie-5.5-flash-preview</td><td>—</td><td>USD</td><td>0.28</td><td>1.13</td></tr>
-<tr><td>baidu/ernie-light-dt-1.0-intl</td><td>—</td><td>USD</td><td>1.13</td><td>3.94</td></tr>
-<tr><td>bytedance-seed/seed-2-1-turbo</td><td>—</td><td>USD</td><td>0.5</td><td>2.5</td></tr>
-<tr><td>bytedance-seed/seed-2.0-lite</td><td>—</td><td>USD</td><td>0.25</td><td>2.0</td></tr>
-<tr><td>bytedance-seed/seed-2.0-mini</td><td>—</td><td>USD</td><td>0.1</td><td>0.4</td></tr>
-<tr><td>bytedance/ui-tars-1.5-7b</td><td>—</td><td>USD</td><td>0.1</td><td>0.2</td></tr>
-<tr><td>cognitivecomputations/dolphin-mistral-24b-venice-edition</td><td>—</td><td>USD</td><td>0.2</td><td>0.9</td></tr>
-<tr><td>cohere/command-a</td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
-<tr><td>cohere/command-a-plus</td><td>—</td><td>USD</td><td>0.3</td><td>1.5</td></tr>
-<tr><td>cohere/command-r-08-2024</td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
-<tr><td>cohere/command-r-plus-08-2024</td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
-<tr><td>cohere/command-r7b-12-2024</td><td>—</td><td>USD</td><td>0.0375</td><td>0.15</td></tr>
-<tr><td>deepseek/deepseek-chat</td><td>—</td><td>USD</td><td>0.2574</td><td>1.0287</td></tr>
-<tr><td>deepseek/deepseek-chat-v3-0324</td><td>—</td><td>USD</td><td>0.25</td><td>1.0</td></tr>
-<tr><td>deepseek/deepseek-chat-v3.1</td><td>—</td><td>USD</td><td>0.25</td><td>0.95</td></tr>
-<tr><td>deepseek/deepseek-r1-0528</td><td>—</td><td>USD</td><td>0.5</td><td>2.15</td></tr>
-<tr><td>deepseek/deepseek-v3.1-terminus</td><td>—</td><td>USD</td><td>0.27</td><td>1.0</td></tr>
-<tr><td>deepseek/deepseek-v3.2</td><td>—</td><td>USD</td><td>0.26</td><td>0.38</td></tr>
-<tr><td>deepseek/deepseek-v3.2-exp</td><td>—</td><td>USD</td><td>0.27</td><td>0.41</td></tr>
-<tr><td>deepseek/deepseek-v4-flash</td><td>—</td><td>USD</td><td>0.09</td><td>0.18</td></tr>
-<tr><td>deepseek/deepseek-v4-flash-0731</td><td>—</td><td>USD</td><td>0.06</td><td>0.18</td></tr>
-<tr><td>deepseek/deepseek-v4-flash-0731:batch</td><td>—</td><td>USD</td><td>0.048</td><td>0.144</td></tr>
-<tr><td>deepseek/deepseek-v4-flash-vision-exp</td><td>—</td><td>USD</td><td>0.2156</td><td>0.6468</td></tr>
-<tr><td>deepseek/deepseek-v4-pro</td><td>—</td><td>USD</td><td>0.888188</td><td>1.5082</td></tr>
-<tr><td>deepseek/deepseek-v4-pro-0813</td><td>—</td><td>USD</td><td>1.32</td><td>3.96</td></tr>
-<tr><td>deepseek/deepseek-v4.1-flash</td><td>—</td><td>USD</td><td>0.13</td><td>0.59</td></tr>
-<tr><td>deepseek/deepseek-v4.1-flash-1017</td><td>—</td><td>USD</td><td>0.098</td><td>0.294</td></tr>
-<tr><td>deepseek/deepseek-v4.1-flash-1017:batch</td><td>—</td><td>USD</td><td>0.035</td><td>0.149</td></tr>
-<tr><td>deepseek/deepseek-v4.1-flash-1017:tee</td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
-<tr><td>deepseek/deepseek-v4.1-flash-1214</td><td>—</td><td>USD</td><td>0.034</td><td>0.6</td></tr>
-<tr><td>deepseek/deepseek-v4.1-flash-1214:batch</td><td>—</td><td>USD</td><td>0.045</td><td>0.191</td></tr>
-<tr><td>deepseek/deepseek-v4.1-flash-1214:tee</td><td>—</td><td>USD</td><td>0.55</td><td>1.4</td></tr>
-<tr><td>deepseek/deepseek-v4.1-flash:batch</td><td>—</td><td>USD</td><td>0.05</td><td>0.15</td></tr>
-<tr><td>elorian/glimpse</td><td>—</td><td>USD</td><td>0.6</td><td>3.0</td></tr>
-<tr><td>fireworks/ember-1</td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
-<tr><td>google/gemini-2.5-flash-lite</td><td>—</td><td>USD</td><td>0.1</td><td>0.4</td></tr>
-<tr><td>google/gemini-2.5-pro-preview</td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
-<tr><td>google/gemini-3-flash-preview</td><td>—</td><td>USD</td><td>0.5</td><td>3.0</td></tr>
-<tr><td>google/gemini-3-flash-preview:batch</td><td>—</td><td>USD</td><td>0.25</td><td>1.5</td></tr>
-<tr><td>google/gemini-3.1-flash-lite</td><td>—</td><td>USD</td><td>0.25</td><td>1.5</td></tr>
-<tr><td>google/gemini-3.1-flash-lite-preview</td><td>—</td><td>USD</td><td>0.25</td><td>1.5</td></tr>
-<tr><td>google/gemini-3.1-flash-lite:batch</td><td>—</td><td>USD</td><td>0.125</td><td>0.75</td></tr>
-<tr><td>google/gemini-3.1-pro-preview</td><td>—</td><td>USD</td><td>2.0</td><td>12.0</td></tr>
-<tr><td>google/gemini-3.1-pro-preview-customtools</td><td>—</td><td>USD</td><td>2.0</td><td>12.0</td></tr>
-<tr><td>google/gemini-3.1-pro-preview:batch</td><td>—</td><td>USD</td><td>1.0</td><td>6.0</td></tr>
-<tr><td>google/gemini-3.5-flash</td><td>—</td><td>USD</td><td>1.5</td><td>9.0</td></tr>
-<tr><td>google/gemini-3.5-flash-lite</td><td>—</td><td>USD</td><td>0.3</td><td>2.5</td></tr>
-<tr><td>google/gemini-3.5-flash-lite:batch</td><td>—</td><td>USD</td><td>0.15</td><td>1.25</td></tr>
-<tr><td>google/gemini-3.5-flash:batch</td><td>—</td><td>USD</td><td>0.75</td><td>4.5</td></tr>
-<tr><td>google/gemini-3.6-flash</td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
-<tr><td>google/gemini-3.6-flash:batch</td><td>—</td><td>USD</td><td>0.375</td><td>1.875</td></tr>
-<tr><td>google/gemini-3.7-flash</td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
-<tr><td>google/gemini-3.7-flash:batch</td><td>—</td><td>USD</td><td>0.375</td><td>1.875</td></tr>
-<tr><td>google/gemini-3.8-flash</td><td>—</td><td>USD</td><td>0.825</td><td>4.125</td></tr>
-<tr><td>google/gemini-3.8-flash:batch</td><td>—</td><td>USD</td><td>0.375</td><td>1.875</td></tr>
-<tr><td>google/gemini-4-argon</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>google/gemini-4-argon:batch</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>google/gemini-4-carbon</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>google/gemini-4-carbon:batch</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>google/gemini-4-hydrogen</td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
-<tr><td>google/gemini-4-hydrogen:batch</td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
-<tr><td>google/gemini-4-neon</td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
-<tr><td>google/gemini-4-neon:batch</td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
-<tr><td>google/gemini-helium</td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
-<tr><td>google/gemini-helium:batch</td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
-<tr><td>google/gemma-2-27b-it</td><td>—</td><td>USD</td><td>0.65</td><td>0.65</td></tr>
-<tr><td>google/gemma-3-12b-it</td><td>—</td><td>USD</td><td>0.05</td><td>0.15</td></tr>
-<tr><td>google/gemma-3-27b-it</td><td>—</td><td>USD</td><td>0.08</td><td>0.16</td></tr>
-<tr><td>google/gemma-3-4b-it</td><td>—</td><td>USD</td><td>0.05</td><td>0.1</td></tr>
-<tr><td>google/gemma-4-26b-a4b-it</td><td>—</td><td>USD</td><td>0.075</td><td>0.225</td></tr>
-<tr><td>google/gemma-4-26b-a4b-it:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>google/gemma-4-26b-a4b-it:tee</td><td>—</td><td>USD</td><td>0.032</td><td>0.117</td></tr>
-<tr><td>google/gemma-4-31b-it</td><td>—</td><td>USD</td><td>0.2</td><td>0.4</td></tr>
-<tr><td>google/gemma-4-31b-it:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>google/gemma-4-31b-it:tee</td><td>—</td><td>USD</td><td>0.096</td><td>0.296</td></tr>
-<tr><td>gryphe/mythomax-l2-13b</td><td>—</td><td>USD</td><td>0.08</td><td>0.11</td></tr>
-<tr><td>ibm-granite/granite-4.2-8b</td><td>—</td><td>USD</td><td>0.06</td><td>0.15</td></tr>
-<tr><td>inclusionai/ling-3.0-flash</td><td>—</td><td>USD</td><td>0.021</td><td>0.063</td></tr>
-<tr><td>inclusionai/ling-3.1-flash</td><td>—</td><td>USD</td><td>0.075</td><td>0.225</td></tr>
-<tr><td>inclusionai/ling-3.2-air</td><td>—</td><td>USD</td><td>0.5</td><td>1.0</td></tr>
-<tr><td>inclusionai/ling-3.2-flash</td><td>—</td><td>USD</td><td>0.3</td><td>0.9</td></tr>
-<tr><td>inclusionai/lingsante-3.1-air-vl</td><td>—</td><td>USD</td><td>0.12</td><td>0.36</td></tr>
-<tr><td>inference-net/schematron-v2-small</td><td>—</td><td>USD</td><td>0.05</td><td>0.23</td></tr>
-<tr><td>inference-net/schematron-v2-turbo</td><td>—</td><td>USD</td><td>0.03</td><td>0.15</td></tr>
-<tr><td>juice/juice-1</td><td>—</td><td>USD</td><td>3.2</td><td>17.6</td></tr>
-<tr><td>kt/midm-k-3.0-pro</td><td>—</td><td>USD</td><td>0.2</td><td>0.8</td></tr>
-<tr><td>liquid/lfm-2.5-24b-a2b</td><td>—</td><td>USD</td><td>0.05</td><td>0.7</td></tr>
-<tr><td>liquid/lfm-3-1.7b</td><td>—</td><td>USD</td><td>0.08</td><td>0.2</td></tr>
-<tr><td>liquid/lfm-3-1.7b:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>meta-llama/llama-3.1-70b-instruct</td><td>—</td><td>USD</td><td>0.72</td><td>0.72</td></tr>
-<tr><td>meta-llama/llama-3.1-8b-instruct</td><td>—</td><td>USD</td><td>0.05</td><td>0.08</td></tr>
-<tr><td>meta-llama/llama-3.2-3b-instruct</td><td>—</td><td>USD</td><td>0.05</td><td>0.33</td></tr>
-<tr><td>meta-llama/llama-3.3-70b-instruct</td><td>—</td><td>USD</td><td>0.59</td><td>0.79</td></tr>
-<tr><td>meta-llama/llama-4-maverick</td><td>—</td><td>USD</td><td>0.35</td><td>1.0</td></tr>
-<tr><td>meta-llama/llama-4-scout</td><td>—</td><td>USD</td><td>0.1</td><td>0.3</td></tr>
-<tr><td>meta-llama/llama-guard-4-12b</td><td>—</td><td>USD</td><td>0.18</td><td>0.18</td></tr>
-<tr><td>meta/muse-ember</td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
-<tr><td>meta/muse-ember-1.1</td><td>—</td><td>USD</td><td>0.07</td><td>0.35</td></tr>
-<tr><td>meta/muse-glimmer-1.5</td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
-<tr><td>meta/muse-glimmer-30b</td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
-<tr><td>meta/muse-glimmer-30b:batch</td><td>—</td><td>USD</td><td>0.24</td><td>0.96</td></tr>
-<tr><td>meta/muse-spark-1.1</td><td>—</td><td>USD</td><td>1.25</td><td>4.25</td></tr>
-<tr><td>meta/muse-spark-1.2</td><td>—</td><td>USD</td><td>1.25</td><td>4.25</td></tr>
-<tr><td>meta/muse-spark-1.3</td><td>—</td><td>USD</td><td>1.25</td><td>4.25</td></tr>
-<tr><td>meta/muse-spark-open</td><td>—</td><td>USD</td><td>1.25</td><td>4.25</td></tr>
-<tr><td>meta/muse-wonder</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>microsoft/phi-4</td><td>—</td><td>USD</td><td>0.07</td><td>0.14</td></tr>
-<tr><td>minimax/minimax-m2.5</td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
-<tr><td>minimax/minimax-m2.7</td><td>—</td><td>USD</td><td>0.6</td><td>1.8</td></tr>
-<tr><td>minimax/minimax-m3</td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
-<tr><td>minimax/minimax-m3.1-flash</td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
-<tr><td>minimax/minimax-m3:batch</td><td>—</td><td>USD</td><td>0.224</td><td>0.88</td></tr>
-<tr><td>minimax/minimax-m4</td><td>—</td><td>USD</td><td>0.8</td><td>3.1</td></tr>
-<tr><td>mistralai/codestral-2508</td><td>—</td><td>USD</td><td>0.3</td><td>0.9</td></tr>
-<tr><td>mistralai/codestral-2508:batch</td><td>—</td><td>USD</td><td>0.15</td><td>0.45</td></tr>
-<tr><td>mistralai/ministral-14b-2512</td><td>—</td><td>USD</td><td>0.2</td><td>0.2</td></tr>
-<tr><td>mistralai/ministral-3b-2512</td><td>—</td><td>USD</td><td>0.1</td><td>0.1</td></tr>
-<tr><td>mistralai/ministral-8b-2512</td><td>—</td><td>USD</td><td>0.15</td><td>0.15</td></tr>
-<tr><td>mistralai/ministral-8b-2512:batch</td><td>—</td><td>USD</td><td>0.075</td><td>0.075</td></tr>
-<tr><td>mistralai/mistral-5-flash</td><td>—</td><td>USD</td><td>0.084</td><td>0.24</td></tr>
-<tr><td>mistralai/mistral-5-nano</td><td>—</td><td>USD</td><td>0.042</td><td>0.12</td></tr>
-<tr><td>mistralai/mistral-large-2512</td><td>—</td><td>USD</td><td>0.5</td><td>1.5</td></tr>
-<tr><td>mistralai/mistral-large-2512:batch</td><td>—</td><td>USD</td><td>0.25</td><td>0.75</td></tr>
-<tr><td>mistralai/mistral-large-4-0</td><td>—</td><td>USD</td><td>0.7</td><td>2.1</td></tr>
-<tr><td>mistralai/mistral-medium-3-5</td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
-<tr><td>mistralai/mistral-medium-3-5:batch</td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
-<tr><td>mistralai/mistral-nemo</td><td>—</td><td>USD</td><td>0.029</td><td>0.03</td></tr>
-<tr><td>mistralai/mistral-small-24b-instruct-2501</td><td>—</td><td>USD</td><td>0.05</td><td>0.08</td></tr>
-<tr><td>mistralai/mistral-small-2603</td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
-<tr><td>mistralai/mistral-small-2603:batch</td><td>—</td><td>USD</td><td>0.075</td><td>0.3</td></tr>
-<tr><td>mistralai/mistral-small-3.1-24b-instruct</td><td>—</td><td>USD</td><td>0.351</td><td>0.555</td></tr>
-<tr><td>mistralai/mistral-small-3.2-24b-instruct</td><td>—</td><td>USD</td><td>0.075</td><td>0.2</td></tr>
-<tr><td>mistralai/pixtral-large-2502</td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
-<tr><td>mistralai/voxtral-small-24b-2507</td><td>—</td><td>USD</td><td>0.1</td><td>0.3</td></tr>
-<tr><td>moonshotai/kimi-k2.5</td><td>—</td><td>USD</td><td>0.6</td><td>3.0</td></tr>
-<tr><td>moonshotai/kimi-k2.6</td><td>—</td><td>USD</td><td>0.65</td><td>3.41</td></tr>
-<tr><td>moonshotai/kimi-k2.7-code</td><td>—</td><td>USD</td><td>0.63</td><td>3.5</td></tr>
-<tr><td>moonshotai/kimi-k3</td><td>—</td><td>USD</td><td>0.192</td><td>15.9</td></tr>
-<tr><td>moonshotai/kimi-k3.1-pro</td><td>—</td><td>USD</td><td>0.2298</td><td>8.991</td></tr>
-<tr><td>moonshotai/kimi-k3.1-pro:batch</td><td>—</td><td>USD</td><td>0.372</td><td>5.583</td></tr>
-<tr><td>moonshotai/kimi-k3:batch</td><td>—</td><td>USD</td><td>2.28</td><td>11.4</td></tr>
-<tr><td>moonshotai/kimi-k3:tee</td><td>—</td><td>USD</td><td>1.85</td><td>9.5</td></tr>
-<tr><td>morph/morph-v3-fast</td><td>—</td><td>USD</td><td>0.8</td><td>1.2</td></tr>
-<tr><td>morph/morph-v3-large</td><td>—</td><td>USD</td><td>0.9</td><td>1.9</td></tr>
-<tr><td>morph/morph-v3-large:batch</td><td>—</td><td>USD</td><td>0.45</td><td>0.95</td></tr>
-<tr><td>motif-technologies/motif-3</td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
-<tr><td>nex-agi/nex-ic</td><td>—</td><td>USD</td><td>0.6</td><td>2.4</td></tr>
-<tr><td>nousresearch/hermes-4-405b</td><td>—</td><td>USD</td><td>1.0</td><td>3.0</td></tr>
-<tr><td>nvidia/nemotron-3-nano-30b-a3b</td><td>—</td><td>USD</td><td>0.06</td><td>0.24</td></tr>
-<tr><td>nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>nvidia/nemotron-3-super-120b-a12b</td><td>—</td><td>USD</td><td>0.075</td><td>0.4</td></tr>
-<tr><td>nvidia/nemotron-3-ultra-550b-a55b</td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
-<tr><td>nvidia/nemotron-3-ultra-550b-a55b:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>nvidia/nemotron-3.5-lightning</td><td>—</td><td>USD</td><td>0.025</td><td>0.1</td></tr>
-<tr><td>nvidia/nemotron-3.5-lightning:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>nvidia/nemotron-3.5-super-vl</td><td>—</td><td>USD</td><td>0.15</td><td>0.47</td></tr>
-<tr><td>nvidia/nemotron-3.5-super-vl:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>openai/gpt-4.1</td><td>—</td><td>USD</td><td>2.0</td><td>8.0</td></tr>
-<tr><td>openai/gpt-4.1-mini</td><td>—</td><td>USD</td><td>0.4</td><td>1.6</td></tr>
-<tr><td>openai/gpt-4.1-mini:batch</td><td>—</td><td>USD</td><td>0.2</td><td>0.8</td></tr>
-<tr><td>openai/gpt-4.1-nano</td><td>—</td><td>USD</td><td>0.1</td><td>0.4</td></tr>
-<tr><td>openai/gpt-4.1:batch</td><td>—</td><td>USD</td><td>1.0</td><td>4.0</td></tr>
-<tr><td>openai/gpt-4o</td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
-<tr><td>openai/gpt-4o-2024-05-13</td><td>—</td><td>USD</td><td>5.0</td><td>15.0</td></tr>
-<tr><td>openai/gpt-4o-2024-08-06</td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
-<tr><td>openai/gpt-4o-2024-11-20</td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
-<tr><td>openai/gpt-4o-mini</td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
-<tr><td>openai/gpt-4o-mini-2024-07-18</td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
-<tr><td>openai/gpt-4o-mini:batch</td><td>—</td><td>USD</td><td>0.075</td><td>0.3</td></tr>
-<tr><td>openai/gpt-4o:batch</td><td>—</td><td>USD</td><td>1.25</td><td>5.0</td></tr>
-<tr><td>openai/gpt-5</td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
-<tr><td>openai/gpt-5-mini</td><td>—</td><td>USD</td><td>0.25</td><td>2.0</td></tr>
-<tr><td>openai/gpt-5-nano</td><td>—</td><td>USD</td><td>0.05</td><td>0.4</td></tr>
-<tr><td>openai/gpt-5.1</td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
-<tr><td>openai/gpt-5.1-codex</td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
-<tr><td>openai/gpt-5.1-codex-max</td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
-<tr><td>openai/gpt-5.1-codex-mini</td><td>—</td><td>USD</td><td>0.25</td><td>2.0</td></tr>
-<tr><td>openai/gpt-5.1:batch</td><td>—</td><td>USD</td><td>0.625</td><td>5.0</td></tr>
-<tr><td>openai/gpt-5.2</td><td>—</td><td>USD</td><td>1.75</td><td>14.0</td></tr>
-<tr><td>openai/gpt-5.2-chat</td><td>—</td><td>USD</td><td>1.75</td><td>14.0</td></tr>
-<tr><td>openai/gpt-5.2-codex</td><td>—</td><td>USD</td><td>1.75</td><td>14.0</td></tr>
-<tr><td>openai/gpt-5.2-pro</td><td>—</td><td>USD</td><td>21.0</td><td>168.0</td></tr>
-<tr><td>openai/gpt-5.2-pro:batch</td><td>—</td><td>USD</td><td>10.5</td><td>84.0</td></tr>
-<tr><td>openai/gpt-5.2:batch</td><td>—</td><td>USD</td><td>0.875</td><td>7.0</td></tr>
-<tr><td>openai/gpt-5.3-codex</td><td>—</td><td>USD</td><td>1.75</td><td>14.0</td></tr>
-<tr><td>openai/gpt-5.4</td><td>—</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
-<tr><td>openai/gpt-5.4-mini</td><td>—</td><td>USD</td><td>0.75</td><td>4.5</td></tr>
-<tr><td>openai/gpt-5.4-mini:batch</td><td>—</td><td>USD</td><td>0.375</td><td>2.25</td></tr>
-<tr><td>openai/gpt-5.4-nano</td><td>—</td><td>USD</td><td>0.2</td><td>1.25</td></tr>
-<tr><td>openai/gpt-5.4-nano:batch</td><td>—</td><td>USD</td><td>0.1</td><td>0.625</td></tr>
-<tr><td>openai/gpt-5.4-pro</td><td>—</td><td>USD</td><td>30.0</td><td>180.0</td></tr>
-<tr><td>openai/gpt-5.4-pro:batch</td><td>—</td><td>USD</td><td>15.0</td><td>90.0</td></tr>
-<tr><td>openai/gpt-5.4:batch</td><td>—</td><td>USD</td><td>1.25</td><td>7.5</td></tr>
-<tr><td>openai/gpt-5.5</td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
-<tr><td>openai/gpt-5.5-pro</td><td>—</td><td>USD</td><td>30.0</td><td>180.0</td></tr>
-<tr><td>openai/gpt-5.5-pro:batch</td><td>—</td><td>USD</td><td>15.0</td><td>90.0</td></tr>
-<tr><td>openai/gpt-5.5:batch</td><td>—</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
-<tr><td>openai/gpt-5.6-cyber</td><td>—</td><td>USD</td><td>12.5</td><td>75.0</td></tr>
-<tr><td>openai/gpt-5.6-luna</td><td>—</td><td>USD</td><td>0.2</td><td>1.2</td></tr>
-<tr><td>openai/gpt-5.6-luna-pro</td><td>—</td><td>USD</td><td>0.2</td><td>1.2</td></tr>
-<tr><td>openai/gpt-5.6-luna-pro:batch</td><td>—</td><td>USD</td><td>0.1</td><td>0.6</td></tr>
-<tr><td>openai/gpt-5.6-luna:batch</td><td>—</td><td>USD</td><td>0.1</td><td>0.6</td></tr>
-<tr><td>openai/gpt-5.6-sol</td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
-<tr><td>openai/gpt-5.6-sol-pro</td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
-<tr><td>openai/gpt-5.6-sol-pro:batch</td><td>—</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
-<tr><td>openai/gpt-5.6-sol:batch</td><td>—</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
-<tr><td>openai/gpt-5.6-terra</td><td>—</td><td>USD</td><td>2.0</td><td>12.0</td></tr>
-<tr><td>openai/gpt-5.6-terra-pro</td><td>—</td><td>USD</td><td>2.0</td><td>12.0</td></tr>
-<tr><td>openai/gpt-5.6-terra-pro:batch</td><td>—</td><td>USD</td><td>1.0</td><td>6.0</td></tr>
-<tr><td>openai/gpt-5.6-terra:batch</td><td>—</td><td>USD</td><td>1.0</td><td>6.0</td></tr>
-<tr><td>openai/gpt-6-astra</td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
-<tr><td>openai/gpt-6-astra-pro</td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
-<tr><td>openai/gpt-6-astra-pro:batch</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>openai/gpt-6-astra:batch</td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
-<tr><td>openai/gpt-6-luna</td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
-<tr><td>openai/gpt-6-luna-pro</td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
-<tr><td>openai/gpt-6-luna-pro:batch</td><td>—</td><td>USD</td><td>0.05</td><td>0.25</td></tr>
-<tr><td>openai/gpt-6-luna:batch</td><td>—</td><td>USD</td><td>0.05</td><td>0.25</td></tr>
-<tr><td>openai/gpt-6-sol</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>openai/gpt-6-sol-pro</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>openai/gpt-6-sol-pro:batch</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>openai/gpt-6-sol:batch</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>openai/gpt-6.1-sol</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>openai/gpt-6.1-sol-pro</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>openai/gpt-6.1-sol-pro:batch</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>openai/gpt-6.1-sol:batch</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>openai/gpt-6.1-terra</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>openai/gpt-6.1-terra-pro</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>openai/gpt-6.1-terra-pro:batch</td><td>—</td><td>USD</td><td>0.5</td><td>2.5</td></tr>
-<tr><td>openai/gpt-6.1-terra:batch</td><td>—</td><td>USD</td><td>0.5</td><td>2.5</td></tr>
-<tr><td>openai/gpt-6.2-astra</td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
-<tr><td>openai/gpt-6.2-astra-pro</td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
-<tr><td>openai/gpt-6.2-astra-pro:batch</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>openai/gpt-6.2-astra:batch</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>openai/gpt-6.2-sol</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>openai/gpt-6.2-sol-pro</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>openai/gpt-6.2-sol-pro:batch</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>openai/gpt-6.2-sol:batch</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>openai/gpt-6.3-astra</td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
-<tr><td>openai/gpt-6.3-astra:batch</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>openai/gpt-chat-latest</td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
-<tr><td>openai/gpt-oss-120b</td><td>—</td><td>USD</td><td>0.037</td><td>0.17</td></tr>
-<tr><td>openai/gpt-oss-120b:batch</td><td>—</td><td>USD</td><td>0.0296</td><td>0.136</td></tr>
-<tr><td>openai/gpt-oss-20b</td><td>—</td><td>USD</td><td>0.03</td><td>0.13</td></tr>
-<tr><td>openai/gpt-oss-20b:batch</td><td>—</td><td>USD</td><td>0.024</td><td>0.112</td></tr>
-<tr><td>openai/gpt-oss-safeguard-20b</td><td>—</td><td>USD</td><td>0.17</td><td>0.36</td></tr>
-<tr><td>openrouter/free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>particle-ai/particle-1</td><td>—</td><td>USD</td><td>0.07</td><td>0.5</td></tr>
-<tr><td>perceptron/perceptron-mk1</td><td>—</td><td>USD</td><td>0.15</td><td>1.5</td></tr>
-<tr><td>perceptron/perceptron-mk1.5</td><td>—</td><td>USD</td><td>0.15</td><td>1.5</td></tr>
-<tr><td>perplexity/sonar</td><td>—</td><td>USD</td><td>1.0</td><td>1.0</td></tr>
-<tr><td>perplexity/sonar-deep-research</td><td>—</td><td>USD</td><td>2.0</td><td>8.0</td></tr>
-<tr><td>perplexity/sonar-pro</td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
-<tr><td>perplexity/sonar-pro-search</td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
-<tr><td>perplexity/sonar-reasoning-pro</td><td>—</td><td>USD</td><td>2.0</td><td>8.0</td></tr>
-<tr><td>prime-intellect/intellect-4</td><td>—</td><td>USD</td><td>0.1</td><td>0.4</td></tr>
-<tr><td>prime-intellect/intellect-4:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>prism-ml/ternary-bonsai-2-27b</td><td>—</td><td>USD</td><td>0.075</td><td>0.5</td></tr>
-<tr><td>prism-ml/ternary-bonsai-2-9b</td><td>—</td><td>USD</td><td>0.08</td><td>0.13</td></tr>
-<tr><td>qwen/qwen-2.5-72b-instruct</td><td>—</td><td>USD</td><td>0.36</td><td>0.4</td></tr>
-<tr><td>qwen/qwen-2.5-coder-32b-instruct</td><td>—</td><td>USD</td><td>0.66</td><td>1.0</td></tr>
-<tr><td>qwen/qwen-plus</td><td>—</td><td>USD</td><td>0.26</td><td>0.78</td></tr>
-<tr><td>qwen/qwen2.5-vl-72b-instruct</td><td>—</td><td>USD</td><td>0.8</td><td>1.0</td></tr>
-<tr><td>qwen/qwen3-14b</td><td>—</td><td>USD</td><td>0.12</td><td>0.24</td></tr>
-<tr><td>qwen/qwen3-235b-a22b-2507</td><td>—</td><td>USD</td><td>0.14</td><td>0.8</td></tr>
-<tr><td>qwen/qwen3-30b-a3b</td><td>—</td><td>USD</td><td>0.12</td><td>0.5</td></tr>
-<tr><td>qwen/qwen3-30b-a3b-instruct-2507</td><td>—</td><td>USD</td><td>0.1</td><td>0.3</td></tr>
-<tr><td>qwen/qwen3-32b</td><td>—</td><td>USD</td><td>0.08</td><td>0.28</td></tr>
-<tr><td>qwen/qwen3-coder</td><td>—</td><td>USD</td><td>0.3</td><td>1.0</td></tr>
-<tr><td>qwen/qwen3-coder-30b-a3b-instruct</td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
-<tr><td>qwen/qwen3-coder-flash</td><td>—</td><td>USD</td><td>0.195</td><td>0.975</td></tr>
-<tr><td>qwen/qwen3-coder-next</td><td>—</td><td>USD</td><td>0.12</td><td>0.8</td></tr>
-<tr><td>qwen/qwen3-next-80b-a3b-instruct</td><td>—</td><td>USD</td><td>0.1</td><td>1.1</td></tr>
-<tr><td>qwen/qwen3-vl-235b-a22b-instruct</td><td>—</td><td>USD</td><td>0.21</td><td>1.9</td></tr>
-<tr><td>qwen/qwen3-vl-30b-a3b-instruct</td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
-<tr><td>qwen/qwen3-vl-8b-instruct</td><td>—</td><td>USD</td><td>0.25</td><td>0.75</td></tr>
-<tr><td>qwen/qwen3.5-122b-a10b</td><td>—</td><td>USD</td><td>0.26</td><td>2.08</td></tr>
-<tr><td>qwen/qwen3.5-27b</td><td>—</td><td>USD</td><td>0.26</td><td>2.6</td></tr>
-<tr><td>qwen/qwen3.5-27b:tee</td><td>—</td><td>USD</td><td>0.225</td><td>1.88</td></tr>
-<tr><td>qwen/qwen3.5-35b-a3b</td><td>—</td><td>USD</td><td>0.065</td><td>0.75</td></tr>
-<tr><td>qwen/qwen3.5-397b-a17b</td><td>—</td><td>USD</td><td>0.45</td><td>3.0</td></tr>
-<tr><td>qwen/qwen3.5-9b</td><td>—</td><td>USD</td><td>0.085</td><td>0.125</td></tr>
-<tr><td>qwen/qwen3.5-flash-02-23</td><td>—</td><td>USD</td><td>0.065</td><td>0.26</td></tr>
-<tr><td>qwen/qwen3.5-plus-02-15</td><td>—</td><td>USD</td><td>0.26</td><td>1.56</td></tr>
-<tr><td>qwen/qwen3.5-plus-20260420</td><td>—</td><td>USD</td><td>0.3</td><td>1.8</td></tr>
-<tr><td>qwen/qwen3.6-27b</td><td>—</td><td>USD</td><td>0.45</td><td>3.2</td></tr>
-<tr><td>qwen/qwen3.6-27b:tee</td><td>—</td><td>USD</td><td>0.31</td><td>3.04</td></tr>
-<tr><td>qwen/qwen3.6-35b-a3b</td><td>—</td><td>USD</td><td>0.12</td><td>0.9</td></tr>
-<tr><td>qwen/qwen3.6-flash</td><td>—</td><td>USD</td><td>0.1875</td><td>1.125</td></tr>
-<tr><td>qwen/qwen3.6-plus</td><td>—</td><td>USD</td><td>0.325</td><td>1.95</td></tr>
-<tr><td>qwen/qwen3.7-flash</td><td>—</td><td>USD</td><td>0.03</td><td>0.13</td></tr>
-<tr><td>qwen/qwen3.7-max</td><td>—</td><td>USD</td><td>1.475</td><td>4.425</td></tr>
-<tr><td>qwen/qwen3.7-plus</td><td>—</td><td>USD</td><td>0.32</td><td>1.28</td></tr>
-<tr><td>qwen/qwen3.7-plus:batch</td><td>—</td><td>USD</td><td>0.23</td><td>0.92</td></tr>
-<tr><td>qwen/qwen3.8-2.4t-a95b</td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
-<tr><td>qwen/qwen3.8-27b</td><td>—</td><td>USD</td><td>0.06</td><td>1.96</td></tr>
-<tr><td>qwen/qwen3.8-27b:batch</td><td>—</td><td>USD</td><td>0.16</td><td>2.0</td></tr>
-<tr><td>qwen/qwen3.8-27b:tee</td><td>—</td><td>USD</td><td>0.04</td><td>1.25</td></tr>
-<tr><td>qwen/qwen3.8-flash</td><td>—</td><td>USD</td><td>0.15</td><td>0.47</td></tr>
-<tr><td>qwen/qwen3.8-max-0902</td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
-<tr><td>qwen/qwen3.8-max-0902:batch</td><td>—</td><td>USD</td><td>1.15</td><td>3.45</td></tr>
-<tr><td>qwen/qwen3.8-max-prime</td><td>—</td><td>USD</td><td>4.0</td><td>12.0</td></tr>
-<tr><td>qwen/qwen3.8-omni-flash</td><td>—</td><td>USD</td><td>0.15</td><td>0.47</td></tr>
-<tr><td>qwen/qwen4-35b-a3b</td><td>—</td><td>USD</td><td>0.02</td><td>0.15</td></tr>
-<tr><td>qwen/qwen4-35b-a3b:batch</td><td>—</td><td>USD</td><td>0.03</td><td>0.18</td></tr>
-<tr><td>qwen/qwen4-35b-a3b:tee</td><td>—</td><td>USD</td><td>0.029</td><td>0.175</td></tr>
-<tr><td>qwen/qwen4-max</td><td>—</td><td>USD</td><td>1.425</td><td>4.275</td></tr>
-<tr><td>radixark/daisyrose-27b</td><td>—</td><td>USD</td><td>0.2</td><td>2.5</td></tr>
-<tr><td>recursive/flint-v1.1:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>reflection/beam-1.0-501b-a23b</td><td>—</td><td>USD</td><td>0.125</td><td>0.4</td></tr>
-<tr><td>rekaai/reka-edge</td><td>—</td><td>USD</td><td>0.1</td><td>0.1</td></tr>
-<tr><td>rekaai/reka-flash-3</td><td>—</td><td>USD</td><td>0.1</td><td>0.2</td></tr>
-<tr><td>relace/relace-apply-3</td><td>—</td><td>USD</td><td>0.85</td><td>1.25</td></tr>
-<tr><td>relace/relace-search</td><td>—</td><td>USD</td><td>1.0</td><td>3.0</td></tr>
-<tr><td>ricursiveai/ripple-65b-preview</td><td>—</td><td>USD</td><td>0.2</td><td>0.6</td></tr>
-<tr><td>sakana/fugu-max</td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
-<tr><td>sakana/fugu-ultra</td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
-<tr><td>sakana/fugu-ultra-v2</td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
-<tr><td>sakana/sakana-namazu</td><td>—</td><td>USD</td><td>1.9</td><td>6.0</td></tr>
-<tr><td>sao10k/l3-lunaris-8b</td><td>—</td><td>USD</td><td>0.04</td><td>0.05</td></tr>
-<tr><td>scaledown/extract</td><td>—</td><td>USD</td><td>0.04</td><td>0.0</td></tr>
-<tr><td>scaledown/summarize</td><td>—</td><td>USD</td><td>0.04</td><td>0.0</td></tr>
-<tr><td>scaledown/toolcall-fast:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>scaledown/toolcall:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>stepfun/step-3.7-flash</td><td>—</td><td>USD</td><td>0.2</td><td>1.15</td></tr>
-<tr><td>stepfun/step-5</td><td>—</td><td>USD</td><td>1.0</td><td>2.7</td></tr>
-<tr><td>tencent/hy-mt2-1.8b</td><td>—</td><td>USD</td><td>0.044</td><td>0.177</td></tr>
-<tr><td>tencent/hy-mt2-30b-a3b</td><td>—</td><td>USD</td><td>0.074</td><td>0.295</td></tr>
-<tr><td>tencent/hy-mt2-7b</td><td>—</td><td>USD</td><td>0.074</td><td>0.295</td></tr>
-<tr><td>tencent/hy4</td><td>—</td><td>USD</td><td>0.417</td><td>1.2505</td></tr>
-<tr><td>tencent/hy4-flash</td><td>—</td><td>USD</td><td>0.07</td><td>0.281</td></tr>
-<tr><td>thedrummer/cydonia-24b-v4.1</td><td>—</td><td>USD</td><td>0.3</td><td>0.5</td></tr>
-<tr><td>thedrummer/skyfall-36b-v2</td><td>—</td><td>USD</td><td>0.55</td><td>0.8</td></tr>
-<tr><td>thedrummer/unslopnemo-12b</td><td>—</td><td>USD</td><td>0.4</td><td>0.4</td></tr>
-<tr><td>thinkingmachines/inkling</td><td>—</td><td>USD</td><td>1.2</td><td>5.0</td></tr>
-<tr><td>thinkingmachines/inkling-2-mini</td><td>—</td><td>USD</td><td>0.02475</td><td>0.099</td></tr>
-<tr><td>thinkingmachines/inkling-2-mini:tee</td><td>—</td><td>USD</td><td>0.06</td><td>0.24</td></tr>
-<tr><td>thinkingmachines/inkling-2-small</td><td>—</td><td>USD</td><td>0.15</td><td>0.5</td></tr>
-<tr><td>thinkingmachines/inkling-2-small:tee</td><td>—</td><td>USD</td><td>0.3</td><td>1.0</td></tr>
-<tr><td>thinkingmachines/inkling-small</td><td>—</td><td>USD</td><td>0.45</td><td>1.2</td></tr>
-<tr><td>thinkingmachines/inkling-small:batch</td><td>—</td><td>USD</td><td>0.36</td><td>0.96</td></tr>
-<tr><td>tngtech/deepseek-r1t2-chimera</td><td>—</td><td>USD</td><td>1.0</td><td>2.625</td></tr>
-<tr><td>upstage/solar-mini-4-5</td><td>—</td><td>USD</td><td>0.03</td><td>0.12</td></tr>
-<tr><td>upstage/solar-pro-4-contributor</td><td>—</td><td>USD</td><td>0.09</td><td>0.36</td></tr>
-<tr><td>upstage/solar-pro4</td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
-<tr><td>writer/palmyra-x5</td><td>—</td><td>USD</td><td>0.6</td><td>6.0</td></tr>
-<tr><td>x-ai/grok-4.20</td><td>—</td><td>USD</td><td>1.25</td><td>2.5</td></tr>
-<tr><td>x-ai/grok-4.20-multi-agent</td><td>—</td><td>USD</td><td>1.25</td><td>2.5</td></tr>
-<tr><td>x-ai/grok-4.3</td><td>—</td><td>USD</td><td>1.25</td><td>2.5</td></tr>
-<tr><td>x-ai/grok-4.3:batch</td><td>—</td><td>USD</td><td>1.0</td><td>2.0</td></tr>
-<tr><td>x-ai/grok-4.5</td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
-<tr><td>x-ai/grok-4.6</td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
-<tr><td>x-ai/grok-4.6:batch</td><td>—</td><td>USD</td><td>1.6</td><td>4.8</td></tr>
-<tr><td>x-ai/grok-4.7</td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
-<tr><td>x-ai/grok-4.7:batch</td><td>—</td><td>USD</td><td>1.6</td><td>4.8</td></tr>
-<tr><td>xiaomi/mimo-v2.6-flash</td><td>—</td><td>USD</td><td>0.14</td><td>0.28</td></tr>
-<tr><td>xiaomi/mimo-v2.6-flash-mopd</td><td>—</td><td>USD</td><td>0.5</td><td>1.0</td></tr>
-<tr><td>xiaomi/mimo-v2.6-pro</td><td>—</td><td>USD</td><td>0.435</td><td>0.87</td></tr>
-<tr><td>xiaomi/mimo-v2.6-pro-ultraspeed</td><td>—</td><td>USD</td><td>4.35</td><td>8.7</td></tr>
-<tr><td>z-ai/glm-4.5-air</td><td>—</td><td>USD</td><td>0.2</td><td>1.1</td></tr>
-<tr><td>z-ai/glm-4.6</td><td>—</td><td>USD</td><td>0.5</td><td>2.0</td></tr>
-<tr><td>z-ai/glm-4.6v</td><td>—</td><td>USD</td><td>0.3</td><td>0.9</td></tr>
-<tr><td>z-ai/glm-4.7</td><td>—</td><td>USD</td><td>0.4</td><td>1.75</td></tr>
-<tr><td>z-ai/glm-4.7-flash</td><td>—</td><td>USD</td><td>0.0605</td><td>0.4</td></tr>
-<tr><td>z-ai/glm-5</td><td>—</td><td>USD</td><td>0.6</td><td>1.92</td></tr>
-<tr><td>z-ai/glm-5.1</td><td>—</td><td>USD</td><td>0.966</td><td>3.036</td></tr>
-<tr><td>z-ai/glm-5.1:tee</td><td>—</td><td>USD</td><td>1.25</td><td>4.0</td></tr>
-<tr><td>z-ai/glm-5.2</td><td>—</td><td>USD</td><td>0.62</td><td>2.42</td></tr>
-<tr><td>z-ai/glm-5.3</td><td>—</td><td>USD</td><td>0.0774</td><td>1.554</td></tr>
-<tr><td>z-ai/glm-5.3-flash</td><td>—</td><td>USD</td><td>0.042</td><td>0.184</td></tr>
-<tr><td>z-ai/glm-5.3-flash:batch</td><td>—</td><td>USD</td><td>0.023</td><td>0.068</td></tr>
-<tr><td>z-ai/glm-5.3-flash:tee</td><td>—</td><td>USD</td><td>0.08</td><td>0.5</td></tr>
-<tr><td>z-ai/glm-5.3-flashx</td><td>—</td><td>USD</td><td>0.37</td><td>1.25</td></tr>
-<tr><td>z-ai/glm-5.3-flashx-legal</td><td>—</td><td>USD</td><td>0.37</td><td>1.25</td></tr>
-<tr><td>z-ai/glm-5.3-prime</td><td>—</td><td>USD</td><td>1.68</td><td>5.28</td></tr>
-<tr><td>z-ai/glm-5.3:batch</td><td>—</td><td>USD</td><td>0.28</td><td>1.249</td></tr>
-<tr><td>z-ai/glm-5.3:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>z-ai/glm-5.4</td><td>—</td><td>USD</td><td>1.4</td><td>4.4</td></tr>
-<tr><td>z-ai/glm-5v-turbo</td><td>—</td><td>USD</td><td>1.2</td><td>4.0</td></tr>
-<tr><td>~anthropic/claude-fable-latest</td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
-<tr><td>~anthropic/claude-haiku-latest</td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
-<tr><td>~anthropic/claude-opus-latest</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>~anthropic/claude-sonnet-latest</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>~deepseek/deepseek-flash-latest</td><td>—</td><td>USD</td><td>0.034</td><td>0.6</td></tr>
-<tr><td>~deepseek/deepseek-flash-latest:tee</td><td>—</td><td>USD</td><td>0.55</td><td>1.4</td></tr>
-<tr><td>~deepseek/deepseek-pro-latest</td><td>—</td><td>USD</td><td>1.32</td><td>3.96</td></tr>
-<tr><td>~deepseek/deepseek-v4-flash-latest</td><td>—</td><td>USD</td><td>0.06</td><td>0.18</td></tr>
-<tr><td>~google/gemini-carbon-latest</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>~google/gemini-flash-latest</td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
-<tr><td>~google/gemini-helium-latest</td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
-<tr><td>~google/gemini-neon-latest</td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
-<tr><td>~google/gemini-pro-latest</td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
-<tr><td>~moonshotai/kimi-latest</td><td>—</td><td>USD</td><td>0.192</td><td>15.9</td></tr>
-<tr><td>~moonshotai/kimi-latest:tee</td><td>—</td><td>USD</td><td>1.85</td><td>9.5</td></tr>
-<tr><td>~moonshotai/kimi-pro-latest</td><td>—</td><td>USD</td><td>0.2298</td><td>8.991</td></tr>
-<tr><td>~openai/gpt-astra-latest</td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
-<tr><td>~openai/gpt-luna-latest</td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
-<tr><td>~openai/gpt-mini-latest</td><td>—</td><td>USD</td><td>0.75</td><td>4.5</td></tr>
-<tr><td>~openai/gpt-sol-latest</td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
-<tr><td>~openai/gpt-terra-latest</td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
-<tr><td>~recursive/flint-latest:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
-<tr><td>~x-ai/grok-latest</td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
-<tr><td>~z-ai/glm-flash-latest</td><td>—</td><td>USD</td><td>0.042</td><td>0.184</td></tr>
-<tr><td>~z-ai/glm-flash-latest:tee</td><td>—</td><td>USD</td><td>0.08</td><td>0.5</td></tr>
-<tr><td>~z-ai/glm-latest</td><td>—</td><td>USD</td><td>1.4</td><td>4.4</td></tr>
-<tr><td>~z-ai/glm-latest:free</td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-geekit-vectrust-chatgpt-4o-latest"><td><a href="#model-geekit-vectrust-chatgpt-4o-latest" aria-label="chatgpt-4o-latest · Geekit · Vectrust · 报价链接">chatgpt-4o-latest</a></td><td>Vectrust</td><td>USD</td><td>5.0</td><td>15.0</td></tr>
+<tr id="model-geekit-vectrust-claude-haiku-4-5-20251001"><td><a href="#model-geekit-vectrust-claude-haiku-4-5-20251001" aria-label="claude-haiku-4-5-20251001 · Geekit · Vectrust · 报价链接">claude-haiku-4-5-20251001</a></td><td>Vectrust</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-geekit-vectrust-claude-opus-4-5-20251101"><td><a href="#model-geekit-vectrust-claude-opus-4-5-20251101" aria-label="claude-opus-4-5-20251101 · Geekit · Vectrust · 报价链接">claude-opus-4-5-20251101</a></td><td>Vectrust</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-geekit-vectrust-claude-opus-4-6"><td><a href="#model-geekit-vectrust-claude-opus-4-6" aria-label="claude-opus-4-6 · Geekit · Vectrust · 报价链接">claude-opus-4-6</a></td><td>Vectrust</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-geekit-meta-claude-opus-4-6"><td><a href="#model-geekit-meta-claude-opus-4-6" aria-label="claude-opus-4-6 · Geekit · Meta · 报价链接">claude-opus-4-6</a></td><td>Meta</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-geekit-vectrust-claude-opus-4-7"><td><a href="#model-geekit-vectrust-claude-opus-4-7" aria-label="claude-opus-4-7 · Geekit · Vectrust · 报价链接">claude-opus-4-7</a></td><td>Vectrust</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-geekit-meta-claude-opus-4-7"><td><a href="#model-geekit-meta-claude-opus-4-7" aria-label="claude-opus-4-7 · Geekit · Meta · 报价链接">claude-opus-4-7</a></td><td>Meta</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-geekit-vectrust-claude-opus-4-8"><td><a href="#model-geekit-vectrust-claude-opus-4-8" aria-label="claude-opus-4-8 · Geekit · Vectrust · 报价链接">claude-opus-4-8</a></td><td>Vectrust</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-geekit-meta-claude-opus-4-8"><td><a href="#model-geekit-meta-claude-opus-4-8" aria-label="claude-opus-4-8 · Geekit · Meta · 报价链接">claude-opus-4-8</a></td><td>Meta</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-3.5-turbo"><td><a href="#model-geekit-vectrust-gpt-3.5-turbo" aria-label="gpt-3.5-turbo · Geekit · Vectrust · 报价链接">gpt-3.5-turbo</a></td><td>Vectrust</td><td>USD</td><td>0.5</td><td>1.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-3.5-turbo-0125"><td><a href="#model-geekit-vectrust-gpt-3.5-turbo-0125" aria-label="gpt-3.5-turbo-0125 · Geekit · Vectrust · 报价链接">gpt-3.5-turbo-0125</a></td><td>Vectrust</td><td>USD</td><td>0.5</td><td>1.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-3.5-turbo-1106"><td><a href="#model-geekit-vectrust-gpt-3.5-turbo-1106" aria-label="gpt-3.5-turbo-1106 · Geekit · Vectrust · 报价链接">gpt-3.5-turbo-1106</a></td><td>Vectrust</td><td>USD</td><td>1.0</td><td>2.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-3.5-turbo-16k"><td><a href="#model-geekit-vectrust-gpt-3.5-turbo-16k" aria-label="gpt-3.5-turbo-16k · Geekit · Vectrust · 报价链接">gpt-3.5-turbo-16k</a></td><td>Vectrust</td><td>USD</td><td>3.0</td><td>6.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-4-vision-preview"><td><a href="#model-geekit-vectrust-gpt-4-vision-preview" aria-label="gpt-4-vision-preview · Geekit · Vectrust · 报价链接">gpt-4-vision-preview</a></td><td>Vectrust</td><td>USD</td><td>10.0</td><td>20.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-4.1"><td><a href="#model-geekit-vectrust-gpt-4.1" aria-label="gpt-4.1 · Geekit · Vectrust · 报价链接">gpt-4.1</a></td><td>Vectrust</td><td>USD</td><td>2.0</td><td>4.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-4.1-2025-04-14"><td><a href="#model-geekit-vectrust-gpt-4.1-2025-04-14" aria-label="gpt-4.1-2025-04-14 · Geekit · Vectrust · 报价链接">gpt-4.1-2025-04-14</a></td><td>Vectrust</td><td>USD</td><td>2.0</td><td>4.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-4.1-mini"><td><a href="#model-geekit-vectrust-gpt-4.1-mini" aria-label="gpt-4.1-mini · Geekit · Vectrust · 报价链接">gpt-4.1-mini</a></td><td>Vectrust</td><td>USD</td><td>0.4</td><td>0.8</td></tr>
+<tr id="model-geekit-vectrust-gpt-4.1-mini-2025-04-14"><td><a href="#model-geekit-vectrust-gpt-4.1-mini-2025-04-14" aria-label="gpt-4.1-mini-2025-04-14 · Geekit · Vectrust · 报价链接">gpt-4.1-mini-2025-04-14</a></td><td>Vectrust</td><td>USD</td><td>0.4</td><td>0.8</td></tr>
+<tr id="model-geekit-vectrust-gpt-4.1-nano"><td><a href="#model-geekit-vectrust-gpt-4.1-nano" aria-label="gpt-4.1-nano · Geekit · Vectrust · 报价链接">gpt-4.1-nano</a></td><td>Vectrust</td><td>USD</td><td>0.1</td><td>0.2</td></tr>
+<tr id="model-geekit-vectrust-gpt-4.1-nano-2025-04-14"><td><a href="#model-geekit-vectrust-gpt-4.1-nano-2025-04-14" aria-label="gpt-4.1-nano-2025-04-14 · Geekit · Vectrust · 报价链接">gpt-4.1-nano-2025-04-14</a></td><td>Vectrust</td><td>USD</td><td>0.1</td><td>0.2</td></tr>
+<tr id="model-geekit-vectrust-gpt-4o"><td><a href="#model-geekit-vectrust-gpt-4o" aria-label="gpt-4o · Geekit · Vectrust · 报价链接">gpt-4o</a></td><td>Vectrust</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-4o-2024-05-13"><td><a href="#model-geekit-vectrust-gpt-4o-2024-05-13" aria-label="gpt-4o-2024-05-13 · Geekit · Vectrust · 报价链接">gpt-4o-2024-05-13</a></td><td>Vectrust</td><td>USD</td><td>5.0</td><td>15.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-4o-2024-08-06"><td><a href="#model-geekit-vectrust-gpt-4o-2024-08-06" aria-label="gpt-4o-2024-08-06 · Geekit · Vectrust · 报价链接">gpt-4o-2024-08-06</a></td><td>Vectrust</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-4o-2024-11-20"><td><a href="#model-geekit-vectrust-gpt-4o-2024-11-20" aria-label="gpt-4o-2024-11-20 · Geekit · Vectrust · 报价链接">gpt-4o-2024-11-20</a></td><td>Vectrust</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-4o-mini"><td><a href="#model-geekit-vectrust-gpt-4o-mini" aria-label="gpt-4o-mini · Geekit · Vectrust · 报价链接">gpt-4o-mini</a></td><td>Vectrust</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-geekit-vectrust-gpt-4o-mini-2024-07-18"><td><a href="#model-geekit-vectrust-gpt-4o-mini-2024-07-18" aria-label="gpt-4o-mini-2024-07-18 · Geekit · Vectrust · 报价链接">gpt-4o-mini-2024-07-18</a></td><td>Vectrust</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-geekit-vectrust-gpt-5"><td><a href="#model-geekit-vectrust-gpt-5" aria-label="gpt-5 · Geekit · Vectrust · 报价链接">gpt-5</a></td><td>Vectrust</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-5-mini"><td><a href="#model-geekit-vectrust-gpt-5-mini" aria-label="gpt-5-mini · Geekit · Vectrust · 报价链接">gpt-5-mini</a></td><td>Vectrust</td><td>USD</td><td>0.25</td><td>2.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-5-nano"><td><a href="#model-geekit-vectrust-gpt-5-nano" aria-label="gpt-5-nano · Geekit · Vectrust · 报价链接">gpt-5-nano</a></td><td>Vectrust</td><td>USD</td><td>0.05</td><td>0.4</td></tr>
+<tr id="model-geekit-pcp-gpt-5.5"><td><a href="#model-geekit-pcp-gpt-5.5" aria-label="gpt-5.5 · Geekit · PCP · 报价链接">gpt-5.5</a></td><td>PCP</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-5.5"><td><a href="#model-geekit-vectrust-gpt-5.5" aria-label="gpt-5.5 · Geekit · Vectrust · 报价链接">gpt-5.5</a></td><td>Vectrust</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-5.6-sol"><td><a href="#model-geekit-vectrust-gpt-5.6-sol" aria-label="gpt-5.6-sol · Geekit · Vectrust · 报价链接">gpt-5.6-sol</a></td><td>Vectrust</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-geekit-meta-gpt-5.6-sol"><td><a href="#model-geekit-meta-gpt-5.6-sol" aria-label="gpt-5.6-sol · Geekit · Meta · 报价链接">gpt-5.6-sol</a></td><td>Meta</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-geekit-vectrust-gpt-5.6-terra"><td><a href="#model-geekit-vectrust-gpt-5.6-terra" aria-label="gpt-5.6-terra · Geekit · Vectrust · 报价链接">gpt-5.6-terra</a></td><td>Vectrust</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
+<tr id="model-geekit-vectrust-o3-mini"><td><a href="#model-geekit-vectrust-o3-mini" aria-label="o3-mini · Geekit · Vectrust · 报价链接">o3-mini</a></td><td>Vectrust</td><td>USD</td><td>1.1</td><td>4.4</td></tr>
+<tr id="model-geekit-vectrust-o3-mini-2025-01-31"><td><a href="#model-geekit-vectrust-o3-mini-2025-01-31" aria-label="o3-mini-2025-01-31 · Geekit · Vectrust · 报价链接">o3-mini-2025-01-31</a></td><td>Vectrust</td><td>USD</td><td>1.1</td><td>4.4</td></tr>
+</tbody></table></div></section><section id="provider-openrouter"><h2>OpenRouter</h2><p class="note">467 个模型 ID，共 467 条报价。每百万 token 分列输入和输出价格。核验时间 <time datetime="2026-12-27T04:36:22+00:00">2026-12-27T04:36:22+00:00</time> · <a href="https://openrouter.ai/api/v1/models">官方来源</a></p><div class="table-wrap" tabindex="0" role="region" aria-label="OpenRouter 模型报价"><table aria-label="OpenRouter 模型报价"><thead><tr><th scope="col">模型 ID</th><th scope="col">档位</th><th scope="col">货币</th><th scope="col">输入 / 1M</th><th scope="col">输出 / 1M</th></tr></thead>
+<tbody>
+<tr id="model-openrouter-aion-labs-aion-2.0"><td><a href="#model-openrouter-aion-labs-aion-2.0" aria-label="aion-labs/aion-2.0 · OpenRouter · 报价链接">aion-labs/aion-2.0</a></td><td>—</td><td>USD</td><td>0.8</td><td>1.6</td></tr>
+<tr id="model-openrouter-aion-labs-aion-3.0"><td><a href="#model-openrouter-aion-labs-aion-3.0" aria-label="aion-labs/aion-3.0 · OpenRouter · 报价链接">aion-labs/aion-3.0</a></td><td>—</td><td>USD</td><td>3.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-aion-labs-aion-3.0-mini"><td><a href="#model-openrouter-aion-labs-aion-3.0-mini" aria-label="aion-labs/aion-3.0-mini · OpenRouter · 报价链接">aion-labs/aion-3.0-mini</a></td><td>—</td><td>USD</td><td>0.7</td><td>1.4</td></tr>
+<tr id="model-openrouter-aion-labs-aion-3.5"><td><a href="#model-openrouter-aion-labs-aion-3.5" aria-label="aion-labs/aion-3.5 · OpenRouter · 报价链接">aion-labs/aion-3.5</a></td><td>—</td><td>USD</td><td>3.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-aion-labs-aion-3.5-mini"><td><a href="#model-openrouter-aion-labs-aion-3.5-mini" aria-label="aion-labs/aion-3.5-mini · OpenRouter · 报价链接">aion-labs/aion-3.5-mini</a></td><td>—</td><td>USD</td><td>0.7</td><td>1.4</td></tr>
+<tr id="model-openrouter-aion-labs-aion-rp-llama-3.1-8b"><td><a href="#model-openrouter-aion-labs-aion-rp-llama-3.1-8b" aria-label="aion-labs/aion-rp-llama-3.1-8b · OpenRouter · 报价链接">aion-labs/aion-rp-llama-3.1-8b</a></td><td>—</td><td>USD</td><td>0.8</td><td>1.6</td></tr>
+<tr id="model-openrouter-amazon-ergo-1.0"><td><a href="#model-openrouter-amazon-ergo-1.0" aria-label="amazon/ergo-1.0 · OpenRouter · 报价链接">amazon/ergo-1.0</a></td><td>—</td><td>USD</td><td>1.0</td><td>3.0</td></tr>
+<tr id="model-openrouter-amazon-ergo-1.0-batch"><td><a href="#model-openrouter-amazon-ergo-1.0-batch" aria-label="amazon/ergo-1.0:batch · OpenRouter · 报价链接">amazon/ergo-1.0:batch</a></td><td>—</td><td>USD</td><td>0.485</td><td>1.466</td></tr>
+<tr id="model-openrouter-amazon-ergo-1.0-tee"><td><a href="#model-openrouter-amazon-ergo-1.0-tee" aria-label="amazon/ergo-1.0:tee · OpenRouter · 报价链接">amazon/ergo-1.0:tee</a></td><td>—</td><td>USD</td><td>0.85</td><td>2.65</td></tr>
+<tr id="model-openrouter-amazon-nova-2-lite-v1"><td><a href="#model-openrouter-amazon-nova-2-lite-v1" aria-label="amazon/nova-2-lite-v1 · OpenRouter · 报价链接">amazon/nova-2-lite-v1</a></td><td>—</td><td>USD</td><td>0.33</td><td>2.75</td></tr>
+<tr id="model-openrouter-amazon-nova-lite-v1"><td><a href="#model-openrouter-amazon-nova-lite-v1" aria-label="amazon/nova-lite-v1 · OpenRouter · 报价链接">amazon/nova-lite-v1</a></td><td>—</td><td>USD</td><td>0.06</td><td>0.24</td></tr>
+<tr id="model-openrouter-amazon-nova-micro-v1"><td><a href="#model-openrouter-amazon-nova-micro-v1" aria-label="amazon/nova-micro-v1 · OpenRouter · 报价链接">amazon/nova-micro-v1</a></td><td>—</td><td>USD</td><td>0.035</td><td>0.14</td></tr>
+<tr id="model-openrouter-amazon-nova-pro-v1"><td><a href="#model-openrouter-amazon-nova-pro-v1" aria-label="amazon/nova-pro-v1 · OpenRouter · 报价链接">amazon/nova-pro-v1</a></td><td>—</td><td>USD</td><td>0.8</td><td>3.2</td></tr>
+<tr id="model-openrouter-anthropic-claude-fable-5"><td><a href="#model-openrouter-anthropic-claude-fable-5" aria-label="anthropic/claude-fable-5 · OpenRouter · 报价链接">anthropic/claude-fable-5</a></td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-fable-5.1"><td><a href="#model-openrouter-anthropic-claude-fable-5.1" aria-label="anthropic/claude-fable-5.1 · OpenRouter · 报价链接">anthropic/claude-fable-5.1</a></td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-fable-5.1-batch"><td><a href="#model-openrouter-anthropic-claude-fable-5.1-batch" aria-label="anthropic/claude-fable-5.1:batch · OpenRouter · 报价链接">anthropic/claude-fable-5.1:batch</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-fable-5.2"><td><a href="#model-openrouter-anthropic-claude-fable-5.2" aria-label="anthropic/claude-fable-5.2 · OpenRouter · 报价链接">anthropic/claude-fable-5.2</a></td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-fable-5.2-batch"><td><a href="#model-openrouter-anthropic-claude-fable-5.2-batch" aria-label="anthropic/claude-fable-5.2:batch · OpenRouter · 报价链接">anthropic/claude-fable-5.2:batch</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-fable-5-batch"><td><a href="#model-openrouter-anthropic-claude-fable-5-batch" aria-label="anthropic/claude-fable-5:batch · OpenRouter · 报价链接">anthropic/claude-fable-5:batch</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-haiku-4.5"><td><a href="#model-openrouter-anthropic-claude-haiku-4.5" aria-label="anthropic/claude-haiku-4.5 · OpenRouter · 报价链接">anthropic/claude-haiku-4.5</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-haiku-4.5-batch"><td><a href="#model-openrouter-anthropic-claude-haiku-4.5-batch" aria-label="anthropic/claude-haiku-4.5:batch · OpenRouter · 报价链接">anthropic/claude-haiku-4.5:batch</a></td><td>—</td><td>USD</td><td>0.5</td><td>2.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-haiku-5.5"><td><a href="#model-openrouter-anthropic-claude-haiku-5.5" aria-label="anthropic/claude-haiku-5.5 · OpenRouter · 报价链接">anthropic/claude-haiku-5.5</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-haiku-5.5-batch"><td><a href="#model-openrouter-anthropic-claude-haiku-5.5-batch" aria-label="anthropic/claude-haiku-5.5:batch · OpenRouter · 报价链接">anthropic/claude-haiku-5.5:batch</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.25</td></tr>
+<tr id="model-openrouter-anthropic-claude-mythos-5"><td><a href="#model-openrouter-anthropic-claude-mythos-5" aria-label="anthropic/claude-mythos-5 · OpenRouter · 报价链接">anthropic/claude-mythos-5</a></td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-mythos-5.1"><td><a href="#model-openrouter-anthropic-claude-mythos-5.1" aria-label="anthropic/claude-mythos-5.1 · OpenRouter · 报价链接">anthropic/claude-mythos-5.1</a></td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-mythos-5.2"><td><a href="#model-openrouter-anthropic-claude-mythos-5.2" aria-label="anthropic/claude-mythos-5.2 · OpenRouter · 报价链接">anthropic/claude-mythos-5.2</a></td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.1"><td><a href="#model-openrouter-anthropic-claude-opus-4.1" aria-label="anthropic/claude-opus-4.1 · OpenRouter · 报价链接">anthropic/claude-opus-4.1</a></td><td>—</td><td>USD</td><td>15.0</td><td>75.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.1-batch"><td><a href="#model-openrouter-anthropic-claude-opus-4.1-batch" aria-label="anthropic/claude-opus-4.1:batch · OpenRouter · 报价链接">anthropic/claude-opus-4.1:batch</a></td><td>—</td><td>USD</td><td>7.5</td><td>37.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.5"><td><a href="#model-openrouter-anthropic-claude-opus-4.5" aria-label="anthropic/claude-opus-4.5 · OpenRouter · 报价链接">anthropic/claude-opus-4.5</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.5-batch"><td><a href="#model-openrouter-anthropic-claude-opus-4.5-batch" aria-label="anthropic/claude-opus-4.5:batch · OpenRouter · 报价链接">anthropic/claude-opus-4.5:batch</a></td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.6"><td><a href="#model-openrouter-anthropic-claude-opus-4.6" aria-label="anthropic/claude-opus-4.6 · OpenRouter · 报价链接">anthropic/claude-opus-4.6</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.6-batch"><td><a href="#model-openrouter-anthropic-claude-opus-4.6-batch" aria-label="anthropic/claude-opus-4.6:batch · OpenRouter · 报价链接">anthropic/claude-opus-4.6:batch</a></td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.7"><td><a href="#model-openrouter-anthropic-claude-opus-4.7" aria-label="anthropic/claude-opus-4.7 · OpenRouter · 报价链接">anthropic/claude-opus-4.7</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.7-batch"><td><a href="#model-openrouter-anthropic-claude-opus-4.7-batch" aria-label="anthropic/claude-opus-4.7:batch · OpenRouter · 报价链接">anthropic/claude-opus-4.7:batch</a></td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.8"><td><a href="#model-openrouter-anthropic-claude-opus-4.8" aria-label="anthropic/claude-opus-4.8 · OpenRouter · 报价链接">anthropic/claude-opus-4.8</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-4.8-batch"><td><a href="#model-openrouter-anthropic-claude-opus-4.8-batch" aria-label="anthropic/claude-opus-4.8:batch · OpenRouter · 报价链接">anthropic/claude-opus-4.8:batch</a></td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-5"><td><a href="#model-openrouter-anthropic-claude-opus-5" aria-label="anthropic/claude-opus-5 · OpenRouter · 报价链接">anthropic/claude-opus-5</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-5.5"><td><a href="#model-openrouter-anthropic-claude-opus-5.5" aria-label="anthropic/claude-opus-5.5 · OpenRouter · 报价链接">anthropic/claude-opus-5.5</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-5.5-batch"><td><a href="#model-openrouter-anthropic-claude-opus-5.5-batch" aria-label="anthropic/claude-opus-5.5:batch · OpenRouter · 报价链接">anthropic/claude-opus-5.5:batch</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-5.6"><td><a href="#model-openrouter-anthropic-claude-opus-5.6" aria-label="anthropic/claude-opus-5.6 · OpenRouter · 报价链接">anthropic/claude-opus-5.6</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-5.6-batch"><td><a href="#model-openrouter-anthropic-claude-opus-5.6-batch" aria-label="anthropic/claude-opus-5.6:batch · OpenRouter · 报价链接">anthropic/claude-opus-5.6:batch</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-opus-5-batch"><td><a href="#model-openrouter-anthropic-claude-opus-5-batch" aria-label="anthropic/claude-opus-5:batch · OpenRouter · 报价链接">anthropic/claude-opus-5:batch</a></td><td>—</td><td>USD</td><td>2.5</td><td>12.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-4.5"><td><a href="#model-openrouter-anthropic-claude-sonnet-4.5" aria-label="anthropic/claude-sonnet-4.5 · OpenRouter · 报价链接">anthropic/claude-sonnet-4.5</a></td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-4.6"><td><a href="#model-openrouter-anthropic-claude-sonnet-4.6" aria-label="anthropic/claude-sonnet-4.6 · OpenRouter · 报价链接">anthropic/claude-sonnet-4.6</a></td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-4.6-batch"><td><a href="#model-openrouter-anthropic-claude-sonnet-4.6-batch" aria-label="anthropic/claude-sonnet-4.6:batch · OpenRouter · 报价链接">anthropic/claude-sonnet-4.6:batch</a></td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-5"><td><a href="#model-openrouter-anthropic-claude-sonnet-5" aria-label="anthropic/claude-sonnet-5 · OpenRouter · 报价链接">anthropic/claude-sonnet-5</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-5.5"><td><a href="#model-openrouter-anthropic-claude-sonnet-5.5" aria-label="anthropic/claude-sonnet-5.5 · OpenRouter · 报价链接">anthropic/claude-sonnet-5.5</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-5.5-batch"><td><a href="#model-openrouter-anthropic-claude-sonnet-5.5-batch" aria-label="anthropic/claude-sonnet-5.5:batch · OpenRouter · 报价链接">anthropic/claude-sonnet-5.5:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-5.6"><td><a href="#model-openrouter-anthropic-claude-sonnet-5.6" aria-label="anthropic/claude-sonnet-5.6 · OpenRouter · 报价链接">anthropic/claude-sonnet-5.6</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-5.6-batch"><td><a href="#model-openrouter-anthropic-claude-sonnet-5.6-batch" aria-label="anthropic/claude-sonnet-5.6:batch · OpenRouter · 报价链接">anthropic/claude-sonnet-5.6:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-anthropic-claude-sonnet-5-batch"><td><a href="#model-openrouter-anthropic-claude-sonnet-5-batch" aria-label="anthropic/claude-sonnet-5:batch · OpenRouter · 报价链接">anthropic/claude-sonnet-5:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-baidu-ernie-5.5-flash-preview"><td><a href="#model-openrouter-baidu-ernie-5.5-flash-preview" aria-label="baidu/ernie-5.5-flash-preview · OpenRouter · 报价链接">baidu/ernie-5.5-flash-preview</a></td><td>—</td><td>USD</td><td>0.28</td><td>1.13</td></tr>
+<tr id="model-openrouter-baidu-ernie-light-dt-1.0-intl"><td><a href="#model-openrouter-baidu-ernie-light-dt-1.0-intl" aria-label="baidu/ernie-light-dt-1.0-intl · OpenRouter · 报价链接">baidu/ernie-light-dt-1.0-intl</a></td><td>—</td><td>USD</td><td>1.13</td><td>3.94</td></tr>
+<tr id="model-openrouter-bytedance-seed-seed-2-1-turbo"><td><a href="#model-openrouter-bytedance-seed-seed-2-1-turbo" aria-label="bytedance-seed/seed-2-1-turbo · OpenRouter · 报价链接">bytedance-seed/seed-2-1-turbo</a></td><td>—</td><td>USD</td><td>0.5</td><td>2.5</td></tr>
+<tr id="model-openrouter-bytedance-seed-seed-2.0-lite"><td><a href="#model-openrouter-bytedance-seed-seed-2.0-lite" aria-label="bytedance-seed/seed-2.0-lite · OpenRouter · 报价链接">bytedance-seed/seed-2.0-lite</a></td><td>—</td><td>USD</td><td>0.25</td><td>2.0</td></tr>
+<tr id="model-openrouter-bytedance-seed-seed-2.0-mini"><td><a href="#model-openrouter-bytedance-seed-seed-2.0-mini" aria-label="bytedance-seed/seed-2.0-mini · OpenRouter · 报价链接">bytedance-seed/seed-2.0-mini</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.4</td></tr>
+<tr id="model-openrouter-bytedance-ui-tars-1.5-7b"><td><a href="#model-openrouter-bytedance-ui-tars-1.5-7b" aria-label="bytedance/ui-tars-1.5-7b · OpenRouter · 报价链接">bytedance/ui-tars-1.5-7b</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.2</td></tr>
+<tr id="model-openrouter-cognitivecomputations-dolphin-mistral-24b-venice-edition"><td><a href="#model-openrouter-cognitivecomputations-dolphin-mistral-24b-venice-edition" aria-label="cognitivecomputations/dolphin-mistral-24b-venice-edition · OpenRouter · 报价链接">cognitivecomputations/dolphin-mistral-24b-venice-edition</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.45</td></tr>
+<tr id="model-openrouter-cohere-command-a"><td><a href="#model-openrouter-cohere-command-a" aria-label="cohere/command-a · OpenRouter · 报价链接">cohere/command-a</a></td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
+<tr id="model-openrouter-cohere-command-a-plus"><td><a href="#model-openrouter-cohere-command-a-plus" aria-label="cohere/command-a-plus · OpenRouter · 报价链接">cohere/command-a-plus</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.5</td></tr>
+<tr id="model-openrouter-cohere-command-r-08-2024"><td><a href="#model-openrouter-cohere-command-r-08-2024" aria-label="cohere/command-r-08-2024 · OpenRouter · 报价链接">cohere/command-r-08-2024</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-cohere-command-r-plus-08-2024"><td><a href="#model-openrouter-cohere-command-r-plus-08-2024" aria-label="cohere/command-r-plus-08-2024 · OpenRouter · 报价链接">cohere/command-r-plus-08-2024</a></td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
+<tr id="model-openrouter-cohere-command-r7b-12-2024"><td><a href="#model-openrouter-cohere-command-r7b-12-2024" aria-label="cohere/command-r7b-12-2024 · OpenRouter · 报价链接">cohere/command-r7b-12-2024</a></td><td>—</td><td>USD</td><td>0.0375</td><td>0.15</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-chat"><td><a href="#model-openrouter-deepseek-deepseek-chat" aria-label="deepseek/deepseek-chat · OpenRouter · 报价链接">deepseek/deepseek-chat</a></td><td>—</td><td>USD</td><td>0.2574</td><td>1.0287</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-chat-v3-0324"><td><a href="#model-openrouter-deepseek-deepseek-chat-v3-0324" aria-label="deepseek/deepseek-chat-v3-0324 · OpenRouter · 报价链接">deepseek/deepseek-chat-v3-0324</a></td><td>—</td><td>USD</td><td>0.25</td><td>1.0</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-chat-v3.1"><td><a href="#model-openrouter-deepseek-deepseek-chat-v3.1" aria-label="deepseek/deepseek-chat-v3.1 · OpenRouter · 报价链接">deepseek/deepseek-chat-v3.1</a></td><td>—</td><td>USD</td><td>0.25</td><td>0.95</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-r1-0528"><td><a href="#model-openrouter-deepseek-deepseek-r1-0528" aria-label="deepseek/deepseek-r1-0528 · OpenRouter · 报价链接">deepseek/deepseek-r1-0528</a></td><td>—</td><td>USD</td><td>0.5</td><td>2.15</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v3.1-terminus"><td><a href="#model-openrouter-deepseek-deepseek-v3.1-terminus" aria-label="deepseek/deepseek-v3.1-terminus · OpenRouter · 报价链接">deepseek/deepseek-v3.1-terminus</a></td><td>—</td><td>USD</td><td>0.27</td><td>1.0</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v3.2"><td><a href="#model-openrouter-deepseek-deepseek-v3.2" aria-label="deepseek/deepseek-v3.2 · OpenRouter · 报价链接">deepseek/deepseek-v3.2</a></td><td>—</td><td>USD</td><td>0.26</td><td>0.38</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v3.2-exp"><td><a href="#model-openrouter-deepseek-deepseek-v3.2-exp" aria-label="deepseek/deepseek-v3.2-exp · OpenRouter · 报价链接">deepseek/deepseek-v3.2-exp</a></td><td>—</td><td>USD</td><td>0.27</td><td>0.41</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v3.2-tee"><td><a href="#model-openrouter-deepseek-deepseek-v3.2-tee" aria-label="deepseek/deepseek-v3.2:tee · OpenRouter · 报价链接">deepseek/deepseek-v3.2:tee</a></td><td>—</td><td>USD</td><td>0.26</td><td>0.42</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4-flash"><td><a href="#model-openrouter-deepseek-deepseek-v4-flash" aria-label="deepseek/deepseek-v4-flash · OpenRouter · 报价链接">deepseek/deepseek-v4-flash</a></td><td>—</td><td>USD</td><td>0.09</td><td>0.18</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4-flash-0731"><td><a href="#model-openrouter-deepseek-deepseek-v4-flash-0731" aria-label="deepseek/deepseek-v4-flash-0731 · OpenRouter · 报价链接">deepseek/deepseek-v4-flash-0731</a></td><td>—</td><td>USD</td><td>0.06</td><td>0.18</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4-flash-0731-batch"><td><a href="#model-openrouter-deepseek-deepseek-v4-flash-0731-batch" aria-label="deepseek/deepseek-v4-flash-0731:batch · OpenRouter · 报价链接">deepseek/deepseek-v4-flash-0731:batch</a></td><td>—</td><td>USD</td><td>0.048</td><td>0.144</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4-flash-vision-exp"><td><a href="#model-openrouter-deepseek-deepseek-v4-flash-vision-exp" aria-label="deepseek/deepseek-v4-flash-vision-exp · OpenRouter · 报价链接">deepseek/deepseek-v4-flash-vision-exp</a></td><td>—</td><td>USD</td><td>0.2156</td><td>0.6468</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4-pro"><td><a href="#model-openrouter-deepseek-deepseek-v4-pro" aria-label="deepseek/deepseek-v4-pro · OpenRouter · 报价链接">deepseek/deepseek-v4-pro</a></td><td>—</td><td>USD</td><td>0.89</td><td>1.5069</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4-pro-0813"><td><a href="#model-openrouter-deepseek-deepseek-v4-pro-0813" aria-label="deepseek/deepseek-v4-pro-0813 · OpenRouter · 报价链接">deepseek/deepseek-v4-pro-0813</a></td><td>—</td><td>USD</td><td>1.32</td><td>3.96</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4.1-flash"><td><a href="#model-openrouter-deepseek-deepseek-v4.1-flash" aria-label="deepseek/deepseek-v4.1-flash · OpenRouter · 报价链接">deepseek/deepseek-v4.1-flash</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.24</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4.1-flash-1017"><td><a href="#model-openrouter-deepseek-deepseek-v4.1-flash-1017" aria-label="deepseek/deepseek-v4.1-flash-1017 · OpenRouter · 报价链接">deepseek/deepseek-v4.1-flash-1017</a></td><td>—</td><td>USD</td><td>0.04</td><td>0.3</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4.1-flash-1017-batch"><td><a href="#model-openrouter-deepseek-deepseek-v4.1-flash-1017-batch" aria-label="deepseek/deepseek-v4.1-flash-1017:batch · OpenRouter · 报价链接">deepseek/deepseek-v4.1-flash-1017:batch</a></td><td>—</td><td>USD</td><td>0.035</td><td>0.149</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4.1-flash-1017-tee"><td><a href="#model-openrouter-deepseek-deepseek-v4.1-flash-1017-tee" aria-label="deepseek/deepseek-v4.1-flash-1017:tee · OpenRouter · 报价链接">deepseek/deepseek-v4.1-flash-1017:tee</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4.1-flash-1214"><td><a href="#model-openrouter-deepseek-deepseek-v4.1-flash-1214" aria-label="deepseek/deepseek-v4.1-flash-1214 · OpenRouter · 报价链接">deepseek/deepseek-v4.1-flash-1214</a></td><td>—</td><td>USD</td><td>0.02</td><td>0.1</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4.1-flash-1214-batch"><td><a href="#model-openrouter-deepseek-deepseek-v4.1-flash-1214-batch" aria-label="deepseek/deepseek-v4.1-flash-1214:batch · OpenRouter · 报价链接">deepseek/deepseek-v4.1-flash-1214:batch</a></td><td>—</td><td>USD</td><td>0.026</td><td>0.151</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4.1-flash-1214-tee"><td><a href="#model-openrouter-deepseek-deepseek-v4.1-flash-1214-tee" aria-label="deepseek/deepseek-v4.1-flash-1214:tee · OpenRouter · 报价链接">deepseek/deepseek-v4.1-flash-1214:tee</a></td><td>—</td><td>USD</td><td>0.2</td><td>1.05</td></tr>
+<tr id="model-openrouter-deepseek-deepseek-v4.1-flash-batch"><td><a href="#model-openrouter-deepseek-deepseek-v4.1-flash-batch" aria-label="deepseek/deepseek-v4.1-flash:batch · OpenRouter · 报价链接">deepseek/deepseek-v4.1-flash:batch</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.15</td></tr>
+<tr id="model-openrouter-elorian-glimpse"><td><a href="#model-openrouter-elorian-glimpse" aria-label="elorian/glimpse · OpenRouter · 报价链接">elorian/glimpse</a></td><td>—</td><td>USD</td><td>0.6</td><td>3.0</td></tr>
+<tr id="model-openrouter-fireworks-ember-1"><td><a href="#model-openrouter-fireworks-ember-1" aria-label="fireworks/ember-1 · OpenRouter · 报价链接">fireworks/ember-1</a></td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
+<tr id="model-openrouter-google-gemini-2.5-flash-lite"><td><a href="#model-openrouter-google-gemini-2.5-flash-lite" aria-label="google/gemini-2.5-flash-lite · OpenRouter · 报价链接">google/gemini-2.5-flash-lite</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.4</td></tr>
+<tr id="model-openrouter-google-gemini-2.5-pro-preview"><td><a href="#model-openrouter-google-gemini-2.5-pro-preview" aria-label="google/gemini-2.5-pro-preview · OpenRouter · 报价链接">google/gemini-2.5-pro-preview</a></td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
+<tr id="model-openrouter-google-gemini-3-flash-preview"><td><a href="#model-openrouter-google-gemini-3-flash-preview" aria-label="google/gemini-3-flash-preview · OpenRouter · 报价链接">google/gemini-3-flash-preview</a></td><td>—</td><td>USD</td><td>0.5</td><td>3.0</td></tr>
+<tr id="model-openrouter-google-gemini-3-flash-preview-batch"><td><a href="#model-openrouter-google-gemini-3-flash-preview-batch" aria-label="google/gemini-3-flash-preview:batch · OpenRouter · 报价链接">google/gemini-3-flash-preview:batch</a></td><td>—</td><td>USD</td><td>0.25</td><td>1.5</td></tr>
+<tr id="model-openrouter-google-gemini-3.1-flash-lite"><td><a href="#model-openrouter-google-gemini-3.1-flash-lite" aria-label="google/gemini-3.1-flash-lite · OpenRouter · 报价链接">google/gemini-3.1-flash-lite</a></td><td>—</td><td>USD</td><td>0.25</td><td>1.5</td></tr>
+<tr id="model-openrouter-google-gemini-3.1-flash-lite-preview"><td><a href="#model-openrouter-google-gemini-3.1-flash-lite-preview" aria-label="google/gemini-3.1-flash-lite-preview · OpenRouter · 报价链接">google/gemini-3.1-flash-lite-preview</a></td><td>—</td><td>USD</td><td>0.25</td><td>1.5</td></tr>
+<tr id="model-openrouter-google-gemini-3.1-flash-lite-batch"><td><a href="#model-openrouter-google-gemini-3.1-flash-lite-batch" aria-label="google/gemini-3.1-flash-lite:batch · OpenRouter · 报价链接">google/gemini-3.1-flash-lite:batch</a></td><td>—</td><td>USD</td><td>0.125</td><td>0.75</td></tr>
+<tr id="model-openrouter-google-gemini-3.1-pro-preview"><td><a href="#model-openrouter-google-gemini-3.1-pro-preview" aria-label="google/gemini-3.1-pro-preview · OpenRouter · 报价链接">google/gemini-3.1-pro-preview</a></td><td>—</td><td>USD</td><td>2.0</td><td>12.0</td></tr>
+<tr id="model-openrouter-google-gemini-3.1-pro-preview-customtools"><td><a href="#model-openrouter-google-gemini-3.1-pro-preview-customtools" aria-label="google/gemini-3.1-pro-preview-customtools · OpenRouter · 报价链接">google/gemini-3.1-pro-preview-customtools</a></td><td>—</td><td>USD</td><td>2.0</td><td>12.0</td></tr>
+<tr id="model-openrouter-google-gemini-3.1-pro-preview-batch"><td><a href="#model-openrouter-google-gemini-3.1-pro-preview-batch" aria-label="google/gemini-3.1-pro-preview:batch · OpenRouter · 报价链接">google/gemini-3.1-pro-preview:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-google-gemini-3.5-flash"><td><a href="#model-openrouter-google-gemini-3.5-flash" aria-label="google/gemini-3.5-flash · OpenRouter · 报价链接">google/gemini-3.5-flash</a></td><td>—</td><td>USD</td><td>1.5</td><td>9.0</td></tr>
+<tr id="model-openrouter-google-gemini-3.5-flash-lite"><td><a href="#model-openrouter-google-gemini-3.5-flash-lite" aria-label="google/gemini-3.5-flash-lite · OpenRouter · 报价链接">google/gemini-3.5-flash-lite</a></td><td>—</td><td>USD</td><td>0.3</td><td>2.5</td></tr>
+<tr id="model-openrouter-google-gemini-3.5-flash-lite-batch"><td><a href="#model-openrouter-google-gemini-3.5-flash-lite-batch" aria-label="google/gemini-3.5-flash-lite:batch · OpenRouter · 报价链接">google/gemini-3.5-flash-lite:batch</a></td><td>—</td><td>USD</td><td>0.15</td><td>1.25</td></tr>
+<tr id="model-openrouter-google-gemini-3.5-flash-batch"><td><a href="#model-openrouter-google-gemini-3.5-flash-batch" aria-label="google/gemini-3.5-flash:batch · OpenRouter · 报价链接">google/gemini-3.5-flash:batch</a></td><td>—</td><td>USD</td><td>0.75</td><td>4.5</td></tr>
+<tr id="model-openrouter-google-gemini-3.6-flash"><td><a href="#model-openrouter-google-gemini-3.6-flash" aria-label="google/gemini-3.6-flash · OpenRouter · 报价链接">google/gemini-3.6-flash</a></td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
+<tr id="model-openrouter-google-gemini-3.6-flash-batch"><td><a href="#model-openrouter-google-gemini-3.6-flash-batch" aria-label="google/gemini-3.6-flash:batch · OpenRouter · 报价链接">google/gemini-3.6-flash:batch</a></td><td>—</td><td>USD</td><td>0.375</td><td>1.875</td></tr>
+<tr id="model-openrouter-google-gemini-3.7-flash"><td><a href="#model-openrouter-google-gemini-3.7-flash" aria-label="google/gemini-3.7-flash · OpenRouter · 报价链接">google/gemini-3.7-flash</a></td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
+<tr id="model-openrouter-google-gemini-3.7-flash-batch"><td><a href="#model-openrouter-google-gemini-3.7-flash-batch" aria-label="google/gemini-3.7-flash:batch · OpenRouter · 报价链接">google/gemini-3.7-flash:batch</a></td><td>—</td><td>USD</td><td>0.375</td><td>1.875</td></tr>
+<tr id="model-openrouter-google-gemini-3.8-flash"><td><a href="#model-openrouter-google-gemini-3.8-flash" aria-label="google/gemini-3.8-flash · OpenRouter · 报价链接">google/gemini-3.8-flash</a></td><td>—</td><td>USD</td><td>0.825</td><td>4.125</td></tr>
+<tr id="model-openrouter-google-gemini-3.8-flash-batch"><td><a href="#model-openrouter-google-gemini-3.8-flash-batch" aria-label="google/gemini-3.8-flash:batch · OpenRouter · 报价链接">google/gemini-3.8-flash:batch</a></td><td>—</td><td>USD</td><td>0.375</td><td>1.875</td></tr>
+<tr id="model-openrouter-google-gemini-4-argon"><td><a href="#model-openrouter-google-gemini-4-argon" aria-label="google/gemini-4-argon · OpenRouter · 报价链接">google/gemini-4-argon</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-google-gemini-4-argon-batch"><td><a href="#model-openrouter-google-gemini-4-argon-batch" aria-label="google/gemini-4-argon:batch · OpenRouter · 报价链接">google/gemini-4-argon:batch</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-google-gemini-4-carbon"><td><a href="#model-openrouter-google-gemini-4-carbon" aria-label="google/gemini-4-carbon · OpenRouter · 报价链接">google/gemini-4-carbon</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-google-gemini-4-carbon-batch"><td><a href="#model-openrouter-google-gemini-4-carbon-batch" aria-label="google/gemini-4-carbon:batch · OpenRouter · 报价链接">google/gemini-4-carbon:batch</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-google-gemini-4-hydrogen"><td><a href="#model-openrouter-google-gemini-4-hydrogen" aria-label="google/gemini-4-hydrogen · OpenRouter · 报价链接">google/gemini-4-hydrogen</a></td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
+<tr id="model-openrouter-google-gemini-4-hydrogen-batch"><td><a href="#model-openrouter-google-gemini-4-hydrogen-batch" aria-label="google/gemini-4-hydrogen:batch · OpenRouter · 报价链接">google/gemini-4-hydrogen:batch</a></td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
+<tr id="model-openrouter-google-gemini-4-neon"><td><a href="#model-openrouter-google-gemini-4-neon" aria-label="google/gemini-4-neon · OpenRouter · 报价链接">google/gemini-4-neon</a></td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
+<tr id="model-openrouter-google-gemini-4-neon-batch"><td><a href="#model-openrouter-google-gemini-4-neon-batch" aria-label="google/gemini-4-neon:batch · OpenRouter · 报价链接">google/gemini-4-neon:batch</a></td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
+<tr id="model-openrouter-google-gemini-helium"><td><a href="#model-openrouter-google-gemini-helium" aria-label="google/gemini-helium · OpenRouter · 报价链接">google/gemini-helium</a></td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
+<tr id="model-openrouter-google-gemini-helium-batch"><td><a href="#model-openrouter-google-gemini-helium-batch" aria-label="google/gemini-helium:batch · OpenRouter · 报价链接">google/gemini-helium:batch</a></td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
+<tr id="model-openrouter-google-gemma-2-27b-it"><td><a href="#model-openrouter-google-gemma-2-27b-it" aria-label="google/gemma-2-27b-it · OpenRouter · 报价链接">google/gemma-2-27b-it</a></td><td>—</td><td>USD</td><td>0.65</td><td>0.65</td></tr>
+<tr id="model-openrouter-google-gemma-3-12b-it"><td><a href="#model-openrouter-google-gemma-3-12b-it" aria-label="google/gemma-3-12b-it · OpenRouter · 报价链接">google/gemma-3-12b-it</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.15</td></tr>
+<tr id="model-openrouter-google-gemma-3-27b-it"><td><a href="#model-openrouter-google-gemma-3-27b-it" aria-label="google/gemma-3-27b-it · OpenRouter · 报价链接">google/gemma-3-27b-it</a></td><td>—</td><td>USD</td><td>0.08</td><td>0.45</td></tr>
+<tr id="model-openrouter-google-gemma-3-4b-it"><td><a href="#model-openrouter-google-gemma-3-4b-it" aria-label="google/gemma-3-4b-it · OpenRouter · 报价链接">google/gemma-3-4b-it</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.1</td></tr>
+<tr id="model-openrouter-google-gemma-4-26b-a4b-it"><td><a href="#model-openrouter-google-gemma-4-26b-a4b-it" aria-label="google/gemma-4-26b-a4b-it · OpenRouter · 报价链接">google/gemma-4-26b-a4b-it</a></td><td>—</td><td>USD</td><td>0.05625</td><td>0.16875</td></tr>
+<tr id="model-openrouter-google-gemma-4-26b-a4b-it-free"><td><a href="#model-openrouter-google-gemma-4-26b-a4b-it-free" aria-label="google/gemma-4-26b-a4b-it:free · OpenRouter · 报价链接">google/gemma-4-26b-a4b-it:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-google-gemma-4-26b-a4b-it-tee"><td><a href="#model-openrouter-google-gemma-4-26b-a4b-it-tee" aria-label="google/gemma-4-26b-a4b-it:tee · OpenRouter · 报价链接">google/gemma-4-26b-a4b-it:tee</a></td><td>—</td><td>USD</td><td>0.032</td><td>0.117</td></tr>
+<tr id="model-openrouter-google-gemma-4-31b-it"><td><a href="#model-openrouter-google-gemma-4-31b-it" aria-label="google/gemma-4-31b-it · OpenRouter · 报价链接">google/gemma-4-31b-it</a></td><td>—</td><td>USD</td><td>0.2</td><td>0.4</td></tr>
+<tr id="model-openrouter-google-gemma-4-31b-it-free"><td><a href="#model-openrouter-google-gemma-4-31b-it-free" aria-label="google/gemma-4-31b-it:free · OpenRouter · 报价链接">google/gemma-4-31b-it:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-google-gemma-4-31b-it-tee"><td><a href="#model-openrouter-google-gemma-4-31b-it-tee" aria-label="google/gemma-4-31b-it:tee · OpenRouter · 报价链接">google/gemma-4-31b-it:tee</a></td><td>—</td><td>USD</td><td>0.096</td><td>0.296</td></tr>
+<tr id="model-openrouter-gryphe-mythomax-l2-13b"><td><a href="#model-openrouter-gryphe-mythomax-l2-13b" aria-label="gryphe/mythomax-l2-13b · OpenRouter · 报价链接">gryphe/mythomax-l2-13b</a></td><td>—</td><td>USD</td><td>0.08</td><td>0.11</td></tr>
+<tr id="model-openrouter-ibm-granite-granite-4.2-8b"><td><a href="#model-openrouter-ibm-granite-granite-4.2-8b" aria-label="ibm-granite/granite-4.2-8b · OpenRouter · 报价链接">ibm-granite/granite-4.2-8b</a></td><td>—</td><td>USD</td><td>0.06</td><td>0.15</td></tr>
+<tr id="model-openrouter-inclusionai-ling-3.1-flash"><td><a href="#model-openrouter-inclusionai-ling-3.1-flash" aria-label="inclusionai/ling-3.1-flash · OpenRouter · 报价链接">inclusionai/ling-3.1-flash</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.225</td></tr>
+<tr id="model-openrouter-inclusionai-ling-3.2-air"><td><a href="#model-openrouter-inclusionai-ling-3.2-air" aria-label="inclusionai/ling-3.2-air · OpenRouter · 报价链接">inclusionai/ling-3.2-air</a></td><td>—</td><td>USD</td><td>0.5</td><td>1.0</td></tr>
+<tr id="model-openrouter-inclusionai-ling-3.2-flash"><td><a href="#model-openrouter-inclusionai-ling-3.2-flash" aria-label="inclusionai/ling-3.2-flash · OpenRouter · 报价链接">inclusionai/ling-3.2-flash</a></td><td>—</td><td>USD</td><td>0.3</td><td>0.9</td></tr>
+<tr id="model-openrouter-inclusionai-lingsante-3.1-air-vl"><td><a href="#model-openrouter-inclusionai-lingsante-3.1-air-vl" aria-label="inclusionai/lingsante-3.1-air-vl · OpenRouter · 报价链接">inclusionai/lingsante-3.1-air-vl</a></td><td>—</td><td>USD</td><td>0.12</td><td>0.36</td></tr>
+<tr id="model-openrouter-inference-net-schematron-v2-small"><td><a href="#model-openrouter-inference-net-schematron-v2-small" aria-label="inference-net/schematron-v2-small · OpenRouter · 报价链接">inference-net/schematron-v2-small</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.23</td></tr>
+<tr id="model-openrouter-inference-net-schematron-v2-turbo"><td><a href="#model-openrouter-inference-net-schematron-v2-turbo" aria-label="inference-net/schematron-v2-turbo · OpenRouter · 报价链接">inference-net/schematron-v2-turbo</a></td><td>—</td><td>USD</td><td>0.03</td><td>0.15</td></tr>
+<tr id="model-openrouter-juice-juice-1"><td><a href="#model-openrouter-juice-juice-1" aria-label="juice/juice-1 · OpenRouter · 报价链接">juice/juice-1</a></td><td>—</td><td>USD</td><td>4.0</td><td>22.0</td></tr>
+<tr id="model-openrouter-kt-midm-k-3.0-pro"><td><a href="#model-openrouter-kt-midm-k-3.0-pro" aria-label="kt/midm-k-3.0-pro · OpenRouter · 报价链接">kt/midm-k-3.0-pro</a></td><td>—</td><td>USD</td><td>0.2</td><td>0.8</td></tr>
+<tr id="model-openrouter-liquid-lfm-2.5-24b-a2b"><td><a href="#model-openrouter-liquid-lfm-2.5-24b-a2b" aria-label="liquid/lfm-2.5-24b-a2b · OpenRouter · 报价链接">liquid/lfm-2.5-24b-a2b</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.7</td></tr>
+<tr id="model-openrouter-liquid-lfm-3-1.7b"><td><a href="#model-openrouter-liquid-lfm-3-1.7b" aria-label="liquid/lfm-3-1.7b · OpenRouter · 报价链接">liquid/lfm-3-1.7b</a></td><td>—</td><td>USD</td><td>0.08</td><td>0.2</td></tr>
+<tr id="model-openrouter-liquid-lfm-3-1.7b-free"><td><a href="#model-openrouter-liquid-lfm-3-1.7b-free" aria-label="liquid/lfm-3-1.7b:free · OpenRouter · 报价链接">liquid/lfm-3-1.7b:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-meta-llama-llama-3.1-70b-instruct"><td><a href="#model-openrouter-meta-llama-llama-3.1-70b-instruct" aria-label="meta-llama/llama-3.1-70b-instruct · OpenRouter · 报价链接">meta-llama/llama-3.1-70b-instruct</a></td><td>—</td><td>USD</td><td>0.72</td><td>0.72</td></tr>
+<tr id="model-openrouter-meta-llama-llama-3.1-8b-instruct"><td><a href="#model-openrouter-meta-llama-llama-3.1-8b-instruct" aria-label="meta-llama/llama-3.1-8b-instruct · OpenRouter · 报价链接">meta-llama/llama-3.1-8b-instruct</a></td><td>—</td><td>USD</td><td>0.02</td><td>0.04</td></tr>
+<tr id="model-openrouter-meta-llama-llama-3.2-3b-instruct"><td><a href="#model-openrouter-meta-llama-llama-3.2-3b-instruct" aria-label="meta-llama/llama-3.2-3b-instruct · OpenRouter · 报价链接">meta-llama/llama-3.2-3b-instruct</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.33</td></tr>
+<tr id="model-openrouter-meta-llama-llama-3.3-70b-instruct"><td><a href="#model-openrouter-meta-llama-llama-3.3-70b-instruct" aria-label="meta-llama/llama-3.3-70b-instruct · OpenRouter · 报价链接">meta-llama/llama-3.3-70b-instruct</a></td><td>—</td><td>USD</td><td>0.59</td><td>0.79</td></tr>
+<tr id="model-openrouter-meta-llama-llama-4-maverick"><td><a href="#model-openrouter-meta-llama-llama-4-maverick" aria-label="meta-llama/llama-4-maverick · OpenRouter · 报价链接">meta-llama/llama-4-maverick</a></td><td>—</td><td>USD</td><td>0.35</td><td>1.0</td></tr>
+<tr id="model-openrouter-meta-llama-llama-4-scout"><td><a href="#model-openrouter-meta-llama-llama-4-scout" aria-label="meta-llama/llama-4-scout · OpenRouter · 报价链接">meta-llama/llama-4-scout</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.3</td></tr>
+<tr id="model-openrouter-meta-llama-llama-guard-4-12b"><td><a href="#model-openrouter-meta-llama-llama-guard-4-12b" aria-label="meta-llama/llama-guard-4-12b · OpenRouter · 报价链接">meta-llama/llama-guard-4-12b</a></td><td>—</td><td>USD</td><td>0.18</td><td>0.18</td></tr>
+<tr id="model-openrouter-meta-muse-ember"><td><a href="#model-openrouter-meta-muse-ember" aria-label="meta/muse-ember · OpenRouter · 报价链接">meta/muse-ember</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
+<tr id="model-openrouter-meta-muse-ember-1.1"><td><a href="#model-openrouter-meta-muse-ember-1.1" aria-label="meta/muse-ember-1.1 · OpenRouter · 报价链接">meta/muse-ember-1.1</a></td><td>—</td><td>USD</td><td>0.07</td><td>0.35</td></tr>
+<tr id="model-openrouter-meta-muse-glimmer-1.5"><td><a href="#model-openrouter-meta-muse-glimmer-1.5" aria-label="meta/muse-glimmer-1.5 · OpenRouter · 报价链接">meta/muse-glimmer-1.5</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
+<tr id="model-openrouter-meta-muse-glimmer-30b"><td><a href="#model-openrouter-meta-muse-glimmer-30b" aria-label="meta/muse-glimmer-30b · OpenRouter · 报价链接">meta/muse-glimmer-30b</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
+<tr id="model-openrouter-meta-muse-glimmer-30b-batch"><td><a href="#model-openrouter-meta-muse-glimmer-30b-batch" aria-label="meta/muse-glimmer-30b:batch · OpenRouter · 报价链接">meta/muse-glimmer-30b:batch</a></td><td>—</td><td>USD</td><td>0.24</td><td>0.96</td></tr>
+<tr id="model-openrouter-meta-muse-spark-1.1"><td><a href="#model-openrouter-meta-muse-spark-1.1" aria-label="meta/muse-spark-1.1 · OpenRouter · 报价链接">meta/muse-spark-1.1</a></td><td>—</td><td>USD</td><td>1.25</td><td>4.25</td></tr>
+<tr id="model-openrouter-meta-muse-spark-1.2"><td><a href="#model-openrouter-meta-muse-spark-1.2" aria-label="meta/muse-spark-1.2 · OpenRouter · 报价链接">meta/muse-spark-1.2</a></td><td>—</td><td>USD</td><td>1.25</td><td>4.25</td></tr>
+<tr id="model-openrouter-meta-muse-spark-1.3"><td><a href="#model-openrouter-meta-muse-spark-1.3" aria-label="meta/muse-spark-1.3 · OpenRouter · 报价链接">meta/muse-spark-1.3</a></td><td>—</td><td>USD</td><td>1.25</td><td>4.25</td></tr>
+<tr id="model-openrouter-meta-muse-spark-open"><td><a href="#model-openrouter-meta-muse-spark-open" aria-label="meta/muse-spark-open · OpenRouter · 报价链接">meta/muse-spark-open</a></td><td>—</td><td>USD</td><td>1.25</td><td>4.25</td></tr>
+<tr id="model-openrouter-meta-muse-wonder"><td><a href="#model-openrouter-meta-muse-wonder" aria-label="meta/muse-wonder · OpenRouter · 报价链接">meta/muse-wonder</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-microsoft-phi-4"><td><a href="#model-openrouter-microsoft-phi-4" aria-label="microsoft/phi-4 · OpenRouter · 报价链接">microsoft/phi-4</a></td><td>—</td><td>USD</td><td>0.07</td><td>0.14</td></tr>
+<tr id="model-openrouter-minimax-minimax-m2.5"><td><a href="#model-openrouter-minimax-minimax-m2.5" aria-label="minimax/minimax-m2.5 · OpenRouter · 报价链接">minimax/minimax-m2.5</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
+<tr id="model-openrouter-minimax-minimax-m2.7"><td><a href="#model-openrouter-minimax-minimax-m2.7" aria-label="minimax/minimax-m2.7 · OpenRouter · 报价链接">minimax/minimax-m2.7</a></td><td>—</td><td>USD</td><td>0.6</td><td>1.8</td></tr>
+<tr id="model-openrouter-minimax-minimax-m3"><td><a href="#model-openrouter-minimax-minimax-m3" aria-label="minimax/minimax-m3 · OpenRouter · 报价链接">minimax/minimax-m3</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
+<tr id="model-openrouter-minimax-minimax-m3.1-flash"><td><a href="#model-openrouter-minimax-minimax-m3.1-flash" aria-label="minimax/minimax-m3.1-flash · OpenRouter · 报价链接">minimax/minimax-m3.1-flash</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-minimax-minimax-m3-batch"><td><a href="#model-openrouter-minimax-minimax-m3-batch" aria-label="minimax/minimax-m3:batch · OpenRouter · 报价链接">minimax/minimax-m3:batch</a></td><td>—</td><td>USD</td><td>0.224</td><td>0.88</td></tr>
+<tr id="model-openrouter-minimax-minimax-m4"><td><a href="#model-openrouter-minimax-minimax-m4" aria-label="minimax/minimax-m4 · OpenRouter · 报价链接">minimax/minimax-m4</a></td><td>—</td><td>USD</td><td>0.8</td><td>3.1</td></tr>
+<tr id="model-openrouter-mistralai-codestral-2508"><td><a href="#model-openrouter-mistralai-codestral-2508" aria-label="mistralai/codestral-2508 · OpenRouter · 报价链接">mistralai/codestral-2508</a></td><td>—</td><td>USD</td><td>0.3</td><td>0.9</td></tr>
+<tr id="model-openrouter-mistralai-codestral-2508-batch"><td><a href="#model-openrouter-mistralai-codestral-2508-batch" aria-label="mistralai/codestral-2508:batch · OpenRouter · 报价链接">mistralai/codestral-2508:batch</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.45</td></tr>
+<tr id="model-openrouter-mistralai-ministral-14b-2512"><td><a href="#model-openrouter-mistralai-ministral-14b-2512" aria-label="mistralai/ministral-14b-2512 · OpenRouter · 报价链接">mistralai/ministral-14b-2512</a></td><td>—</td><td>USD</td><td>0.2</td><td>0.2</td></tr>
+<tr id="model-openrouter-mistralai-ministral-3b-2512"><td><a href="#model-openrouter-mistralai-ministral-3b-2512" aria-label="mistralai/ministral-3b-2512 · OpenRouter · 报价链接">mistralai/ministral-3b-2512</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.1</td></tr>
+<tr id="model-openrouter-mistralai-ministral-8b-2512"><td><a href="#model-openrouter-mistralai-ministral-8b-2512" aria-label="mistralai/ministral-8b-2512 · OpenRouter · 报价链接">mistralai/ministral-8b-2512</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.15</td></tr>
+<tr id="model-openrouter-mistralai-ministral-8b-2512-batch"><td><a href="#model-openrouter-mistralai-ministral-8b-2512-batch" aria-label="mistralai/ministral-8b-2512:batch · OpenRouter · 报价链接">mistralai/ministral-8b-2512:batch</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.075</td></tr>
+<tr id="model-openrouter-mistralai-mistral-5-flash"><td><a href="#model-openrouter-mistralai-mistral-5-flash" aria-label="mistralai/mistral-5-flash · OpenRouter · 报价链接">mistralai/mistral-5-flash</a></td><td>—</td><td>USD</td><td>0.084</td><td>0.24</td></tr>
+<tr id="model-openrouter-mistralai-mistral-5-nano"><td><a href="#model-openrouter-mistralai-mistral-5-nano" aria-label="mistralai/mistral-5-nano · OpenRouter · 报价链接">mistralai/mistral-5-nano</a></td><td>—</td><td>USD</td><td>0.042</td><td>0.12</td></tr>
+<tr id="model-openrouter-mistralai-mistral-large-2512"><td><a href="#model-openrouter-mistralai-mistral-large-2512" aria-label="mistralai/mistral-large-2512 · OpenRouter · 报价链接">mistralai/mistral-large-2512</a></td><td>—</td><td>USD</td><td>0.5</td><td>1.5</td></tr>
+<tr id="model-openrouter-mistralai-mistral-large-2512-batch"><td><a href="#model-openrouter-mistralai-mistral-large-2512-batch" aria-label="mistralai/mistral-large-2512:batch · OpenRouter · 报价链接">mistralai/mistral-large-2512:batch</a></td><td>—</td><td>USD</td><td>0.25</td><td>0.75</td></tr>
+<tr id="model-openrouter-mistralai-mistral-large-4-0"><td><a href="#model-openrouter-mistralai-mistral-large-4-0" aria-label="mistralai/mistral-large-4-0 · OpenRouter · 报价链接">mistralai/mistral-large-4-0</a></td><td>—</td><td>USD</td><td>0.7</td><td>2.1</td></tr>
+<tr id="model-openrouter-mistralai-mistral-medium-3-5"><td><a href="#model-openrouter-mistralai-mistral-medium-3-5" aria-label="mistralai/mistral-medium-3-5 · OpenRouter · 报价链接">mistralai/mistral-medium-3-5</a></td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
+<tr id="model-openrouter-mistralai-mistral-medium-3-5-batch"><td><a href="#model-openrouter-mistralai-mistral-medium-3-5-batch" aria-label="mistralai/mistral-medium-3-5:batch · OpenRouter · 报价链接">mistralai/mistral-medium-3-5:batch</a></td><td>—</td><td>USD</td><td>0.75</td><td>3.75</td></tr>
+<tr id="model-openrouter-mistralai-mistral-nemo"><td><a href="#model-openrouter-mistralai-mistral-nemo" aria-label="mistralai/mistral-nemo · OpenRouter · 报价链接">mistralai/mistral-nemo</a></td><td>—</td><td>USD</td><td>0.029</td><td>0.03</td></tr>
+<tr id="model-openrouter-mistralai-mistral-nemo-tee"><td><a href="#model-openrouter-mistralai-mistral-nemo-tee" aria-label="mistralai/mistral-nemo:tee · OpenRouter · 报价链接">mistralai/mistral-nemo:tee</a></td><td>—</td><td>USD</td><td>0.03</td><td>0.03</td></tr>
+<tr id="model-openrouter-mistralai-mistral-small-24b-instruct-2501"><td><a href="#model-openrouter-mistralai-mistral-small-24b-instruct-2501" aria-label="mistralai/mistral-small-24b-instruct-2501 · OpenRouter · 报价链接">mistralai/mistral-small-24b-instruct-2501</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.08</td></tr>
+<tr id="model-openrouter-mistralai-mistral-small-2603"><td><a href="#model-openrouter-mistralai-mistral-small-2603" aria-label="mistralai/mistral-small-2603 · OpenRouter · 报价链接">mistralai/mistral-small-2603</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-mistralai-mistral-small-2603-batch"><td><a href="#model-openrouter-mistralai-mistral-small-2603-batch" aria-label="mistralai/mistral-small-2603:batch · OpenRouter · 报价链接">mistralai/mistral-small-2603:batch</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.3</td></tr>
+<tr id="model-openrouter-mistralai-mistral-small-3.1-24b-instruct"><td><a href="#model-openrouter-mistralai-mistral-small-3.1-24b-instruct" aria-label="mistralai/mistral-small-3.1-24b-instruct · OpenRouter · 报价链接">mistralai/mistral-small-3.1-24b-instruct</a></td><td>—</td><td>USD</td><td>0.351</td><td>0.555</td></tr>
+<tr id="model-openrouter-mistralai-mistral-small-3.2-24b-instruct"><td><a href="#model-openrouter-mistralai-mistral-small-3.2-24b-instruct" aria-label="mistralai/mistral-small-3.2-24b-instruct · OpenRouter · 报价链接">mistralai/mistral-small-3.2-24b-instruct</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.2</td></tr>
+<tr id="model-openrouter-mistralai-pixtral-large-2502"><td><a href="#model-openrouter-mistralai-pixtral-large-2502" aria-label="mistralai/pixtral-large-2502 · OpenRouter · 报价链接">mistralai/pixtral-large-2502</a></td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-mistralai-voxtral-small-24b-2507"><td><a href="#model-openrouter-mistralai-voxtral-small-24b-2507" aria-label="mistralai/voxtral-small-24b-2507 · OpenRouter · 报价链接">mistralai/voxtral-small-24b-2507</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.3</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k2.5"><td><a href="#model-openrouter-moonshotai-kimi-k2.5" aria-label="moonshotai/kimi-k2.5 · OpenRouter · 报价链接">moonshotai/kimi-k2.5</a></td><td>—</td><td>USD</td><td>0.6</td><td>3.0</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k2.6"><td><a href="#model-openrouter-moonshotai-kimi-k2.6" aria-label="moonshotai/kimi-k2.6 · OpenRouter · 报价链接">moonshotai/kimi-k2.6</a></td><td>—</td><td>USD</td><td>0.65</td><td>3.41</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k2.7-code"><td><a href="#model-openrouter-moonshotai-kimi-k2.7-code" aria-label="moonshotai/kimi-k2.7-code · OpenRouter · 报价链接">moonshotai/kimi-k2.7-code</a></td><td>—</td><td>USD</td><td>0.63</td><td>3.5</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k3"><td><a href="#model-openrouter-moonshotai-kimi-k3" aria-label="moonshotai/kimi-k3 · OpenRouter · 报价链接">moonshotai/kimi-k3</a></td><td>—</td><td>USD</td><td>0.192</td><td>15.9</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k3.1-pro"><td><a href="#model-openrouter-moonshotai-kimi-k3.1-pro" aria-label="moonshotai/kimi-k3.1-pro · OpenRouter · 报价链接">moonshotai/kimi-k3.1-pro</a></td><td>—</td><td>USD</td><td>0.3</td><td>8.0</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k3.1-pro-batch"><td><a href="#model-openrouter-moonshotai-kimi-k3.1-pro-batch" aria-label="moonshotai/kimi-k3.1-pro:batch · OpenRouter · 报价链接">moonshotai/kimi-k3.1-pro:batch</a></td><td>—</td><td>USD</td><td>0.372</td><td>5.583</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k3.1-pro-tee"><td><a href="#model-openrouter-moonshotai-kimi-k3.1-pro-tee" aria-label="moonshotai/kimi-k3.1-pro:tee · OpenRouter · 报价链接">moonshotai/kimi-k3.1-pro:tee</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k3.2-flash"><td><a href="#model-openrouter-moonshotai-kimi-k3.2-flash" aria-label="moonshotai/kimi-k3.2-flash · OpenRouter · 报价链接">moonshotai/kimi-k3.2-flash</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
+<tr id="model-openrouter-moonshotai-kimi-k3-batch"><td><a href="#model-openrouter-moonshotai-kimi-k3-batch" aria-label="moonshotai/kimi-k3:batch · OpenRouter · 报价链接">moonshotai/kimi-k3:batch</a></td><td>—</td><td>USD</td><td>2.28</td><td>11.4</td></tr>
+<tr id="model-openrouter-morph-morph-v3-fast"><td><a href="#model-openrouter-morph-morph-v3-fast" aria-label="morph/morph-v3-fast · OpenRouter · 报价链接">morph/morph-v3-fast</a></td><td>—</td><td>USD</td><td>0.8</td><td>1.2</td></tr>
+<tr id="model-openrouter-morph-morph-v3-large"><td><a href="#model-openrouter-morph-morph-v3-large" aria-label="morph/morph-v3-large · OpenRouter · 报价链接">morph/morph-v3-large</a></td><td>—</td><td>USD</td><td>0.9</td><td>1.9</td></tr>
+<tr id="model-openrouter-morph-morph-v3-large-batch"><td><a href="#model-openrouter-morph-morph-v3-large-batch" aria-label="morph/morph-v3-large:batch · OpenRouter · 报价链接">morph/morph-v3-large:batch</a></td><td>—</td><td>USD</td><td>0.45</td><td>0.95</td></tr>
+<tr id="model-openrouter-motif-technologies-motif-3"><td><a href="#model-openrouter-motif-technologies-motif-3" aria-label="motif-technologies/motif-3 · OpenRouter · 报价链接">motif-technologies/motif-3</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
+<tr id="model-openrouter-nex-agi-nex-ic"><td><a href="#model-openrouter-nex-agi-nex-ic" aria-label="nex-agi/nex-ic · OpenRouter · 报价链接">nex-agi/nex-ic</a></td><td>—</td><td>USD</td><td>0.6</td><td>2.4</td></tr>
+<tr id="model-openrouter-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-free"><td><a href="#model-openrouter-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-free" aria-label="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free · OpenRouter · 报价链接">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-nvidia-nemotron-3-super-120b-a12b"><td><a href="#model-openrouter-nvidia-nemotron-3-super-120b-a12b" aria-label="nvidia/nemotron-3-super-120b-a12b · OpenRouter · 报价链接">nvidia/nemotron-3-super-120b-a12b</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.4</td></tr>
+<tr id="model-openrouter-nvidia-nemotron-3-ultra-550b-a55b"><td><a href="#model-openrouter-nvidia-nemotron-3-ultra-550b-a55b" aria-label="nvidia/nemotron-3-ultra-550b-a55b · OpenRouter · 报价链接">nvidia/nemotron-3-ultra-550b-a55b</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.2</td></tr>
+<tr id="model-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free"><td><a href="#model-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free" aria-label="nvidia/nemotron-3-ultra-550b-a55b:free · OpenRouter · 报价链接">nvidia/nemotron-3-ultra-550b-a55b:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-nvidia-nemotron-3.5-lightning"><td><a href="#model-openrouter-nvidia-nemotron-3.5-lightning" aria-label="nvidia/nemotron-3.5-lightning · OpenRouter · 报价链接">nvidia/nemotron-3.5-lightning</a></td><td>—</td><td>USD</td><td>0.025</td><td>0.1</td></tr>
+<tr id="model-openrouter-nvidia-nemotron-3.5-lightning-free"><td><a href="#model-openrouter-nvidia-nemotron-3.5-lightning-free" aria-label="nvidia/nemotron-3.5-lightning:free · OpenRouter · 报价链接">nvidia/nemotron-3.5-lightning:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-nvidia-nemotron-3.5-super-vl"><td><a href="#model-openrouter-nvidia-nemotron-3.5-super-vl" aria-label="nvidia/nemotron-3.5-super-vl · OpenRouter · 报价链接">nvidia/nemotron-3.5-super-vl</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.47</td></tr>
+<tr id="model-openrouter-nvidia-nemotron-3.5-super-vl-free"><td><a href="#model-openrouter-nvidia-nemotron-3.5-super-vl-free" aria-label="nvidia/nemotron-3.5-super-vl:free · OpenRouter · 报价链接">nvidia/nemotron-3.5-super-vl:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-openai-gpt-4.1"><td><a href="#model-openrouter-openai-gpt-4.1" aria-label="openai/gpt-4.1 · OpenRouter · 报价链接">openai/gpt-4.1</a></td><td>—</td><td>USD</td><td>2.0</td><td>8.0</td></tr>
+<tr id="model-openrouter-openai-gpt-4.1-mini"><td><a href="#model-openrouter-openai-gpt-4.1-mini" aria-label="openai/gpt-4.1-mini · OpenRouter · 报价链接">openai/gpt-4.1-mini</a></td><td>—</td><td>USD</td><td>0.4</td><td>1.6</td></tr>
+<tr id="model-openrouter-openai-gpt-4.1-mini-batch"><td><a href="#model-openrouter-openai-gpt-4.1-mini-batch" aria-label="openai/gpt-4.1-mini:batch · OpenRouter · 报价链接">openai/gpt-4.1-mini:batch</a></td><td>—</td><td>USD</td><td>0.2</td><td>0.8</td></tr>
+<tr id="model-openrouter-openai-gpt-4.1-nano"><td><a href="#model-openrouter-openai-gpt-4.1-nano" aria-label="openai/gpt-4.1-nano · OpenRouter · 报价链接">openai/gpt-4.1-nano</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.4</td></tr>
+<tr id="model-openrouter-openai-gpt-4.1-batch"><td><a href="#model-openrouter-openai-gpt-4.1-batch" aria-label="openai/gpt-4.1:batch · OpenRouter · 报价链接">openai/gpt-4.1:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>4.0</td></tr>
+<tr id="model-openrouter-openai-gpt-4o"><td><a href="#model-openrouter-openai-gpt-4o" aria-label="openai/gpt-4o · OpenRouter · 报价链接">openai/gpt-4o</a></td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-4o-2024-05-13"><td><a href="#model-openrouter-openai-gpt-4o-2024-05-13" aria-label="openai/gpt-4o-2024-05-13 · OpenRouter · 报价链接">openai/gpt-4o-2024-05-13</a></td><td>—</td><td>USD</td><td>5.0</td><td>15.0</td></tr>
+<tr id="model-openrouter-openai-gpt-4o-2024-08-06"><td><a href="#model-openrouter-openai-gpt-4o-2024-08-06" aria-label="openai/gpt-4o-2024-08-06 · OpenRouter · 报价链接">openai/gpt-4o-2024-08-06</a></td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-4o-2024-11-20"><td><a href="#model-openrouter-openai-gpt-4o-2024-11-20" aria-label="openai/gpt-4o-2024-11-20 · OpenRouter · 报价链接">openai/gpt-4o-2024-11-20</a></td><td>—</td><td>USD</td><td>2.5</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-4o-mini"><td><a href="#model-openrouter-openai-gpt-4o-mini" aria-label="openai/gpt-4o-mini · OpenRouter · 报价链接">openai/gpt-4o-mini</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-openai-gpt-4o-mini-2024-07-18"><td><a href="#model-openrouter-openai-gpt-4o-mini-2024-07-18" aria-label="openai/gpt-4o-mini-2024-07-18 · OpenRouter · 报价链接">openai/gpt-4o-mini-2024-07-18</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-openai-gpt-4o-mini-batch"><td><a href="#model-openrouter-openai-gpt-4o-mini-batch" aria-label="openai/gpt-4o-mini:batch · OpenRouter · 报价链接">openai/gpt-4o-mini:batch</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.3</td></tr>
+<tr id="model-openrouter-openai-gpt-4o-batch"><td><a href="#model-openrouter-openai-gpt-4o-batch" aria-label="openai/gpt-4o:batch · OpenRouter · 报价链接">openai/gpt-4o:batch</a></td><td>—</td><td>USD</td><td>1.25</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5"><td><a href="#model-openrouter-openai-gpt-5" aria-label="openai/gpt-5 · OpenRouter · 报价链接">openai/gpt-5</a></td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5-mini"><td><a href="#model-openrouter-openai-gpt-5-mini" aria-label="openai/gpt-5-mini · OpenRouter · 报价链接">openai/gpt-5-mini</a></td><td>—</td><td>USD</td><td>0.25</td><td>2.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5-nano"><td><a href="#model-openrouter-openai-gpt-5-nano" aria-label="openai/gpt-5-nano · OpenRouter · 报价链接">openai/gpt-5-nano</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.4</td></tr>
+<tr id="model-openrouter-openai-gpt-5.1"><td><a href="#model-openrouter-openai-gpt-5.1" aria-label="openai/gpt-5.1 · OpenRouter · 报价链接">openai/gpt-5.1</a></td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.1-codex"><td><a href="#model-openrouter-openai-gpt-5.1-codex" aria-label="openai/gpt-5.1-codex · OpenRouter · 报价链接">openai/gpt-5.1-codex</a></td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.1-codex-max"><td><a href="#model-openrouter-openai-gpt-5.1-codex-max" aria-label="openai/gpt-5.1-codex-max · OpenRouter · 报价链接">openai/gpt-5.1-codex-max</a></td><td>—</td><td>USD</td><td>1.25</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.1-codex-mini"><td><a href="#model-openrouter-openai-gpt-5.1-codex-mini" aria-label="openai/gpt-5.1-codex-mini · OpenRouter · 报价链接">openai/gpt-5.1-codex-mini</a></td><td>—</td><td>USD</td><td>0.25</td><td>2.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.1-batch"><td><a href="#model-openrouter-openai-gpt-5.1-batch" aria-label="openai/gpt-5.1:batch · OpenRouter · 报价链接">openai/gpt-5.1:batch</a></td><td>—</td><td>USD</td><td>0.625</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.2"><td><a href="#model-openrouter-openai-gpt-5.2" aria-label="openai/gpt-5.2 · OpenRouter · 报价链接">openai/gpt-5.2</a></td><td>—</td><td>USD</td><td>1.75</td><td>14.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.2-chat"><td><a href="#model-openrouter-openai-gpt-5.2-chat" aria-label="openai/gpt-5.2-chat · OpenRouter · 报价链接">openai/gpt-5.2-chat</a></td><td>—</td><td>USD</td><td>1.75</td><td>14.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.2-codex"><td><a href="#model-openrouter-openai-gpt-5.2-codex" aria-label="openai/gpt-5.2-codex · OpenRouter · 报价链接">openai/gpt-5.2-codex</a></td><td>—</td><td>USD</td><td>1.75</td><td>14.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.2-pro"><td><a href="#model-openrouter-openai-gpt-5.2-pro" aria-label="openai/gpt-5.2-pro · OpenRouter · 报价链接">openai/gpt-5.2-pro</a></td><td>—</td><td>USD</td><td>21.0</td><td>168.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.2-pro-batch"><td><a href="#model-openrouter-openai-gpt-5.2-pro-batch" aria-label="openai/gpt-5.2-pro:batch · OpenRouter · 报价链接">openai/gpt-5.2-pro:batch</a></td><td>—</td><td>USD</td><td>10.5</td><td>84.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.2-batch"><td><a href="#model-openrouter-openai-gpt-5.2-batch" aria-label="openai/gpt-5.2:batch · OpenRouter · 报价链接">openai/gpt-5.2:batch</a></td><td>—</td><td>USD</td><td>0.875</td><td>7.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.3-codex"><td><a href="#model-openrouter-openai-gpt-5.3-codex" aria-label="openai/gpt-5.3-codex · OpenRouter · 报价链接">openai/gpt-5.3-codex</a></td><td>—</td><td>USD</td><td>1.75</td><td>14.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.4"><td><a href="#model-openrouter-openai-gpt-5.4" aria-label="openai/gpt-5.4 · OpenRouter · 报价链接">openai/gpt-5.4</a></td><td>—</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.4-mini"><td><a href="#model-openrouter-openai-gpt-5.4-mini" aria-label="openai/gpt-5.4-mini · OpenRouter · 报价链接">openai/gpt-5.4-mini</a></td><td>—</td><td>USD</td><td>0.75</td><td>4.5</td></tr>
+<tr id="model-openrouter-openai-gpt-5.4-mini-batch"><td><a href="#model-openrouter-openai-gpt-5.4-mini-batch" aria-label="openai/gpt-5.4-mini:batch · OpenRouter · 报价链接">openai/gpt-5.4-mini:batch</a></td><td>—</td><td>USD</td><td>0.375</td><td>2.25</td></tr>
+<tr id="model-openrouter-openai-gpt-5.4-nano"><td><a href="#model-openrouter-openai-gpt-5.4-nano" aria-label="openai/gpt-5.4-nano · OpenRouter · 报价链接">openai/gpt-5.4-nano</a></td><td>—</td><td>USD</td><td>0.2</td><td>1.25</td></tr>
+<tr id="model-openrouter-openai-gpt-5.4-nano-batch"><td><a href="#model-openrouter-openai-gpt-5.4-nano-batch" aria-label="openai/gpt-5.4-nano:batch · OpenRouter · 报价链接">openai/gpt-5.4-nano:batch</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.625</td></tr>
+<tr id="model-openrouter-openai-gpt-5.4-pro"><td><a href="#model-openrouter-openai-gpt-5.4-pro" aria-label="openai/gpt-5.4-pro · OpenRouter · 报价链接">openai/gpt-5.4-pro</a></td><td>—</td><td>USD</td><td>30.0</td><td>180.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.4-pro-batch"><td><a href="#model-openrouter-openai-gpt-5.4-pro-batch" aria-label="openai/gpt-5.4-pro:batch · OpenRouter · 报价链接">openai/gpt-5.4-pro:batch</a></td><td>—</td><td>USD</td><td>15.0</td><td>90.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.4-batch"><td><a href="#model-openrouter-openai-gpt-5.4-batch" aria-label="openai/gpt-5.4:batch · OpenRouter · 报价链接">openai/gpt-5.4:batch</a></td><td>—</td><td>USD</td><td>1.25</td><td>7.5</td></tr>
+<tr id="model-openrouter-openai-gpt-5.5"><td><a href="#model-openrouter-openai-gpt-5.5" aria-label="openai/gpt-5.5 · OpenRouter · 报价链接">openai/gpt-5.5</a></td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.5-pro"><td><a href="#model-openrouter-openai-gpt-5.5-pro" aria-label="openai/gpt-5.5-pro · OpenRouter · 报价链接">openai/gpt-5.5-pro</a></td><td>—</td><td>USD</td><td>30.0</td><td>180.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.5-pro-batch"><td><a href="#model-openrouter-openai-gpt-5.5-pro-batch" aria-label="openai/gpt-5.5-pro:batch · OpenRouter · 报价链接">openai/gpt-5.5-pro:batch</a></td><td>—</td><td>USD</td><td>15.0</td><td>90.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.5-batch"><td><a href="#model-openrouter-openai-gpt-5.5-batch" aria-label="openai/gpt-5.5:batch · OpenRouter · 报价链接">openai/gpt-5.5:batch</a></td><td>—</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-cyber"><td><a href="#model-openrouter-openai-gpt-5.6-cyber" aria-label="openai/gpt-5.6-cyber · OpenRouter · 报价链接">openai/gpt-5.6-cyber</a></td><td>—</td><td>USD</td><td>12.5</td><td>75.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-luna"><td><a href="#model-openrouter-openai-gpt-5.6-luna" aria-label="openai/gpt-5.6-luna · OpenRouter · 报价链接">openai/gpt-5.6-luna</a></td><td>—</td><td>USD</td><td>0.2</td><td>1.2</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-luna-pro"><td><a href="#model-openrouter-openai-gpt-5.6-luna-pro" aria-label="openai/gpt-5.6-luna-pro · OpenRouter · 报价链接">openai/gpt-5.6-luna-pro</a></td><td>—</td><td>USD</td><td>0.2</td><td>1.2</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-luna-pro-batch"><td><a href="#model-openrouter-openai-gpt-5.6-luna-pro-batch" aria-label="openai/gpt-5.6-luna-pro:batch · OpenRouter · 报价链接">openai/gpt-5.6-luna-pro:batch</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.6</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-luna-batch"><td><a href="#model-openrouter-openai-gpt-5.6-luna-batch" aria-label="openai/gpt-5.6-luna:batch · OpenRouter · 报价链接">openai/gpt-5.6-luna:batch</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.6</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-sol"><td><a href="#model-openrouter-openai-gpt-5.6-sol" aria-label="openai/gpt-5.6-sol · OpenRouter · 报价链接">openai/gpt-5.6-sol</a></td><td>—</td><td>USD</td><td>5.5</td><td>33.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-sol-pro"><td><a href="#model-openrouter-openai-gpt-5.6-sol-pro" aria-label="openai/gpt-5.6-sol-pro · OpenRouter · 报价链接">openai/gpt-5.6-sol-pro</a></td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-sol-pro-batch"><td><a href="#model-openrouter-openai-gpt-5.6-sol-pro-batch" aria-label="openai/gpt-5.6-sol-pro:batch · OpenRouter · 报价链接">openai/gpt-5.6-sol-pro:batch</a></td><td>—</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-sol-batch"><td><a href="#model-openrouter-openai-gpt-5.6-sol-batch" aria-label="openai/gpt-5.6-sol:batch · OpenRouter · 报价链接">openai/gpt-5.6-sol:batch</a></td><td>—</td><td>USD</td><td>2.5</td><td>15.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-terra"><td><a href="#model-openrouter-openai-gpt-5.6-terra" aria-label="openai/gpt-5.6-terra · OpenRouter · 报价链接">openai/gpt-5.6-terra</a></td><td>—</td><td>USD</td><td>2.0</td><td>12.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-terra-pro"><td><a href="#model-openrouter-openai-gpt-5.6-terra-pro" aria-label="openai/gpt-5.6-terra-pro · OpenRouter · 报价链接">openai/gpt-5.6-terra-pro</a></td><td>—</td><td>USD</td><td>2.0</td><td>12.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-terra-pro-batch"><td><a href="#model-openrouter-openai-gpt-5.6-terra-pro-batch" aria-label="openai/gpt-5.6-terra-pro:batch · OpenRouter · 报价链接">openai/gpt-5.6-terra-pro:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-openai-gpt-5.6-terra-batch"><td><a href="#model-openrouter-openai-gpt-5.6-terra-batch" aria-label="openai/gpt-5.6-terra:batch · OpenRouter · 报价链接">openai/gpt-5.6-terra:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6-astra"><td><a href="#model-openrouter-openai-gpt-6-astra" aria-label="openai/gpt-6-astra · OpenRouter · 报价链接">openai/gpt-6-astra</a></td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6-astra-pro"><td><a href="#model-openrouter-openai-gpt-6-astra-pro" aria-label="openai/gpt-6-astra-pro · OpenRouter · 报价链接">openai/gpt-6-astra-pro</a></td><td>—</td><td>USD</td><td>10.0</td><td>50.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6-astra-pro-batch"><td><a href="#model-openrouter-openai-gpt-6-astra-pro-batch" aria-label="openai/gpt-6-astra-pro:batch · OpenRouter · 报价链接">openai/gpt-6-astra-pro:batch</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6-astra-batch"><td><a href="#model-openrouter-openai-gpt-6-astra-batch" aria-label="openai/gpt-6-astra:batch · OpenRouter · 报价链接">openai/gpt-6-astra:batch</a></td><td>—</td><td>USD</td><td>5.0</td><td>25.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6-luna"><td><a href="#model-openrouter-openai-gpt-6-luna" aria-label="openai/gpt-6-luna · OpenRouter · 报价链接">openai/gpt-6-luna</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
+<tr id="model-openrouter-openai-gpt-6-luna-pro"><td><a href="#model-openrouter-openai-gpt-6-luna-pro" aria-label="openai/gpt-6-luna-pro · OpenRouter · 报价链接">openai/gpt-6-luna-pro</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
+<tr id="model-openrouter-openai-gpt-6-luna-pro-batch"><td><a href="#model-openrouter-openai-gpt-6-luna-pro-batch" aria-label="openai/gpt-6-luna-pro:batch · OpenRouter · 报价链接">openai/gpt-6-luna-pro:batch</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.25</td></tr>
+<tr id="model-openrouter-openai-gpt-6-luna-batch"><td><a href="#model-openrouter-openai-gpt-6-luna-batch" aria-label="openai/gpt-6-luna:batch · OpenRouter · 报价链接">openai/gpt-6-luna:batch</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.25</td></tr>
+<tr id="model-openrouter-openai-gpt-6-sol"><td><a href="#model-openrouter-openai-gpt-6-sol" aria-label="openai/gpt-6-sol · OpenRouter · 报价链接">openai/gpt-6-sol</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6-sol-pro"><td><a href="#model-openrouter-openai-gpt-6-sol-pro" aria-label="openai/gpt-6-sol-pro · OpenRouter · 报价链接">openai/gpt-6-sol-pro</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6-sol-pro-batch"><td><a href="#model-openrouter-openai-gpt-6-sol-pro-batch" aria-label="openai/gpt-6-sol-pro:batch · OpenRouter · 报价链接">openai/gpt-6-sol-pro:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6-sol-batch"><td><a href="#model-openrouter-openai-gpt-6-sol-batch" aria-label="openai/gpt-6-sol:batch · OpenRouter · 报价链接">openai/gpt-6-sol:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.1-sol"><td><a href="#model-openrouter-openai-gpt-6.1-sol" aria-label="openai/gpt-6.1-sol · OpenRouter · 报价链接">openai/gpt-6.1-sol</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.1-sol-pro"><td><a href="#model-openrouter-openai-gpt-6.1-sol-pro" aria-label="openai/gpt-6.1-sol-pro · OpenRouter · 报价链接">openai/gpt-6.1-sol-pro</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.1-sol-pro-batch"><td><a href="#model-openrouter-openai-gpt-6.1-sol-pro-batch" aria-label="openai/gpt-6.1-sol-pro:batch · OpenRouter · 报价链接">openai/gpt-6.1-sol-pro:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.1-sol-batch"><td><a href="#model-openrouter-openai-gpt-6.1-sol-batch" aria-label="openai/gpt-6.1-sol:batch · OpenRouter · 报价链接">openai/gpt-6.1-sol:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.1-terra"><td><a href="#model-openrouter-openai-gpt-6.1-terra" aria-label="openai/gpt-6.1-terra · OpenRouter · 报价链接">openai/gpt-6.1-terra</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.1-terra-pro"><td><a href="#model-openrouter-openai-gpt-6.1-terra-pro" aria-label="openai/gpt-6.1-terra-pro · OpenRouter · 报价链接">openai/gpt-6.1-terra-pro</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.1-terra-pro-batch"><td><a href="#model-openrouter-openai-gpt-6.1-terra-pro-batch" aria-label="openai/gpt-6.1-terra-pro:batch · OpenRouter · 报价链接">openai/gpt-6.1-terra-pro:batch</a></td><td>—</td><td>USD</td><td>0.5</td><td>2.5</td></tr>
+<tr id="model-openrouter-openai-gpt-6.1-terra-batch"><td><a href="#model-openrouter-openai-gpt-6.1-terra-batch" aria-label="openai/gpt-6.1-terra:batch · OpenRouter · 报价链接">openai/gpt-6.1-terra:batch</a></td><td>—</td><td>USD</td><td>0.5</td><td>2.5</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-astra"><td><a href="#model-openrouter-openai-gpt-6.2-astra" aria-label="openai/gpt-6.2-astra · OpenRouter · 报价链接">openai/gpt-6.2-astra</a></td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-astra-pro"><td><a href="#model-openrouter-openai-gpt-6.2-astra-pro" aria-label="openai/gpt-6.2-astra-pro · OpenRouter · 报价链接">openai/gpt-6.2-astra-pro</a></td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-astra-pro-batch"><td><a href="#model-openrouter-openai-gpt-6.2-astra-pro-batch" aria-label="openai/gpt-6.2-astra-pro:batch · OpenRouter · 报价链接">openai/gpt-6.2-astra-pro:batch</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-astra-batch"><td><a href="#model-openrouter-openai-gpt-6.2-astra-batch" aria-label="openai/gpt-6.2-astra:batch · OpenRouter · 报价链接">openai/gpt-6.2-astra:batch</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-cyber"><td><a href="#model-openrouter-openai-gpt-6.2-cyber" aria-label="openai/gpt-6.2-cyber · OpenRouter · 报价链接">openai/gpt-6.2-cyber</a></td><td>—</td><td>USD</td><td>40.0</td><td>200.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-sol"><td><a href="#model-openrouter-openai-gpt-6.2-sol" aria-label="openai/gpt-6.2-sol · OpenRouter · 报价链接">openai/gpt-6.2-sol</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-sol-pro"><td><a href="#model-openrouter-openai-gpt-6.2-sol-pro" aria-label="openai/gpt-6.2-sol-pro · OpenRouter · 报价链接">openai/gpt-6.2-sol-pro</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-sol-pro-batch"><td><a href="#model-openrouter-openai-gpt-6.2-sol-pro-batch" aria-label="openai/gpt-6.2-sol-pro:batch · OpenRouter · 报价链接">openai/gpt-6.2-sol-pro:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.2-sol-batch"><td><a href="#model-openrouter-openai-gpt-6.2-sol-batch" aria-label="openai/gpt-6.2-sol:batch · OpenRouter · 报价链接">openai/gpt-6.2-sol:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.3-astra"><td><a href="#model-openrouter-openai-gpt-6.3-astra" aria-label="openai/gpt-6.3-astra · OpenRouter · 报价链接">openai/gpt-6.3-astra</a></td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
+<tr id="model-openrouter-openai-gpt-6.3-astra-batch"><td><a href="#model-openrouter-openai-gpt-6.3-astra-batch" aria-label="openai/gpt-6.3-astra:batch · OpenRouter · 报价链接">openai/gpt-6.3-astra:batch</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-openai-gpt-chat-latest"><td><a href="#model-openrouter-openai-gpt-chat-latest" aria-label="openai/gpt-chat-latest · OpenRouter · 报价链接">openai/gpt-chat-latest</a></td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-openrouter-openai-gpt-oss-120b"><td><a href="#model-openrouter-openai-gpt-oss-120b" aria-label="openai/gpt-oss-120b · OpenRouter · 报价链接">openai/gpt-oss-120b</a></td><td>—</td><td>USD</td><td>0.09</td><td>0.36</td></tr>
+<tr id="model-openrouter-openai-gpt-oss-120b-batch"><td><a href="#model-openrouter-openai-gpt-oss-120b-batch" aria-label="openai/gpt-oss-120b:batch · OpenRouter · 报价链接">openai/gpt-oss-120b:batch</a></td><td>—</td><td>USD</td><td>0.0296</td><td>0.136</td></tr>
+<tr id="model-openrouter-openai-gpt-oss-120b-tee"><td><a href="#model-openrouter-openai-gpt-oss-120b-tee" aria-label="openai/gpt-oss-120b:tee · OpenRouter · 报价链接">openai/gpt-oss-120b:tee</a></td><td>—</td><td>USD</td><td>0.09</td><td>0.36</td></tr>
+<tr id="model-openrouter-openai-gpt-oss-20b"><td><a href="#model-openrouter-openai-gpt-oss-20b" aria-label="openai/gpt-oss-20b · OpenRouter · 报价链接">openai/gpt-oss-20b</a></td><td>—</td><td>USD</td><td>0.03</td><td>0.13</td></tr>
+<tr id="model-openrouter-openai-gpt-oss-20b-batch"><td><a href="#model-openrouter-openai-gpt-oss-20b-batch" aria-label="openai/gpt-oss-20b:batch · OpenRouter · 报价链接">openai/gpt-oss-20b:batch</a></td><td>—</td><td>USD</td><td>0.024</td><td>0.112</td></tr>
+<tr id="model-openrouter-openai-gpt-oss-safeguard-20b"><td><a href="#model-openrouter-openai-gpt-oss-safeguard-20b" aria-label="openai/gpt-oss-safeguard-20b · OpenRouter · 报价链接">openai/gpt-oss-safeguard-20b</a></td><td>—</td><td>USD</td><td>0.17</td><td>0.36</td></tr>
+<tr id="model-openrouter-openrouter-free"><td><a href="#model-openrouter-openrouter-free" aria-label="openrouter/free · OpenRouter · 报价链接">openrouter/free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-particle-ai-particle-1"><td><a href="#model-openrouter-particle-ai-particle-1" aria-label="particle-ai/particle-1 · OpenRouter · 报价链接">particle-ai/particle-1</a></td><td>—</td><td>USD</td><td>0.07</td><td>0.5</td></tr>
+<tr id="model-openrouter-particle-ai-particle-1-free"><td><a href="#model-openrouter-particle-ai-particle-1-free" aria-label="particle-ai/particle-1:free · OpenRouter · 报价链接">particle-ai/particle-1:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-perceptron-perceptron-mk1"><td><a href="#model-openrouter-perceptron-perceptron-mk1" aria-label="perceptron/perceptron-mk1 · OpenRouter · 报价链接">perceptron/perceptron-mk1</a></td><td>—</td><td>USD</td><td>0.15</td><td>1.5</td></tr>
+<tr id="model-openrouter-perceptron-perceptron-mk1.5"><td><a href="#model-openrouter-perceptron-perceptron-mk1.5" aria-label="perceptron/perceptron-mk1.5 · OpenRouter · 报价链接">perceptron/perceptron-mk1.5</a></td><td>—</td><td>USD</td><td>0.15</td><td>1.5</td></tr>
+<tr id="model-openrouter-perplexity-sonar"><td><a href="#model-openrouter-perplexity-sonar" aria-label="perplexity/sonar · OpenRouter · 报价链接">perplexity/sonar</a></td><td>—</td><td>USD</td><td>1.0</td><td>1.0</td></tr>
+<tr id="model-openrouter-perplexity-sonar-deep-research"><td><a href="#model-openrouter-perplexity-sonar-deep-research" aria-label="perplexity/sonar-deep-research · OpenRouter · 报价链接">perplexity/sonar-deep-research</a></td><td>—</td><td>USD</td><td>2.0</td><td>8.0</td></tr>
+<tr id="model-openrouter-perplexity-sonar-pro"><td><a href="#model-openrouter-perplexity-sonar-pro" aria-label="perplexity/sonar-pro · OpenRouter · 报价链接">perplexity/sonar-pro</a></td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
+<tr id="model-openrouter-perplexity-sonar-pro-search"><td><a href="#model-openrouter-perplexity-sonar-pro-search" aria-label="perplexity/sonar-pro-search · OpenRouter · 报价链接">perplexity/sonar-pro-search</a></td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
+<tr id="model-openrouter-perplexity-sonar-reasoning-pro"><td><a href="#model-openrouter-perplexity-sonar-reasoning-pro" aria-label="perplexity/sonar-reasoning-pro · OpenRouter · 报价链接">perplexity/sonar-reasoning-pro</a></td><td>—</td><td>USD</td><td>2.0</td><td>8.0</td></tr>
+<tr id="model-openrouter-prime-intellect-intellect-4"><td><a href="#model-openrouter-prime-intellect-intellect-4" aria-label="prime-intellect/intellect-4 · OpenRouter · 报价链接">prime-intellect/intellect-4</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.4</td></tr>
+<tr id="model-openrouter-prime-intellect-intellect-4-free"><td><a href="#model-openrouter-prime-intellect-intellect-4-free" aria-label="prime-intellect/intellect-4:free · OpenRouter · 报价链接">prime-intellect/intellect-4:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-prism-ml-ternary-bonsai-2-27b"><td><a href="#model-openrouter-prism-ml-ternary-bonsai-2-27b" aria-label="prism-ml/ternary-bonsai-2-27b · OpenRouter · 报价链接">prism-ml/ternary-bonsai-2-27b</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.5</td></tr>
+<tr id="model-openrouter-prism-ml-ternary-bonsai-2-9b"><td><a href="#model-openrouter-prism-ml-ternary-bonsai-2-9b" aria-label="prism-ml/ternary-bonsai-2-9b · OpenRouter · 报价链接">prism-ml/ternary-bonsai-2-9b</a></td><td>—</td><td>USD</td><td>0.08</td><td>0.13</td></tr>
+<tr id="model-openrouter-qwen-qwen-2.5-72b-instruct"><td><a href="#model-openrouter-qwen-qwen-2.5-72b-instruct" aria-label="qwen/qwen-2.5-72b-instruct · OpenRouter · 报价链接">qwen/qwen-2.5-72b-instruct</a></td><td>—</td><td>USD</td><td>0.36</td><td>0.4</td></tr>
+<tr id="model-openrouter-qwen-qwen-2.5-coder-32b-instruct"><td><a href="#model-openrouter-qwen-qwen-2.5-coder-32b-instruct" aria-label="qwen/qwen-2.5-coder-32b-instruct · OpenRouter · 报价链接">qwen/qwen-2.5-coder-32b-instruct</a></td><td>—</td><td>USD</td><td>0.66</td><td>1.0</td></tr>
+<tr id="model-openrouter-qwen-qwen-plus"><td><a href="#model-openrouter-qwen-qwen-plus" aria-label="qwen/qwen-plus · OpenRouter · 报价链接">qwen/qwen-plus</a></td><td>—</td><td>USD</td><td>0.26</td><td>0.78</td></tr>
+<tr id="model-openrouter-qwen-qwen2.5-vl-72b-instruct"><td><a href="#model-openrouter-qwen-qwen2.5-vl-72b-instruct" aria-label="qwen/qwen2.5-vl-72b-instruct · OpenRouter · 报价链接">qwen/qwen2.5-vl-72b-instruct</a></td><td>—</td><td>USD</td><td>0.8</td><td>1.0</td></tr>
+<tr id="model-openrouter-qwen-qwen3-14b"><td><a href="#model-openrouter-qwen-qwen3-14b" aria-label="qwen/qwen3-14b · OpenRouter · 报价链接">qwen/qwen3-14b</a></td><td>—</td><td>USD</td><td>0.12</td><td>0.24</td></tr>
+<tr id="model-openrouter-qwen-qwen3-235b-a22b-2507"><td><a href="#model-openrouter-qwen-qwen3-235b-a22b-2507" aria-label="qwen/qwen3-235b-a22b-2507 · OpenRouter · 报价链接">qwen/qwen3-235b-a22b-2507</a></td><td>—</td><td>USD</td><td>0.14</td><td>0.8</td></tr>
+<tr id="model-openrouter-qwen-qwen3-30b-a3b"><td><a href="#model-openrouter-qwen-qwen3-30b-a3b" aria-label="qwen/qwen3-30b-a3b · OpenRouter · 报价链接">qwen/qwen3-30b-a3b</a></td><td>—</td><td>USD</td><td>0.12</td><td>0.5</td></tr>
+<tr id="model-openrouter-qwen-qwen3-30b-a3b-instruct-2507"><td><a href="#model-openrouter-qwen-qwen3-30b-a3b-instruct-2507" aria-label="qwen/qwen3-30b-a3b-instruct-2507 · OpenRouter · 报价链接">qwen/qwen3-30b-a3b-instruct-2507</a></td><td>—</td><td>USD</td><td>0.09</td><td>0.3</td></tr>
+<tr id="model-openrouter-qwen-qwen3-30b-a3b-instruct-2507-tee"><td><a href="#model-openrouter-qwen-qwen3-30b-a3b-instruct-2507-tee" aria-label="qwen/qwen3-30b-a3b-instruct-2507:tee · OpenRouter · 报价链接">qwen/qwen3-30b-a3b-instruct-2507:tee</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.32</td></tr>
+<tr id="model-openrouter-qwen-qwen3-32b"><td><a href="#model-openrouter-qwen-qwen3-32b" aria-label="qwen/qwen3-32b · OpenRouter · 报价链接">qwen/qwen3-32b</a></td><td>—</td><td>USD</td><td>0.08</td><td>0.28</td></tr>
+<tr id="model-openrouter-qwen-qwen3-coder"><td><a href="#model-openrouter-qwen-qwen3-coder" aria-label="qwen/qwen3-coder · OpenRouter · 报价链接">qwen/qwen3-coder</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.0</td></tr>
+<tr id="model-openrouter-qwen-qwen3-coder-30b-a3b-instruct"><td><a href="#model-openrouter-qwen-qwen3-coder-30b-a3b-instruct" aria-label="qwen/qwen3-coder-30b-a3b-instruct · OpenRouter · 报价链接">qwen/qwen3-coder-30b-a3b-instruct</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-qwen-qwen3-coder-flash"><td><a href="#model-openrouter-qwen-qwen3-coder-flash" aria-label="qwen/qwen3-coder-flash · OpenRouter · 报价链接">qwen/qwen3-coder-flash</a></td><td>—</td><td>USD</td><td>0.195</td><td>0.975</td></tr>
+<tr id="model-openrouter-qwen-qwen3-coder-next"><td><a href="#model-openrouter-qwen-qwen3-coder-next" aria-label="qwen/qwen3-coder-next · OpenRouter · 报价链接">qwen/qwen3-coder-next</a></td><td>—</td><td>USD</td><td>0.12</td><td>0.8</td></tr>
+<tr id="model-openrouter-qwen-qwen3-coder-next-tee"><td><a href="#model-openrouter-qwen-qwen3-coder-next-tee" aria-label="qwen/qwen3-coder-next:tee · OpenRouter · 报价链接">qwen/qwen3-coder-next:tee</a></td><td>—</td><td>USD</td><td>0.11</td><td>0.8</td></tr>
+<tr id="model-openrouter-qwen-qwen3-next-80b-a3b-instruct"><td><a href="#model-openrouter-qwen-qwen3-next-80b-a3b-instruct" aria-label="qwen/qwen3-next-80b-a3b-instruct · OpenRouter · 报价链接">qwen/qwen3-next-80b-a3b-instruct</a></td><td>—</td><td>USD</td><td>0.09</td><td>1.1</td></tr>
+<tr id="model-openrouter-qwen-qwen3-vl-235b-a22b-instruct"><td><a href="#model-openrouter-qwen-qwen3-vl-235b-a22b-instruct" aria-label="qwen/qwen3-vl-235b-a22b-instruct · OpenRouter · 报价链接">qwen/qwen3-vl-235b-a22b-instruct</a></td><td>—</td><td>USD</td><td>0.21</td><td>1.9</td></tr>
+<tr id="model-openrouter-qwen-qwen3-vl-30b-a3b-instruct"><td><a href="#model-openrouter-qwen-qwen3-vl-30b-a3b-instruct" aria-label="qwen/qwen3-vl-30b-a3b-instruct · OpenRouter · 报价链接">qwen/qwen3-vl-30b-a3b-instruct</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-qwen-qwen3-vl-30b-a3b-instruct-tee"><td><a href="#model-openrouter-qwen-qwen3-vl-30b-a3b-instruct-tee" aria-label="qwen/qwen3-vl-30b-a3b-instruct:tee · OpenRouter · 报价链接">qwen/qwen3-vl-30b-a3b-instruct:tee</a></td><td>—</td><td>USD</td><td>0.17</td><td>0.65</td></tr>
+<tr id="model-openrouter-qwen-qwen3-vl-8b-instruct"><td><a href="#model-openrouter-qwen-qwen3-vl-8b-instruct" aria-label="qwen/qwen3-vl-8b-instruct · OpenRouter · 报价链接">qwen/qwen3-vl-8b-instruct</a></td><td>—</td><td>USD</td><td>0.25</td><td>0.75</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-122b-a10b"><td><a href="#model-openrouter-qwen-qwen3.5-122b-a10b" aria-label="qwen/qwen3.5-122b-a10b · OpenRouter · 报价链接">qwen/qwen3.5-122b-a10b</a></td><td>—</td><td>USD</td><td>0.26</td><td>2.08</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-27b"><td><a href="#model-openrouter-qwen-qwen3.5-27b" aria-label="qwen/qwen3.5-27b · OpenRouter · 报价链接">qwen/qwen3.5-27b</a></td><td>—</td><td>USD</td><td>0.26</td><td>2.6</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-27b-tee"><td><a href="#model-openrouter-qwen-qwen3.5-27b-tee" aria-label="qwen/qwen3.5-27b:tee · OpenRouter · 报价链接">qwen/qwen3.5-27b:tee</a></td><td>—</td><td>USD</td><td>0.225</td><td>1.88</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-35b-a3b"><td><a href="#model-openrouter-qwen-qwen3.5-35b-a3b" aria-label="qwen/qwen3.5-35b-a3b · OpenRouter · 报价链接">qwen/qwen3.5-35b-a3b</a></td><td>—</td><td>USD</td><td>0.14</td><td>1.0</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-397b-a17b"><td><a href="#model-openrouter-qwen-qwen3.5-397b-a17b" aria-label="qwen/qwen3.5-397b-a17b · OpenRouter · 报价链接">qwen/qwen3.5-397b-a17b</a></td><td>—</td><td>USD</td><td>0.5</td><td>3.6</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-9b"><td><a href="#model-openrouter-qwen-qwen3.5-9b" aria-label="qwen/qwen3.5-9b · OpenRouter · 报价链接">qwen/qwen3.5-9b</a></td><td>—</td><td>USD</td><td>0.085</td><td>0.125</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-flash-02-23"><td><a href="#model-openrouter-qwen-qwen3.5-flash-02-23" aria-label="qwen/qwen3.5-flash-02-23 · OpenRouter · 报价链接">qwen/qwen3.5-flash-02-23</a></td><td>—</td><td>USD</td><td>0.065</td><td>0.26</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-plus-02-15"><td><a href="#model-openrouter-qwen-qwen3.5-plus-02-15" aria-label="qwen/qwen3.5-plus-02-15 · OpenRouter · 报价链接">qwen/qwen3.5-plus-02-15</a></td><td>—</td><td>USD</td><td>0.26</td><td>1.56</td></tr>
+<tr id="model-openrouter-qwen-qwen3.5-plus-20260420"><td><a href="#model-openrouter-qwen-qwen3.5-plus-20260420" aria-label="qwen/qwen3.5-plus-20260420 · OpenRouter · 报价链接">qwen/qwen3.5-plus-20260420</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.8</td></tr>
+<tr id="model-openrouter-qwen-qwen3.6-27b"><td><a href="#model-openrouter-qwen-qwen3.6-27b" aria-label="qwen/qwen3.6-27b · OpenRouter · 报价链接">qwen/qwen3.6-27b</a></td><td>—</td><td>USD</td><td>0.45</td><td>3.2</td></tr>
+<tr id="model-openrouter-qwen-qwen3.6-27b-tee"><td><a href="#model-openrouter-qwen-qwen3.6-27b-tee" aria-label="qwen/qwen3.6-27b:tee · OpenRouter · 报价链接">qwen/qwen3.6-27b:tee</a></td><td>—</td><td>USD</td><td>0.31</td><td>3.04</td></tr>
+<tr id="model-openrouter-qwen-qwen3.6-35b-a3b"><td><a href="#model-openrouter-qwen-qwen3.6-35b-a3b" aria-label="qwen/qwen3.6-35b-a3b · OpenRouter · 报价链接">qwen/qwen3.6-35b-a3b</a></td><td>—</td><td>USD</td><td>0.12</td><td>0.9</td></tr>
+<tr id="model-openrouter-qwen-qwen3.6-flash"><td><a href="#model-openrouter-qwen-qwen3.6-flash" aria-label="qwen/qwen3.6-flash · OpenRouter · 报价链接">qwen/qwen3.6-flash</a></td><td>—</td><td>USD</td><td>0.1875</td><td>1.125</td></tr>
+<tr id="model-openrouter-qwen-qwen3.6-plus"><td><a href="#model-openrouter-qwen-qwen3.6-plus" aria-label="qwen/qwen3.6-plus · OpenRouter · 报价链接">qwen/qwen3.6-plus</a></td><td>—</td><td>USD</td><td>0.325</td><td>1.95</td></tr>
+<tr id="model-openrouter-qwen-qwen3.7-flash"><td><a href="#model-openrouter-qwen-qwen3.7-flash" aria-label="qwen/qwen3.7-flash · OpenRouter · 报价链接">qwen/qwen3.7-flash</a></td><td>—</td><td>USD</td><td>0.03</td><td>0.13</td></tr>
+<tr id="model-openrouter-qwen-qwen3.7-max"><td><a href="#model-openrouter-qwen-qwen3.7-max" aria-label="qwen/qwen3.7-max · OpenRouter · 报价链接">qwen/qwen3.7-max</a></td><td>—</td><td>USD</td><td>1.475</td><td>4.425</td></tr>
+<tr id="model-openrouter-qwen-qwen3.7-plus"><td><a href="#model-openrouter-qwen-qwen3.7-plus" aria-label="qwen/qwen3.7-plus · OpenRouter · 报价链接">qwen/qwen3.7-plus</a></td><td>—</td><td>USD</td><td>0.32</td><td>1.28</td></tr>
+<tr id="model-openrouter-qwen-qwen3.7-plus-batch"><td><a href="#model-openrouter-qwen-qwen3.7-plus-batch" aria-label="qwen/qwen3.7-plus:batch · OpenRouter · 报价链接">qwen/qwen3.7-plus:batch</a></td><td>—</td><td>USD</td><td>0.23</td><td>0.92</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-2.4t-a95b"><td><a href="#model-openrouter-qwen-qwen3.8-2.4t-a95b" aria-label="qwen/qwen3.8-2.4t-a95b · OpenRouter · 报价链接">qwen/qwen3.8-2.4t-a95b</a></td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-27b"><td><a href="#model-openrouter-qwen-qwen3.8-27b" aria-label="qwen/qwen3.8-27b · OpenRouter · 报价链接">qwen/qwen3.8-27b</a></td><td>—</td><td>USD</td><td>0.04</td><td>2.3</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-27b-batch"><td><a href="#model-openrouter-qwen-qwen3.8-27b-batch" aria-label="qwen/qwen3.8-27b:batch · OpenRouter · 报价链接">qwen/qwen3.8-27b:batch</a></td><td>—</td><td>USD</td><td>0.16</td><td>2.0</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-27b-tee"><td><a href="#model-openrouter-qwen-qwen3.8-27b-tee" aria-label="qwen/qwen3.8-27b:tee · OpenRouter · 报价链接">qwen/qwen3.8-27b:tee</a></td><td>—</td><td>USD</td><td>0.04</td><td>1.25</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-flash"><td><a href="#model-openrouter-qwen-qwen3.8-flash" aria-label="qwen/qwen3.8-flash · OpenRouter · 报价链接">qwen/qwen3.8-flash</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.47</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-max-0902"><td><a href="#model-openrouter-qwen-qwen3.8-max-0902" aria-label="qwen/qwen3.8-max-0902 · OpenRouter · 报价链接">qwen/qwen3.8-max-0902</a></td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-max-0902-batch"><td><a href="#model-openrouter-qwen-qwen3.8-max-0902-batch" aria-label="qwen/qwen3.8-max-0902:batch · OpenRouter · 报价链接">qwen/qwen3.8-max-0902:batch</a></td><td>—</td><td>USD</td><td>1.15</td><td>3.45</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-max-prime"><td><a href="#model-openrouter-qwen-qwen3.8-max-prime" aria-label="qwen/qwen3.8-max-prime · OpenRouter · 报价链接">qwen/qwen3.8-max-prime</a></td><td>—</td><td>USD</td><td>4.0</td><td>12.0</td></tr>
+<tr id="model-openrouter-qwen-qwen3.8-omni-flash"><td><a href="#model-openrouter-qwen-qwen3.8-omni-flash" aria-label="qwen/qwen3.8-omni-flash · OpenRouter · 报价链接">qwen/qwen3.8-omni-flash</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.47</td></tr>
+<tr id="model-openrouter-qwen-qwen4-35b-a3b"><td><a href="#model-openrouter-qwen-qwen4-35b-a3b" aria-label="qwen/qwen4-35b-a3b · OpenRouter · 报价链接">qwen/qwen4-35b-a3b</a></td><td>—</td><td>USD</td><td>0.02</td><td>0.15</td></tr>
+<tr id="model-openrouter-qwen-qwen4-35b-a3b-batch"><td><a href="#model-openrouter-qwen-qwen4-35b-a3b-batch" aria-label="qwen/qwen4-35b-a3b:batch · OpenRouter · 报价链接">qwen/qwen4-35b-a3b:batch</a></td><td>—</td><td>USD</td><td>0.03</td><td>0.18</td></tr>
+<tr id="model-openrouter-qwen-qwen4-35b-a3b-tee"><td><a href="#model-openrouter-qwen-qwen4-35b-a3b-tee" aria-label="qwen/qwen4-35b-a3b:tee · OpenRouter · 报价链接">qwen/qwen4-35b-a3b:tee</a></td><td>—</td><td>USD</td><td>0.029</td><td>0.175</td></tr>
+<tr id="model-openrouter-qwen-qwen4-max"><td><a href="#model-openrouter-qwen-qwen4-max" aria-label="qwen/qwen4-max · OpenRouter · 报价链接">qwen/qwen4-max</a></td><td>—</td><td>USD</td><td>1.425</td><td>4.275</td></tr>
+<tr id="model-openrouter-radixark-daisyrose-27b"><td><a href="#model-openrouter-radixark-daisyrose-27b" aria-label="radixark/daisyrose-27b · OpenRouter · 报价链接">radixark/daisyrose-27b</a></td><td>—</td><td>USD</td><td>0.2</td><td>2.5</td></tr>
+<tr id="model-openrouter-recursive-flint-v1.1-free"><td><a href="#model-openrouter-recursive-flint-v1.1-free" aria-label="recursive/flint-v1.1:free · OpenRouter · 报价链接">recursive/flint-v1.1:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-reflection-beam-1.0-501b-a23b"><td><a href="#model-openrouter-reflection-beam-1.0-501b-a23b" aria-label="reflection/beam-1.0-501b-a23b · OpenRouter · 报价链接">reflection/beam-1.0-501b-a23b</a></td><td>—</td><td>USD</td><td>0.125</td><td>0.4</td></tr>
+<tr id="model-openrouter-rekaai-reka-edge"><td><a href="#model-openrouter-rekaai-reka-edge" aria-label="rekaai/reka-edge · OpenRouter · 报价链接">rekaai/reka-edge</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.1</td></tr>
+<tr id="model-openrouter-rekaai-reka-flash-3"><td><a href="#model-openrouter-rekaai-reka-flash-3" aria-label="rekaai/reka-flash-3 · OpenRouter · 报价链接">rekaai/reka-flash-3</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.2</td></tr>
+<tr id="model-openrouter-relace-relace-apply-3"><td><a href="#model-openrouter-relace-relace-apply-3" aria-label="relace/relace-apply-3 · OpenRouter · 报价链接">relace/relace-apply-3</a></td><td>—</td><td>USD</td><td>0.85</td><td>1.25</td></tr>
+<tr id="model-openrouter-relace-relace-search"><td><a href="#model-openrouter-relace-relace-search" aria-label="relace/relace-search · OpenRouter · 报价链接">relace/relace-search</a></td><td>—</td><td>USD</td><td>1.0</td><td>3.0</td></tr>
+<tr id="model-openrouter-ricursiveai-ripple-65b-preview"><td><a href="#model-openrouter-ricursiveai-ripple-65b-preview" aria-label="ricursiveai/ripple-65b-preview · OpenRouter · 报价链接">ricursiveai/ripple-65b-preview</a></td><td>—</td><td>USD</td><td>0.2</td><td>0.6</td></tr>
+<tr id="model-openrouter-sakana-fugu-max"><td><a href="#model-openrouter-sakana-fugu-max" aria-label="sakana/fugu-max · OpenRouter · 报价链接">sakana/fugu-max</a></td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-sakana-fugu-ultra"><td><a href="#model-openrouter-sakana-fugu-ultra" aria-label="sakana/fugu-ultra · OpenRouter · 报价链接">sakana/fugu-ultra</a></td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-openrouter-sakana-fugu-ultra-v2"><td><a href="#model-openrouter-sakana-fugu-ultra-v2" aria-label="sakana/fugu-ultra-v2 · OpenRouter · 报价链接">sakana/fugu-ultra-v2</a></td><td>—</td><td>USD</td><td>5.0</td><td>30.0</td></tr>
+<tr id="model-openrouter-sakana-sakana-namazu"><td><a href="#model-openrouter-sakana-sakana-namazu" aria-label="sakana/sakana-namazu · OpenRouter · 报价链接">sakana/sakana-namazu</a></td><td>—</td><td>USD</td><td>1.9</td><td>6.0</td></tr>
+<tr id="model-openrouter-sao10k-l3-lunaris-8b"><td><a href="#model-openrouter-sao10k-l3-lunaris-8b" aria-label="sao10k/l3-lunaris-8b · OpenRouter · 报价链接">sao10k/l3-lunaris-8b</a></td><td>—</td><td>USD</td><td>0.04</td><td>0.05</td></tr>
+<tr id="model-openrouter-scaledown-extract"><td><a href="#model-openrouter-scaledown-extract" aria-label="scaledown/extract · OpenRouter · 报价链接">scaledown/extract</a></td><td>—</td><td>USD</td><td>0.04</td><td>0.0</td></tr>
+<tr id="model-openrouter-scaledown-summarize"><td><a href="#model-openrouter-scaledown-summarize" aria-label="scaledown/summarize · OpenRouter · 报价链接">scaledown/summarize</a></td><td>—</td><td>USD</td><td>0.04</td><td>0.0</td></tr>
+<tr id="model-openrouter-scaledown-toolcall-fast"><td><a href="#model-openrouter-scaledown-toolcall-fast" aria-label="scaledown/toolcall-fast · OpenRouter · 报价链接">scaledown/toolcall-fast</a></td><td>—</td><td>USD</td><td>0.04</td><td>0.0</td></tr>
+<tr id="model-openrouter-scaledown-toolcall-free"><td><a href="#model-openrouter-scaledown-toolcall-free" aria-label="scaledown/toolcall:free · OpenRouter · 报价链接">scaledown/toolcall:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-stepfun-step-3.7-flash"><td><a href="#model-openrouter-stepfun-step-3.7-flash" aria-label="stepfun/step-3.7-flash · OpenRouter · 报价链接">stepfun/step-3.7-flash</a></td><td>—</td><td>USD</td><td>0.2</td><td>1.15</td></tr>
+<tr id="model-openrouter-stepfun-step-5"><td><a href="#model-openrouter-stepfun-step-5" aria-label="stepfun/step-5 · OpenRouter · 报价链接">stepfun/step-5</a></td><td>—</td><td>USD</td><td>1.0</td><td>2.7</td></tr>
+<tr id="model-openrouter-subquadratic-subq-savant-1.5"><td><a href="#model-openrouter-subquadratic-subq-savant-1.5" aria-label="subquadratic/subq-savant-1.5 · OpenRouter · 报价链接">subquadratic/subq-savant-1.5</a></td><td>—</td><td>USD</td><td>0.05</td><td>0.25</td></tr>
+<tr id="model-openrouter-tencent-hy-mt2-1.8b"><td><a href="#model-openrouter-tencent-hy-mt2-1.8b" aria-label="tencent/hy-mt2-1.8b · OpenRouter · 报价链接">tencent/hy-mt2-1.8b</a></td><td>—</td><td>USD</td><td>0.044</td><td>0.177</td></tr>
+<tr id="model-openrouter-tencent-hy-mt2-30b-a3b"><td><a href="#model-openrouter-tencent-hy-mt2-30b-a3b" aria-label="tencent/hy-mt2-30b-a3b · OpenRouter · 报价链接">tencent/hy-mt2-30b-a3b</a></td><td>—</td><td>USD</td><td>0.074</td><td>0.295</td></tr>
+<tr id="model-openrouter-tencent-hy-mt2-7b"><td><a href="#model-openrouter-tencent-hy-mt2-7b" aria-label="tencent/hy-mt2-7b · OpenRouter · 报价链接">tencent/hy-mt2-7b</a></td><td>—</td><td>USD</td><td>0.074</td><td>0.295</td></tr>
+<tr id="model-openrouter-tencent-hy4"><td><a href="#model-openrouter-tencent-hy4" aria-label="tencent/hy4 · OpenRouter · 报价链接">tencent/hy4</a></td><td>—</td><td>USD</td><td>0.417</td><td>1.2505</td></tr>
+<tr id="model-openrouter-tencent-hy4-flash"><td><a href="#model-openrouter-tencent-hy4-flash" aria-label="tencent/hy4-flash · OpenRouter · 报价链接">tencent/hy4-flash</a></td><td>—</td><td>USD</td><td>0.035</td><td>0.1405</td></tr>
+<tr id="model-openrouter-tencent-hy4.1-flash"><td><a href="#model-openrouter-tencent-hy4.1-flash" aria-label="tencent/hy4.1-flash · OpenRouter · 报价链接">tencent/hy4.1-flash</a></td><td>—</td><td>USD</td><td>0.035</td><td>0.1405</td></tr>
+<tr id="model-openrouter-tencent-hy4.1-flash-tee"><td><a href="#model-openrouter-tencent-hy4.1-flash-tee" aria-label="tencent/hy4.1-flash:tee · OpenRouter · 报价链接">tencent/hy4.1-flash:tee</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-thedrummer-cydonia-24b-v4.1"><td><a href="#model-openrouter-thedrummer-cydonia-24b-v4.1" aria-label="thedrummer/cydonia-24b-v4.1 · OpenRouter · 报价链接">thedrummer/cydonia-24b-v4.1</a></td><td>—</td><td>USD</td><td>0.3</td><td>0.5</td></tr>
+<tr id="model-openrouter-thedrummer-skyfall-36b-v2"><td><a href="#model-openrouter-thedrummer-skyfall-36b-v2" aria-label="thedrummer/skyfall-36b-v2 · OpenRouter · 报价链接">thedrummer/skyfall-36b-v2</a></td><td>—</td><td>USD</td><td>0.55</td><td>0.8</td></tr>
+<tr id="model-openrouter-thedrummer-unslopnemo-12b"><td><a href="#model-openrouter-thedrummer-unslopnemo-12b" aria-label="thedrummer/unslopnemo-12b · OpenRouter · 报价链接">thedrummer/unslopnemo-12b</a></td><td>—</td><td>USD</td><td>0.4</td><td>0.4</td></tr>
+<tr id="model-openrouter-thinkingmachines-inkling"><td><a href="#model-openrouter-thinkingmachines-inkling" aria-label="thinkingmachines/inkling · OpenRouter · 报价链接">thinkingmachines/inkling</a></td><td>—</td><td>USD</td><td>1.2</td><td>5.0</td></tr>
+<tr id="model-openrouter-thinkingmachines-inkling-2-mini"><td><a href="#model-openrouter-thinkingmachines-inkling-2-mini" aria-label="thinkingmachines/inkling-2-mini · OpenRouter · 报价链接">thinkingmachines/inkling-2-mini</a></td><td>—</td><td>USD</td><td>0.02475</td><td>0.099</td></tr>
+<tr id="model-openrouter-thinkingmachines-inkling-2-mini-tee"><td><a href="#model-openrouter-thinkingmachines-inkling-2-mini-tee" aria-label="thinkingmachines/inkling-2-mini:tee · OpenRouter · 报价链接">thinkingmachines/inkling-2-mini:tee</a></td><td>—</td><td>USD</td><td>0.06</td><td>0.24</td></tr>
+<tr id="model-openrouter-thinkingmachines-inkling-2-small"><td><a href="#model-openrouter-thinkingmachines-inkling-2-small" aria-label="thinkingmachines/inkling-2-small · OpenRouter · 报价链接">thinkingmachines/inkling-2-small</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.5</td></tr>
+<tr id="model-openrouter-thinkingmachines-inkling-2-small-tee"><td><a href="#model-openrouter-thinkingmachines-inkling-2-small-tee" aria-label="thinkingmachines/inkling-2-small:tee · OpenRouter · 报价链接">thinkingmachines/inkling-2-small:tee</a></td><td>—</td><td>USD</td><td>0.3</td><td>1.0</td></tr>
+<tr id="model-openrouter-thinkingmachines-inkling-small-batch"><td><a href="#model-openrouter-thinkingmachines-inkling-small-batch" aria-label="thinkingmachines/inkling-small:batch · OpenRouter · 报价链接">thinkingmachines/inkling-small:batch</a></td><td>—</td><td>USD</td><td>0.36</td><td>0.96</td></tr>
+<tr id="model-openrouter-tngtech-deepseek-r1t2-chimera"><td><a href="#model-openrouter-tngtech-deepseek-r1t2-chimera" aria-label="tngtech/deepseek-r1t2-chimera · OpenRouter · 报价链接">tngtech/deepseek-r1t2-chimera</a></td><td>—</td><td>USD</td><td>1.0</td><td>2.625</td></tr>
+<tr id="model-openrouter-upstage-solar-mini-4-5"><td><a href="#model-openrouter-upstage-solar-mini-4-5" aria-label="upstage/solar-mini-4-5 · OpenRouter · 报价链接">upstage/solar-mini-4-5</a></td><td>—</td><td>USD</td><td>0.03</td><td>0.12</td></tr>
+<tr id="model-openrouter-upstage-solar-pro-4-contributor"><td><a href="#model-openrouter-upstage-solar-pro-4-contributor" aria-label="upstage/solar-pro-4-contributor · OpenRouter · 报价链接">upstage/solar-pro-4-contributor</a></td><td>—</td><td>USD</td><td>0.09</td><td>0.36</td></tr>
+<tr id="model-openrouter-upstage-solar-pro4"><td><a href="#model-openrouter-upstage-solar-pro4" aria-label="upstage/solar-pro4 · OpenRouter · 报价链接">upstage/solar-pro4</a></td><td>—</td><td>USD</td><td>0.15</td><td>0.6</td></tr>
+<tr id="model-openrouter-writer-palmyra-x5"><td><a href="#model-openrouter-writer-palmyra-x5" aria-label="writer/palmyra-x5 · OpenRouter · 报价链接">writer/palmyra-x5</a></td><td>—</td><td>USD</td><td>0.6</td><td>6.0</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.20"><td><a href="#model-openrouter-x-ai-grok-4.20" aria-label="x-ai/grok-4.20 · OpenRouter · 报价链接">x-ai/grok-4.20</a></td><td>—</td><td>USD</td><td>1.25</td><td>2.5</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.20-multi-agent"><td><a href="#model-openrouter-x-ai-grok-4.20-multi-agent" aria-label="x-ai/grok-4.20-multi-agent · OpenRouter · 报价链接">x-ai/grok-4.20-multi-agent</a></td><td>—</td><td>USD</td><td>1.25</td><td>2.5</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.3"><td><a href="#model-openrouter-x-ai-grok-4.3" aria-label="x-ai/grok-4.3 · OpenRouter · 报价链接">x-ai/grok-4.3</a></td><td>—</td><td>USD</td><td>1.25</td><td>2.5</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.3-batch"><td><a href="#model-openrouter-x-ai-grok-4.3-batch" aria-label="x-ai/grok-4.3:batch · OpenRouter · 报价链接">x-ai/grok-4.3:batch</a></td><td>—</td><td>USD</td><td>1.0</td><td>2.0</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.5"><td><a href="#model-openrouter-x-ai-grok-4.5" aria-label="x-ai/grok-4.5 · OpenRouter · 报价链接">x-ai/grok-4.5</a></td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.6"><td><a href="#model-openrouter-x-ai-grok-4.6" aria-label="x-ai/grok-4.6 · OpenRouter · 报价链接">x-ai/grok-4.6</a></td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.6-batch"><td><a href="#model-openrouter-x-ai-grok-4.6-batch" aria-label="x-ai/grok-4.6:batch · OpenRouter · 报价链接">x-ai/grok-4.6:batch</a></td><td>—</td><td>USD</td><td>1.6</td><td>4.8</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.7"><td><a href="#model-openrouter-x-ai-grok-4.7" aria-label="x-ai/grok-4.7 · OpenRouter · 报价链接">x-ai/grok-4.7</a></td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-x-ai-grok-4.7-batch"><td><a href="#model-openrouter-x-ai-grok-4.7-batch" aria-label="x-ai/grok-4.7:batch · OpenRouter · 报价链接">x-ai/grok-4.7:batch</a></td><td>—</td><td>USD</td><td>1.6</td><td>4.8</td></tr>
+<tr id="model-openrouter-xiaomi-mimo-v2.6-flash"><td><a href="#model-openrouter-xiaomi-mimo-v2.6-flash" aria-label="xiaomi/mimo-v2.6-flash · OpenRouter · 报价链接">xiaomi/mimo-v2.6-flash</a></td><td>—</td><td>USD</td><td>0.14</td><td>0.28</td></tr>
+<tr id="model-openrouter-xiaomi-mimo-v2.6-flash-mopd"><td><a href="#model-openrouter-xiaomi-mimo-v2.6-flash-mopd" aria-label="xiaomi/mimo-v2.6-flash-mopd · OpenRouter · 报价链接">xiaomi/mimo-v2.6-flash-mopd</a></td><td>—</td><td>USD</td><td>0.5</td><td>1.0</td></tr>
+<tr id="model-openrouter-xiaomi-mimo-v2.6-pro"><td><a href="#model-openrouter-xiaomi-mimo-v2.6-pro" aria-label="xiaomi/mimo-v2.6-pro · OpenRouter · 报价链接">xiaomi/mimo-v2.6-pro</a></td><td>—</td><td>USD</td><td>0.435</td><td>0.87</td></tr>
+<tr id="model-openrouter-xiaomi-mimo-v2.6-pro-ultraspeed"><td><a href="#model-openrouter-xiaomi-mimo-v2.6-pro-ultraspeed" aria-label="xiaomi/mimo-v2.6-pro-ultraspeed · OpenRouter · 报价链接">xiaomi/mimo-v2.6-pro-ultraspeed</a></td><td>—</td><td>USD</td><td>4.35</td><td>8.7</td></tr>
+<tr id="model-openrouter-z-ai-glm-4.5-air"><td><a href="#model-openrouter-z-ai-glm-4.5-air" aria-label="z-ai/glm-4.5-air · OpenRouter · 报价链接">z-ai/glm-4.5-air</a></td><td>—</td><td>USD</td><td>0.2</td><td>1.1</td></tr>
+<tr id="model-openrouter-z-ai-glm-4.6"><td><a href="#model-openrouter-z-ai-glm-4.6" aria-label="z-ai/glm-4.6 · OpenRouter · 报价链接">z-ai/glm-4.6</a></td><td>—</td><td>USD</td><td>0.5</td><td>2.0</td></tr>
+<tr id="model-openrouter-z-ai-glm-4.6v"><td><a href="#model-openrouter-z-ai-glm-4.6v" aria-label="z-ai/glm-4.6v · OpenRouter · 报价链接">z-ai/glm-4.6v</a></td><td>—</td><td>USD</td><td>0.3</td><td>0.9</td></tr>
+<tr id="model-openrouter-z-ai-glm-4.7"><td><a href="#model-openrouter-z-ai-glm-4.7" aria-label="z-ai/glm-4.7 · OpenRouter · 报价链接">z-ai/glm-4.7</a></td><td>—</td><td>USD</td><td>0.4</td><td>1.75</td></tr>
+<tr id="model-openrouter-z-ai-glm-4.7-flash"><td><a href="#model-openrouter-z-ai-glm-4.7-flash" aria-label="z-ai/glm-4.7-flash · OpenRouter · 报价链接">z-ai/glm-4.7-flash</a></td><td>—</td><td>USD</td><td>0.0605</td><td>0.4</td></tr>
+<tr id="model-openrouter-z-ai-glm-5"><td><a href="#model-openrouter-z-ai-glm-5" aria-label="z-ai/glm-5 · OpenRouter · 报价链接">z-ai/glm-5</a></td><td>—</td><td>USD</td><td>0.6</td><td>1.92</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.1"><td><a href="#model-openrouter-z-ai-glm-5.1" aria-label="z-ai/glm-5.1 · OpenRouter · 报价链接">z-ai/glm-5.1</a></td><td>—</td><td>USD</td><td>0.966</td><td>3.036</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.1-tee"><td><a href="#model-openrouter-z-ai-glm-5.1-tee" aria-label="z-ai/glm-5.1:tee · OpenRouter · 报价链接">z-ai/glm-5.1:tee</a></td><td>—</td><td>USD</td><td>1.25</td><td>4.0</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.2"><td><a href="#model-openrouter-z-ai-glm-5.2" aria-label="z-ai/glm-5.2 · OpenRouter · 报价链接">z-ai/glm-5.2</a></td><td>—</td><td>USD</td><td>0.62</td><td>2.42</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3"><td><a href="#model-openrouter-z-ai-glm-5.3" aria-label="z-ai/glm-5.3 · OpenRouter · 报价链接">z-ai/glm-5.3</a></td><td>—</td><td>USD</td><td>0.45</td><td>2.0</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-flash"><td><a href="#model-openrouter-z-ai-glm-5.3-flash" aria-label="z-ai/glm-5.3-flash · OpenRouter · 报价链接">z-ai/glm-5.3-flash</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.25</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-flash-batch"><td><a href="#model-openrouter-z-ai-glm-5.3-flash-batch" aria-label="z-ai/glm-5.3-flash:batch · OpenRouter · 报价链接">z-ai/glm-5.3-flash:batch</a></td><td>—</td><td>USD</td><td>0.023</td><td>0.068</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-flash-tee"><td><a href="#model-openrouter-z-ai-glm-5.3-flash-tee" aria-label="z-ai/glm-5.3-flash:tee · OpenRouter · 报价链接">z-ai/glm-5.3-flash:tee</a></td><td>—</td><td>USD</td><td>0.08</td><td>0.5</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-flashx"><td><a href="#model-openrouter-z-ai-glm-5.3-flashx" aria-label="z-ai/glm-5.3-flashx · OpenRouter · 报价链接">z-ai/glm-5.3-flashx</a></td><td>—</td><td>USD</td><td>0.37</td><td>1.25</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-flashx-legal"><td><a href="#model-openrouter-z-ai-glm-5.3-flashx-legal" aria-label="z-ai/glm-5.3-flashx-legal · OpenRouter · 报价链接">z-ai/glm-5.3-flashx-legal</a></td><td>—</td><td>USD</td><td>0.37</td><td>1.25</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-prime"><td><a href="#model-openrouter-z-ai-glm-5.3-prime" aria-label="z-ai/glm-5.3-prime · OpenRouter · 报价链接">z-ai/glm-5.3-prime</a></td><td>—</td><td>USD</td><td>1.68</td><td>5.28</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-batch"><td><a href="#model-openrouter-z-ai-glm-5.3-batch" aria-label="z-ai/glm-5.3:batch · OpenRouter · 报价链接">z-ai/glm-5.3:batch</a></td><td>—</td><td>USD</td><td>0.28</td><td>1.249</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-free"><td><a href="#model-openrouter-z-ai-glm-5.3-free" aria-label="z-ai/glm-5.3:free · OpenRouter · 报价链接">z-ai/glm-5.3:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.3-tee"><td><a href="#model-openrouter-z-ai-glm-5.3-tee" aria-label="z-ai/glm-5.3:tee · OpenRouter · 报价链接">z-ai/glm-5.3:tee</a></td><td>—</td><td>USD</td><td>1.8</td><td>5.75</td></tr>
+<tr id="model-openrouter-z-ai-glm-5.4"><td><a href="#model-openrouter-z-ai-glm-5.4" aria-label="z-ai/glm-5.4 · OpenRouter · 报价链接">z-ai/glm-5.4</a></td><td>—</td><td>USD</td><td>1.4</td><td>4.4</td></tr>
+<tr id="model-openrouter-z-ai-glm-5v-turbo"><td><a href="#model-openrouter-z-ai-glm-5v-turbo" aria-label="z-ai/glm-5v-turbo · OpenRouter · 报价链接">z-ai/glm-5v-turbo</a></td><td>—</td><td>USD</td><td>1.2</td><td>4.0</td></tr>
+<tr id="model-openrouter-~anthropic-claude-fable-latest"><td><a href="#model-openrouter-~anthropic-claude-fable-latest" aria-label="~anthropic/claude-fable-latest · OpenRouter · 报价链接">~anthropic/claude-fable-latest</a></td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
+<tr id="model-openrouter-~anthropic-claude-haiku-latest"><td><a href="#model-openrouter-~anthropic-claude-haiku-latest" aria-label="~anthropic/claude-haiku-latest · OpenRouter · 报价链接">~anthropic/claude-haiku-latest</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
+<tr id="model-openrouter-~anthropic-claude-opus-latest"><td><a href="#model-openrouter-~anthropic-claude-opus-latest" aria-label="~anthropic/claude-opus-latest · OpenRouter · 报价链接">~anthropic/claude-opus-latest</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-~anthropic-claude-sonnet-latest"><td><a href="#model-openrouter-~anthropic-claude-sonnet-latest" aria-label="~anthropic/claude-sonnet-latest · OpenRouter · 报价链接">~anthropic/claude-sonnet-latest</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-~deepseek-deepseek-flash-latest"><td><a href="#model-openrouter-~deepseek-deepseek-flash-latest" aria-label="~deepseek/deepseek-flash-latest · OpenRouter · 报价链接">~deepseek/deepseek-flash-latest</a></td><td>—</td><td>USD</td><td>0.02</td><td>0.1</td></tr>
+<tr id="model-openrouter-~deepseek-deepseek-flash-latest-tee"><td><a href="#model-openrouter-~deepseek-deepseek-flash-latest-tee" aria-label="~deepseek/deepseek-flash-latest:tee · OpenRouter · 报价链接">~deepseek/deepseek-flash-latest:tee</a></td><td>—</td><td>USD</td><td>0.2</td><td>1.05</td></tr>
+<tr id="model-openrouter-~deepseek-deepseek-pro-latest"><td><a href="#model-openrouter-~deepseek-deepseek-pro-latest" aria-label="~deepseek/deepseek-pro-latest · OpenRouter · 报价链接">~deepseek/deepseek-pro-latest</a></td><td>—</td><td>USD</td><td>1.32</td><td>3.96</td></tr>
+<tr id="model-openrouter-~deepseek-deepseek-v4-flash-latest"><td><a href="#model-openrouter-~deepseek-deepseek-v4-flash-latest" aria-label="~deepseek/deepseek-v4-flash-latest · OpenRouter · 报价链接">~deepseek/deepseek-v4-flash-latest</a></td><td>—</td><td>USD</td><td>0.06</td><td>0.18</td></tr>
+<tr id="model-openrouter-~google-gemini-carbon-latest"><td><a href="#model-openrouter-~google-gemini-carbon-latest" aria-label="~google/gemini-carbon-latest · OpenRouter · 报价链接">~google/gemini-carbon-latest</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-~google-gemini-flash-latest"><td><a href="#model-openrouter-~google-gemini-flash-latest" aria-label="~google/gemini-flash-latest · OpenRouter · 报价链接">~google/gemini-flash-latest</a></td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
+<tr id="model-openrouter-~google-gemini-helium-latest"><td><a href="#model-openrouter-~google-gemini-helium-latest" aria-label="~google/gemini-helium-latest · OpenRouter · 报价链接">~google/gemini-helium-latest</a></td><td>—</td><td>USD</td><td>1.5</td><td>7.5</td></tr>
+<tr id="model-openrouter-~google-gemini-neon-latest"><td><a href="#model-openrouter-~google-gemini-neon-latest" aria-label="~google/gemini-neon-latest · OpenRouter · 报价链接">~google/gemini-neon-latest</a></td><td>—</td><td>USD</td><td>3.0</td><td>15.0</td></tr>
+<tr id="model-openrouter-~google-gemini-pro-latest"><td><a href="#model-openrouter-~google-gemini-pro-latest" aria-label="~google/gemini-pro-latest · OpenRouter · 报价链接">~google/gemini-pro-latest</a></td><td>—</td><td>USD</td><td>4.0</td><td>20.0</td></tr>
+<tr id="model-openrouter-~moonshotai-kimi-latest"><td><a href="#model-openrouter-~moonshotai-kimi-latest" aria-label="~moonshotai/kimi-latest · OpenRouter · 报价链接">~moonshotai/kimi-latest</a></td><td>—</td><td>USD</td><td>0.192</td><td>15.9</td></tr>
+<tr id="model-openrouter-~moonshotai-kimi-pro-latest"><td><a href="#model-openrouter-~moonshotai-kimi-pro-latest" aria-label="~moonshotai/kimi-pro-latest · OpenRouter · 报价链接">~moonshotai/kimi-pro-latest</a></td><td>—</td><td>USD</td><td>0.3</td><td>8.0</td></tr>
+<tr id="model-openrouter-~moonshotai-kimi-pro-latest-tee"><td><a href="#model-openrouter-~moonshotai-kimi-pro-latest-tee" aria-label="~moonshotai/kimi-pro-latest:tee · OpenRouter · 报价链接">~moonshotai/kimi-pro-latest:tee</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-~openai-gpt-astra-latest"><td><a href="#model-openrouter-~openai-gpt-astra-latest" aria-label="~openai/gpt-astra-latest · OpenRouter · 报价链接">~openai/gpt-astra-latest</a></td><td>—</td><td>USD</td><td>8.0</td><td>40.0</td></tr>
+<tr id="model-openrouter-~openai-gpt-luna-latest"><td><a href="#model-openrouter-~openai-gpt-luna-latest" aria-label="~openai/gpt-luna-latest · OpenRouter · 报价链接">~openai/gpt-luna-latest</a></td><td>—</td><td>USD</td><td>0.1</td><td>0.5</td></tr>
+<tr id="model-openrouter-~openai-gpt-mini-latest"><td><a href="#model-openrouter-~openai-gpt-mini-latest" aria-label="~openai/gpt-mini-latest · OpenRouter · 报价链接">~openai/gpt-mini-latest</a></td><td>—</td><td>USD</td><td>0.75</td><td>4.5</td></tr>
+<tr id="model-openrouter-~openai-gpt-sol-latest"><td><a href="#model-openrouter-~openai-gpt-sol-latest" aria-label="~openai/gpt-sol-latest · OpenRouter · 报价链接">~openai/gpt-sol-latest</a></td><td>—</td><td>USD</td><td>2.0</td><td>10.0</td></tr>
+<tr id="model-openrouter-~openai-gpt-terra-latest"><td><a href="#model-openrouter-~openai-gpt-terra-latest" aria-label="~openai/gpt-terra-latest · OpenRouter · 报价链接">~openai/gpt-terra-latest</a></td><td>—</td><td>USD</td><td>1.0</td><td>5.0</td></tr>
+<tr id="model-openrouter-~recursive-flint-latest-free"><td><a href="#model-openrouter-~recursive-flint-latest-free" aria-label="~recursive/flint-latest:free · OpenRouter · 报价链接">~recursive/flint-latest:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-~x-ai-grok-latest"><td><a href="#model-openrouter-~x-ai-grok-latest" aria-label="~x-ai/grok-latest · OpenRouter · 报价链接">~x-ai/grok-latest</a></td><td>—</td><td>USD</td><td>2.0</td><td>6.0</td></tr>
+<tr id="model-openrouter-~z-ai-glm-flash-latest"><td><a href="#model-openrouter-~z-ai-glm-flash-latest" aria-label="~z-ai/glm-flash-latest · OpenRouter · 报价链接">~z-ai/glm-flash-latest</a></td><td>—</td><td>USD</td><td>0.075</td><td>0.25</td></tr>
+<tr id="model-openrouter-~z-ai-glm-flash-latest-tee"><td><a href="#model-openrouter-~z-ai-glm-flash-latest-tee" aria-label="~z-ai/glm-flash-latest:tee · OpenRouter · 报价链接">~z-ai/glm-flash-latest:tee</a></td><td>—</td><td>USD</td><td>0.08</td><td>0.5</td></tr>
+<tr id="model-openrouter-~z-ai-glm-latest"><td><a href="#model-openrouter-~z-ai-glm-latest" aria-label="~z-ai/glm-latest · OpenRouter · 报价链接">~z-ai/glm-latest</a></td><td>—</td><td>USD</td><td>1.4</td><td>4.4</td></tr>
+<tr id="model-openrouter-~z-ai-glm-latest-free"><td><a href="#model-openrouter-~z-ai-glm-latest-free" aria-label="~z-ai/glm-latest:free · OpenRouter · 报价链接">~z-ai/glm-latest:free</a></td><td>—</td><td>USD</td><td>0.0</td><td>0.0</td></tr>
+<tr id="model-openrouter-~z-ai-glm-latest-tee"><td><a href="#model-openrouter-~z-ai-glm-latest-tee" aria-label="~z-ai/glm-latest:tee · OpenRouter · 报价链接">~z-ai/glm-latest:tee</a></td><td>—</td><td>USD</td><td>1.8</td><td>5.75</td></tr>
 </tbody></table></div></section>
-<section id="subscriptions"><h2>官方订阅</h2><p class="note">地区采用两位地区代码。</p><div class="table-wrap" tabindex="0" role="region" aria-label="官方订阅"><table aria-label="官方订阅"><thead><tr><th scope="col">产品</th><th scope="col">套餐</th><th scope="col">地区</th><th scope="col">渠道</th><th scope="col">货币</th><th scope="col">金额</th><th scope="col">周期</th><th scope="col">核验日期</th><th scope="col">来源</th></tr></thead>
+<section id="subscriptions"><h2>官方订阅</h2><p class="note">共 28 条订阅报价。请核对套餐、渠道、地区、当地币种和实际扣款周期。地区采用两位代码，US 为美国，GB 为英国，JP 为日本。</p><div class="table-wrap" tabindex="0" role="region" aria-label="官方订阅"><table aria-label="官方订阅"><thead><tr><th scope="col">产品</th><th scope="col">套餐</th><th scope="col">地区</th><th scope="col">渠道</th><th scope="col">货币</th><th scope="col">金额</th><th scope="col">周期</th><th scope="col">核验日期</th><th scope="col">来源</th></tr></thead>
 <tbody>
-<tr><td>ChatGPT</td><td>Plus</td><td>US</td><td>官网</td><td>USD</td><td>20</td><td>月</td><td>2026-12-21</td><td><a href="https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Pro</td><td>US</td><td>官网</td><td>USD</td><td>20</td><td>月</td><td>2026-12-21</td><td><a href="https://claude.com/pricing">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Pro</td><td>US</td><td>官网</td><td>USD</td><td>200</td><td>年</td><td>2026-12-21</td><td><a href="https://claude.com/pricing">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Max</td><td>US</td><td>官网</td><td>USD</td><td>100</td><td>月</td><td>2026-12-21</td><td><a href="https://claude.com/pricing">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Ultra</td><td>US</td><td>官网</td><td>USD</td><td>200</td><td>月</td><td>2026-12-21</td><td><a href="https://claude.com/pricing">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Pro</td><td>US</td><td>App Store</td><td>USD</td><td>20</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/us/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Pro</td><td>US</td><td>App Store</td><td>USD</td><td>214.99</td><td>年</td><td>2026-12-21</td><td><a href="https://apps.apple.com/us/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Max</td><td>US</td><td>App Store</td><td>USD</td><td>124.99</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/us/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Ultra</td><td>US</td><td>App Store</td><td>USD</td><td>249.99</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/us/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Pro</td><td>GB</td><td>App Store</td><td>GBP</td><td>20</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Pro</td><td>GB</td><td>App Store</td><td>GBP</td><td>199.99</td><td>年</td><td>2026-12-21</td><td><a href="https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Max</td><td>GB</td><td>App Store</td><td>GBP</td><td>119.99</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Ultra</td><td>GB</td><td>App Store</td><td>GBP</td><td>249.99</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Pro</td><td>JP</td><td>App Store</td><td>JPY</td><td>3000</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Pro</td><td>JP</td><td>App Store</td><td>JPY</td><td>35000</td><td>年</td><td>2026-12-21</td><td><a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Max</td><td>JP</td><td>App Store</td><td>JPY</td><td>20000</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Claude</td><td>Ultra</td><td>JP</td><td>App Store</td><td>JPY</td><td>40000</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
-<tr><td>Google AI</td><td>Pro</td><td>US</td><td>官网</td><td>USD</td><td>19.99</td><td>月</td><td>2026-12-21</td><td><a href="https://one.google.com/about/google-ai-plans/?gl=US">官方来源</a></td></tr>
-<tr><td>Google AI</td><td>Pro</td><td>US</td><td>官网</td><td>USD</td><td>199.99</td><td>年</td><td>2026-12-21</td><td><a href="https://one.google.com/about/google-ai-plans/?gl=US">官方来源</a></td></tr>
-<tr><td>Google AI</td><td>Ultra 5x</td><td>US</td><td>官网</td><td>USD</td><td>99.99</td><td>月</td><td>2026-12-21</td><td><a href="https://one.google.com/about/google-ai-plans/?gl=US">官方来源</a></td></tr>
-<tr><td>The X Subscription · Grok</td><td>Plus</td><td>US</td><td>官网</td><td>USD</td><td>8</td><td>月</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
-<tr><td>The X Subscription · Grok</td><td>Plus</td><td>US</td><td>官网</td><td>USD</td><td>80</td><td>年</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
-<tr><td>The X Subscription · Grok</td><td>Premium</td><td>US</td><td>官网</td><td>USD</td><td>30</td><td>月</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
-<tr><td>The X Subscription · Grok</td><td>Premium</td><td>US</td><td>官网</td><td>USD</td><td>300</td><td>年</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
-<tr><td>The X Subscription · Grok</td><td>Super</td><td>US</td><td>官网</td><td>USD</td><td>100</td><td>月</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
-<tr><td>The X Subscription · Grok</td><td>Super</td><td>US</td><td>官网</td><td>USD</td><td>1000</td><td>年</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
-<tr><td>The X Subscription · Grok</td><td>Ultra</td><td>US</td><td>官网</td><td>USD</td><td>200</td><td>月</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
-<tr><td>The X Subscription · Grok</td><td>Ultra</td><td>US</td><td>官网</td><td>USD</td><td>2000</td><td>年</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
+<tr id="plan-chatgpt-plus-us-官网-usd-month"><td><a href="#plan-chatgpt-plus-us-官网-usd-month" aria-label="ChatGPT · Plus · US · 官网 · USD · 按月付费 · 报价链接">ChatGPT</a></td><td>Plus</td><td>US</td><td>官网</td><td>USD</td><td>20</td><td>月</td><td>2026-12-21</td><td><a href="https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus">官方来源</a></td></tr>
+<tr id="plan-claude-pro-us-官网-usd-month"><td><a href="#plan-claude-pro-us-官网-usd-month" aria-label="Claude · Pro · US · 官网 · USD · 按月付费 · 报价链接">Claude</a></td><td>Pro</td><td>US</td><td>官网</td><td>USD</td><td>20</td><td>月</td><td>2026-12-21</td><td><a href="https://claude.com/pricing">官方来源</a></td></tr>
+<tr id="plan-claude-pro-us-官网-usd-year"><td><a href="#plan-claude-pro-us-官网-usd-year" aria-label="Claude · Pro · US · 官网 · USD · 按年付费 · 报价链接">Claude</a></td><td>Pro</td><td>US</td><td>官网</td><td>USD</td><td>200</td><td>年</td><td>2026-12-21</td><td><a href="https://claude.com/pricing">官方来源</a></td></tr>
+<tr id="plan-claude-max-us-官网-usd-month"><td><a href="#plan-claude-max-us-官网-usd-month" aria-label="Claude · Max · US · 官网 · USD · 按月付费 · 报价链接">Claude</a></td><td>Max</td><td>US</td><td>官网</td><td>USD</td><td>100</td><td>月</td><td>2026-12-21</td><td><a href="https://claude.com/pricing">官方来源</a></td></tr>
+<tr id="plan-claude-ultra-us-官网-usd-month"><td><a href="#plan-claude-ultra-us-官网-usd-month" aria-label="Claude · Ultra · US · 官网 · USD · 按月付费 · 报价链接">Claude</a></td><td>Ultra</td><td>US</td><td>官网</td><td>USD</td><td>200</td><td>月</td><td>2026-12-21</td><td><a href="https://claude.com/pricing">官方来源</a></td></tr>
+<tr id="plan-claude-pro-us-app-store-usd-month"><td><a href="#plan-claude-pro-us-app-store-usd-month" aria-label="Claude · Pro · US · App Store · USD · 按月付费 · 报价链接">Claude</a></td><td>Pro</td><td>US</td><td>App Store</td><td>USD</td><td>20</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/us/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-pro-us-app-store-usd-year"><td><a href="#plan-claude-pro-us-app-store-usd-year" aria-label="Claude · Pro · US · App Store · USD · 按年付费 · 报价链接">Claude</a></td><td>Pro</td><td>US</td><td>App Store</td><td>USD</td><td>214.99</td><td>年</td><td>2026-12-21</td><td><a href="https://apps.apple.com/us/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-max-us-app-store-usd-month"><td><a href="#plan-claude-max-us-app-store-usd-month" aria-label="Claude · Max · US · App Store · USD · 按月付费 · 报价链接">Claude</a></td><td>Max</td><td>US</td><td>App Store</td><td>USD</td><td>124.99</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/us/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-ultra-us-app-store-usd-month"><td><a href="#plan-claude-ultra-us-app-store-usd-month" aria-label="Claude · Ultra · US · App Store · USD · 按月付费 · 报价链接">Claude</a></td><td>Ultra</td><td>US</td><td>App Store</td><td>USD</td><td>249.99</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/us/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-pro-gb-app-store-gbp-month"><td><a href="#plan-claude-pro-gb-app-store-gbp-month" aria-label="Claude · Pro · GB · App Store · GBP · 按月付费 · 报价链接">Claude</a></td><td>Pro</td><td>GB</td><td>App Store</td><td>GBP</td><td>20</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-pro-gb-app-store-gbp-year"><td><a href="#plan-claude-pro-gb-app-store-gbp-year" aria-label="Claude · Pro · GB · App Store · GBP · 按年付费 · 报价链接">Claude</a></td><td>Pro</td><td>GB</td><td>App Store</td><td>GBP</td><td>199.99</td><td>年</td><td>2026-12-21</td><td><a href="https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-max-gb-app-store-gbp-month"><td><a href="#plan-claude-max-gb-app-store-gbp-month" aria-label="Claude · Max · GB · App Store · GBP · 按月付费 · 报价链接">Claude</a></td><td>Max</td><td>GB</td><td>App Store</td><td>GBP</td><td>119.99</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-ultra-gb-app-store-gbp-month"><td><a href="#plan-claude-ultra-gb-app-store-gbp-month" aria-label="Claude · Ultra · GB · App Store · GBP · 按月付费 · 报价链接">Claude</a></td><td>Ultra</td><td>GB</td><td>App Store</td><td>GBP</td><td>249.99</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-pro-jp-app-store-jpy-month"><td><a href="#plan-claude-pro-jp-app-store-jpy-month" aria-label="Claude · Pro · JP · App Store · JPY · 按月付费 · 报价链接">Claude</a></td><td>Pro</td><td>JP</td><td>App Store</td><td>JPY</td><td>3000</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-pro-jp-app-store-jpy-year"><td><a href="#plan-claude-pro-jp-app-store-jpy-year" aria-label="Claude · Pro · JP · App Store · JPY · 按年付费 · 报价链接">Claude</a></td><td>Pro</td><td>JP</td><td>App Store</td><td>JPY</td><td>35000</td><td>年</td><td>2026-12-21</td><td><a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-max-jp-app-store-jpy-month"><td><a href="#plan-claude-max-jp-app-store-jpy-month" aria-label="Claude · Max · JP · App Store · JPY · 按月付费 · 报价链接">Claude</a></td><td>Max</td><td>JP</td><td>App Store</td><td>JPY</td><td>20000</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-claude-ultra-jp-app-store-jpy-month"><td><a href="#plan-claude-ultra-jp-app-store-jpy-month" aria-label="Claude · Ultra · JP · App Store · JPY · 按月付费 · 报价链接">Claude</a></td><td>Ultra</td><td>JP</td><td>App Store</td><td>JPY</td><td>40000</td><td>月</td><td>2026-12-21</td><td><a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">官方来源</a></td></tr>
+<tr id="plan-google-ai-pro-us-官网-usd-month"><td><a href="#plan-google-ai-pro-us-官网-usd-month" aria-label="Google AI · Pro · US · 官网 · USD · 按月付费 · 报价链接">Google AI</a></td><td>Pro</td><td>US</td><td>官网</td><td>USD</td><td>19.99</td><td>月</td><td>2026-12-21</td><td><a href="https://one.google.com/about/google-ai-plans/?gl=US">官方来源</a></td></tr>
+<tr id="plan-google-ai-pro-us-官网-usd-year"><td><a href="#plan-google-ai-pro-us-官网-usd-year" aria-label="Google AI · Pro · US · 官网 · USD · 按年付费 · 报价链接">Google AI</a></td><td>Pro</td><td>US</td><td>官网</td><td>USD</td><td>199.99</td><td>年</td><td>2026-12-21</td><td><a href="https://one.google.com/about/google-ai-plans/?gl=US">官方来源</a></td></tr>
+<tr id="plan-google-ai-ultra-5x-us-官网-usd-month"><td><a href="#plan-google-ai-ultra-5x-us-官网-usd-month" aria-label="Google AI · Ultra 5x · US · 官网 · USD · 按月付费 · 报价链接">Google AI</a></td><td>Ultra 5x</td><td>US</td><td>官网</td><td>USD</td><td>99.99</td><td>月</td><td>2026-12-21</td><td><a href="https://one.google.com/about/google-ai-plans/?gl=US">官方来源</a></td></tr>
+<tr id="plan-the-x-subscription-grok-plus-us-官网-usd-month"><td><a href="#plan-the-x-subscription-grok-plus-us-官网-usd-month" aria-label="The X Subscription · Grok · Plus · US · 官网 · USD · 按月付费 · 报价链接">The X Subscription · Grok</a></td><td>Plus</td><td>US</td><td>官网</td><td>USD</td><td>8</td><td>月</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
+<tr id="plan-the-x-subscription-grok-plus-us-官网-usd-year"><td><a href="#plan-the-x-subscription-grok-plus-us-官网-usd-year" aria-label="The X Subscription · Grok · Plus · US · 官网 · USD · 按年付费 · 报价链接">The X Subscription · Grok</a></td><td>Plus</td><td>US</td><td>官网</td><td>USD</td><td>80</td><td>年</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
+<tr id="plan-the-x-subscription-grok-premium-us-官网-usd-month"><td><a href="#plan-the-x-subscription-grok-premium-us-官网-usd-month" aria-label="The X Subscription · Grok · Premium · US · 官网 · USD · 按月付费 · 报价链接">The X Subscription · Grok</a></td><td>Premium</td><td>US</td><td>官网</td><td>USD</td><td>30</td><td>月</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
+<tr id="plan-the-x-subscription-grok-premium-us-官网-usd-year"><td><a href="#plan-the-x-subscription-grok-premium-us-官网-usd-year" aria-label="The X Subscription · Grok · Premium · US · 官网 · USD · 按年付费 · 报价链接">The X Subscription · Grok</a></td><td>Premium</td><td>US</td><td>官网</td><td>USD</td><td>300</td><td>年</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
+<tr id="plan-the-x-subscription-grok-super-us-官网-usd-month"><td><a href="#plan-the-x-subscription-grok-super-us-官网-usd-month" aria-label="The X Subscription · Grok · Super · US · 官网 · USD · 按月付费 · 报价链接">The X Subscription · Grok</a></td><td>Super</td><td>US</td><td>官网</td><td>USD</td><td>100</td><td>月</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
+<tr id="plan-the-x-subscription-grok-super-us-官网-usd-year"><td><a href="#plan-the-x-subscription-grok-super-us-官网-usd-year" aria-label="The X Subscription · Grok · Super · US · 官网 · USD · 按年付费 · 报价链接">The X Subscription · Grok</a></td><td>Super</td><td>US</td><td>官网</td><td>USD</td><td>1000</td><td>年</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
+<tr id="plan-the-x-subscription-grok-ultra-us-官网-usd-month"><td><a href="#plan-the-x-subscription-grok-ultra-us-官网-usd-month" aria-label="The X Subscription · Grok · Ultra · US · 官网 · USD · 按月付费 · 报价链接">The X Subscription · Grok</a></td><td>Ultra</td><td>US</td><td>官网</td><td>USD</td><td>200</td><td>月</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
+<tr id="plan-the-x-subscription-grok-ultra-us-官网-usd-year"><td><a href="#plan-the-x-subscription-grok-ultra-us-官网-usd-year" aria-label="The X Subscription · Grok · Ultra · US · 官网 · USD · 按年付费 · 报价链接">The X Subscription · Grok</a></td><td>Ultra</td><td>US</td><td>官网</td><td>USD</td><td>2000</td><td>年</td><td>2026-12-21</td><td><a href="https://docs.grok.com/build/agents-window/help/account-and-billing/pricing">官方来源</a></td></tr>
 </tbody></table></div></section>
 </main><footer class="wrap"><a href="./">返回价格目录</a></footer></body></html>

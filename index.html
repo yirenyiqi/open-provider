@@ -47,27 +47,27 @@
     </section>
     <section id="models" aria-labelledby="models-heading" hidden>
       <h2 id="models-heading">模型价格</h2>
-      <p class="note">输入和输出均按每百万 token 计价。仅展示有公开价格的模型，实际计费以服务商报价为准。</p>
+      <p class="note">输入和输出分别按每百万 token 计价。同一模型的不同档位各列一条。点击模型名称，查看并分享该条报价。</p>
       <div class="filters">
-        <label>搜索模型<input type="search" id="model-search" placeholder="模型名称或 ID"></label>
+        <label>搜索模型<input type="search" id="model-search" placeholder="模型名称、ID 或档位"></label>
         <label>中转站<select id="model-provider"><option value="">全部中转站</option></select></label>
         <label>排序<select id="model-sort"><option value="name">服务商与模型名</option><option value="input">输入价格升序</option><option value="output">输出价格升序</option></select></label>
       </div>
-      <label class="comparable"><input id="shared-only" type="checkbox"> 只看多个中转站均有报价的模型</label>
+      <label class="comparable"><input id="shared-only" type="checkbox"> 只看多个中转站均有报价的相同模型 ID</label>
       <p class="result" id="model-count" aria-live="polite"></p>
-      <div class="table-wrap"><table aria-label="模型调用价格"><thead><tr><th>模型</th><th>中转站</th><th>输入 / 1M</th><th>输出 / 1M</th><th>来源</th></tr></thead><tbody id="model-rows"></tbody></table></div>
-      <button type="button" id="more-models" hidden>显示更多模型</button>
+      <div class="table-wrap" role="region" aria-label="模型调用价格" tabindex="0"><table aria-label="模型调用价格"><thead><tr><th>模型</th><th>中转站</th><th>输入 / 1M</th><th>输出 / 1M</th><th>来源</th></tr></thead><tbody id="model-rows"></tbody></table></div>
+      <button type="button" id="more-models" hidden>显示更多报价</button>
     </section>
     <section id="subscriptions" aria-labelledby="subscriptions-heading" hidden>
       <h2 id="subscriptions-heading">订阅价格</h2>
-      <p class="note">按当地货币和实际扣款周期展示。不同地区的税费与渠道定价可能不同。</p>
+      <p class="note">按当地货币和实际扣款周期展示。不同地区的税费与渠道定价可能不同。点击产品名，查看并分享该条报价。</p>
       <div class="filters">
         <label>产品<select id="sub-product"><option value="">全部产品</option></select></label>
         <label>地区<select id="sub-market"><option value="">全部地区</option></select></label>
         <label>计费周期<select id="sub-period"><option value="">全部周期</option><option value="month">按月</option><option value="year">按年</option></select></label>
       </div>
       <p class="result" id="sub-count" aria-live="polite"></p>
-      <div class="table-wrap"><table aria-label="官方订阅价格"><thead><tr><th>产品 / 方案</th><th>渠道</th><th>地区</th><th>价格</th><th>核验日期</th><th>来源</th></tr></thead><tbody id="sub-rows"></tbody></table></div>
+      <div class="table-wrap" role="region" aria-label="官方订阅价格" tabindex="0"><table aria-label="官方订阅价格"><thead><tr><th>产品 / 方案</th><th>渠道</th><th>地区</th><th>价格</th><th>核验日期</th><th>来源</th></tr></thead><tbody id="sub-rows"></tbody></table></div>
     </section>
     <p id="status" role="status" hidden>正在读取本地价格快照…</p>
     <section aria-labelledby="sources">

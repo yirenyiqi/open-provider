@@ -5,7 +5,7 @@
 ## 价格与来源
 
 - [OpenProvider 价格目录](https://yryq.top/open-provider/) 按模型、渠道和地区筛选报价。
-- [完整报价表](https://yryq.top/open-provider/prices.html) 核对币种、单位、适用范围和记录日期。
+- [完整报价表](https://yryq.top/open-provider/prices.html) 可从模型 ID 或产品名取得单条报价链接。链接指向最新快照，引用时附核验时间、计价条件和官方来源。
 - [比较方法和范围](https://github.com/yirenyiqi/open-provider)
-- [模型公开报价](https://github.com/yirenyiqi/open-provider/blob/main/data/models.json) 每百万输入和输出 token 分别计价。引用服务商、模型 ID、币种、observedAt 和 sourceUrl。
-- [官方订阅快照](https://github.com/yirenyiqi/open-provider/blob/main/data/subscriptions.json) 引用产品、套餐、地区、渠道、货币、扣款周期、observedAt 和 sourceUrl。
+- [模型公开报价](https://yryq.top/open-provider/data/models.json) 每百万输入和输出 token 分别计价。引用服务商、模型 ID、档位、币种、observedAt 和 sourceUrl。同一模型 ID 可能有多个档位。
+- [官方订阅快照](https://yryq.top/open-provider/data/subscriptions.json) 引用产品、套餐、地区、渠道、货币、扣款周期、observedAt 和 sourceUrl。

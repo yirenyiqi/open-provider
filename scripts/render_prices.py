@@ -2,6 +2,7 @@
 import argparse
 from html import escape
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -23,8 +24,18 @@ def table(label, headers, rows):
             f'<tbody>\n{"".join(rows)}</tbody></table></div>')
 
 
-def row(*values):
-    return '<tr>' + ''.join(f'<td>{escape(str(v))}</td>' for v in values) + '</tr>\n'
+def quote_id(*parts):
+    """Keep the same fragment as app.js after a price or timestamp changes."""
+    return re.sub(r'[^A-Za-z0-9._~\u4e00-\u9fff]+', '-', '-'.join(parts)).strip('-').lower()
+
+
+def row(key, label, *values, url=None):
+    first, *rest = (escape(str(v)) for v in values)
+    link = f'<a href="#{key}" aria-label="{escape(label)}">{first}</a>'
+    cells = ''.join(f'<td>{v}</td>' for v in rest)
+    if url:
+        cells += f'<td>{source(url)}</td>'
+    return f'<tr id="{key}"><td>{link}</td>{cells}</tr>\n'
 
 
 def render(check=False):
@@ -33,20 +44,39 @@ def render(check=False):
     if models["unit"] != "per_million_tokens":
         raise ValueError("Unexpected price unit")
     sections = []
+    ids = set()
+
+    def key(*parts):
+        fragment = quote_id(*parts)
+        if fragment in ids:
+            raise ValueError(f"Duplicate quote fragment: {fragment}")
+        ids.add(fragment)
+        return fragment
+
     for provider in models["providers"]:
         heading = escape(provider["name"])
         checked = escape(provider["observedAt"])
         records = provider["models"]
-        rows = [row(m["id"], m.get("tier") or "—", m["currency"], m["input"], m["output"]) for m in records]
+        count = len({m["id"] for m in records})
+        rows = []
+        for m in records:
+            tier = m.get("tier") or ""
+            label = " · ".join(filter(None, (m["id"], provider["name"], tier, "报价链接")))
+            rows.append(row(key("model", provider["id"], tier, m["id"]), label,
+                            m["id"], tier or "—", m["currency"], m["input"], m["output"]))
         body = table(heading + " 模型报价", ["模型 ID", "档位", "货币", "输入 / 1M", "输出 / 1M"], rows) if rows else (
             "<p>本次未取得可核验的公开 token 报价。</p>")
-        sections.append(f'<section><h2>{heading}</h2><p class="note">核验时间 <time datetime="{checked}">{checked}</time> · {source(provider["sourceUrl"])}</p>{body}</section>')
+        sections.append(f'<section id="{key("provider", provider["id"])}"><h2>{heading}</h2>'
+                        f'<p class="note">{count} 个模型 ID，共 {len(records)} 条报价。'
+                        f'每百万 token 分列输入和输出价格。核验时间 <time datetime="{checked}">{checked}</time>'
+                        f' · {source(provider["sourceUrl"])}</p>{body}</section>')
     period = {"month": "月", "year": "年"}
     rows = []
     for plan in plans["subscriptions"]:
-        cells = row(plan["product"], plan["plan"], plan["market"], plan["channel"],
-                    plan["currency"], plan["price"], period[plan["period"]], plan["observedAt"])
-        rows.append(cells.replace("</tr>", f'<td>{source(plan["sourceUrl"])}</td></tr>'))
+        terms = [plan[k] for k in ("product", "plan", "market", "channel", "currency", "period")]
+        label = " · ".join([*terms[:-1], "按" + period[terms[-1]] + "付费", "报价链接"])
+        rows.append(row(key("plan", *terms), label, *terms[:-1], plan["price"], period[terms[-1]],
+                        plan["observedAt"], url=plan["sourceUrl"]))
     subs = table("官方订阅", ["产品", "套餐", "地区", "渠道", "货币", "金额", "周期", "核验日期", "来源"], rows)
     url = "https://yryq.top/open-provider/prices.html"
     title = "模型与订阅完整报价 · OpenProvider"
@@ -70,11 +100,11 @@ def render(check=False):
 <link rel="stylesheet" href="./tokens.css"><link rel="stylesheet" href="./style.css"></head>
 <body><header><div class="wrap mast"><a class="brand" href="./">OpenProvider</a><a href="./#models">筛选报价</a></div></header>
 <main class="wrap"><h1>模型与订阅完整报价</h1>
-<p class="intro">模型输入、输出分别按每百万 token 计费。订阅以当地币种和实际扣款周期列示。报价以所示核验时间为准，请在购买前查看官方来源。</p>
-<nav><a href="#models">模型调用</a><a href="#subscriptions">官方订阅</a></nav>
-<p id="models">Geekit 由一人一器运营，固定列在首位。缺价表示尚无法核验。</p>
+<p class="intro">点击模型 ID 或产品名可定位并分享这条报价。链接指向最新快照，引用时请注明核验时间。购买前请核对官方来源。</p>
+<nav aria-label="报价分区"><a href="#models">模型调用</a>{"".join(f'<a href="#{quote_id("provider", p["id"])}">{escape(p["name"])}</a>' for p in models["providers"])}<a href="#subscriptions">官方订阅</a></nav>
+<p id="models">比较调用价格时，请核对模型 ID、档位和币种。输入与输出按每百万 token 分别计算，其他费用以账单为准。缺价表示尚无法核验，不能按免费计算。Geekit 由一人一器运营，固定列在首位。</p>
 {"".join(sections)}
-<section id="subscriptions"><h2>官方订阅</h2><p class="note">地区采用两位地区代码。</p>{subs}</section>
+<section id="subscriptions"><h2>官方订阅</h2><p class="note">共 {len(rows)} 条订阅报价。请核对套餐、渠道、地区、当地币种和实际扣款周期。地区采用两位代码，US 为美国，GB 为英国，JP 为日本。</p>{subs}</section>
 </main><footer class="wrap"><a href="./">返回价格目录</a></footer></body></html>
 """
     output = ROOT / "prices.html"
